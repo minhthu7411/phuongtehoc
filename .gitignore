@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+
+# PDF files (quá lớn)
+*.pdf
+
+# Text extraction temporary files
+phuong_te_text.txt
+phuong_te_full.txt
+formulas_extracted.txt
+sample_pages_ocr.txt
+
+# Python scripts (temporary)
+extract_pdf.py
+extract_pdf_v2.py
+check_pdf_type.py
+find_formulas.py
+ocr_sample_pages.py
+extract_formulas.py
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node modules (nếu sau này dùng)
+node_modules/
+
+# Build files
+dist/
+build/

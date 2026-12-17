@@ -1,0 +1,1284 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phương Tễ Học - Hệ Thống Học Tập Tương Tác</title>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Serif:wght@400;600&display=swap');
+        
+        body {
+            font-family: 'Noto Sans', sans-serif;
+            background: linear-gradient(135deg, #fdfbfb 0%, #f7f4ed 100%);
+        }
+        
+        .title-font {
+            font-family: 'Noto Serif', serif;
+        }
+        
+        .card-shadow {
+            box-shadow: 0 4px 6px -1px rgba(139, 92, 46, 0.1), 0 2px 4px -1px rgba(139, 92, 46, 0.06);
+        }
+        
+        .card-shadow:hover {
+            box-shadow: 0 10px 15px -3px rgba(139, 92, 46, 0.15), 0 4px 6px -2px rgba(139, 92, 46, 0.1);
+        }
+        
+        .flip-card {
+            perspective: 1000px;
+        }
+        
+        .flip-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.6s;
+            transform-style: preserve-3d;
+        }
+        
+        .flip-card.flipped .flip-card-inner {
+            transform: rotateY(180deg);
+        }
+        
+        .flip-card-front, .flip-card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            border-radius: 0.5rem;
+            padding: 2rem;
+        }
+        
+        .flip-card-back {
+            transform: rotateY(180deg);
+        }
+        
+        .progress-ring {
+            transition: stroke-dashoffset 0.35s;
+            transform: rotate(-90deg);
+            transform-origin: 50% 50%;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <div id="root"></div>
+
+    <script type="text/babel">
+        const { useState, useEffect, useMemo } = React;
+
+        // === DỮ LIỆU BÀI THUỐC ===
+        const FORMULAS_DATA = [
+            {
+                id: 'ma-hoang-thang',
+                name: 'Ma Hoàng Thang',
+                nameHan: '麻黃湯',
+                origin: 'Thương Hàn Luận',
+                group: 'Giải Biểu',
+                subgroup: 'Tản Ôn Giải Biểu',
+                
+                congNang: 'Phát hãn giải biểu, tuyên Phế bình suyễn',
+                
+                chuTri: {
+                    description: 'Chứng ngoại cảm phong hàn biểu thực',
+                    symptoms: ['Sợ lạnh', 'Phát sốt', 'Đau đầu', 'Đau nhức mình', 'Không ra mồ hôi', 'Suyễn'],
+                    tongue: 'Rêu trắng mỏng',
+                    pulse: 'Mạch phù khẩn'
+                },
+                
+                thanhPhan: [
+                    { name: 'Ma Hoàng (bỏ đốt)', dose: '09g', role: 'Quân', function: 'Cay ấm, khai tấu lý để giải biểu tản hàn, tuyên thông Phế khí để bình suyễn' },
+                    { name: 'Quế Chi (bỏ vỏ)', dose: '06g', role: 'Thần', function: 'Cay ngọt ấm, phát hãn, lợi thủy, trợ Ma Hoàng phát tán phong hàn' },
+                    { name: 'Hạnh Nhân (bỏ đầu nhọn)', dose: '09g', role: 'Tá', function: 'Chỉ khái, giáng khí bình suyễn' },
+                    { name: 'Cam Thảo chích', dose: '03g', role: 'Sứ', function: 'Điều hòa các vị thuốc, giảm sự mạnh liệt của Ma Hoàng' }
+                ],
+                
+                cachDung: 'Ma Hoàng sắc trước với 1 lít nước, khi nước sôi bỏ bọt, cho các vị thuốc khác vào sắc còn lại khoảng 1/3. Chia ra ngày uống 2 lần. Uống nóng để mồ hôi ra đầm đẫm là được.',
+                
+                coCheBenhSinh: 'Chứng này do phong hàn phạm biểu, Phế khí thất tuyên mà hình thành. Phong hàn phạm cơ biểu, vệ khí kháng tà, chính tà đấu tranh, nên sợ lạnh, phát sốt; doanh vệ không thông, tấu lý đóng, kinh mạch tắc trễ, nên đau đầu, đau nhức mình, không ra mồ hôi; tạng Phế chủ bì mao, hàn tà phạm biểu, Phế khí thất tuyên lên trên nên suyễn.',
+                
+                quanThanTaSu: {
+                    quan: 'Ma Hoàng: cay ấm, khai tấu lý để giải biểu tản hàn, tuyên thông Phế khí để bình suyễn',
+                    than: 'Quế Chi: cay ngọt ấm, phát hãn, lợi thủy, trợ Ma Hoàng phát tán phong hàn',
+                    ta: 'Hạnh Nhân: chỉ khái, giáng khí bình suyễn',
+                    su: 'Cam Thảo chích: điều hòa các vị thuốc, giảm sự mạnh liệt của Ma Hoàng'
+                },
+                
+                chongChiDinh: ['Chứng biểu hư ra mồ hôi nhiều', 'Ngoại cảm phong nhiệt', 'Phụ nữ mới sinh', 'Người mất máu nhiều'],
+                
+                giaGiam: [
+                    {
+                        condition: 'Ngoại cảm phong hàn, nghẹt mũi, ho hen, khó thở, nhiều đờm',
+                        modification: 'Bỏ Quế Chi',
+                        newName: 'Tam Đao Thang',
+                        source: 'Thái Bình Huệ Dân Hòa Tễ Cục Phương'
+                    },
+                    {
+                        condition: 'Ngoại cảm phong hàn thấp, sợ lạnh, không ra mồ hôi, nhức mỏi cơ xương',
+                        modification: 'Thêm Bạch Truật để trị thấp',
+                        newName: 'Ma Hoàng Gia Truật Thang',
+                        source: 'Kim Quỹ Yếu Lược'
+                    }
+                ],
+                
+                phuPhuong: [
+                    {
+                        name: 'Ma Hoàng Ý Dĩ Hạnh Nhân Cam Thảo Thang',
+                        source: 'Kim Quỹ Yếu Lược',
+                        composition: 'Ma Hoàng 06g, Hạnh Nhân 09g, Ý Dĩ 12g, Cam Thảo chích 03g',
+                        usage: 'Giã nát, mỗi lần dùng 12g, sắc với 1,5 chén nước, còn gần 1 chén, lọc bỏ bã, uống ấm, có ra ít mồ hôi thì tránh gió',
+                        congNang: 'Phát hãn giải biểu, khử phong trừ thấp',
+                        chiDinh: 'Chứng phong thấp ở biểu, thấp uất hóa nhiệt (có thể đau nhức, sốt tăng về chiều)'
+                    }
+                ]
+            },
+            {
+                id: 'que-chi-thang',
+                name: 'Quế Chi Thang',
+                nameHan: '桂枝湯',
+                origin: 'Thương Hàn Luận',
+                group: 'Giải Biểu',
+                subgroup: 'Tản Ôn Giải Biểu',
+                
+                congNang: 'Giải cơ phát biểu, điều hòa doanh vệ',
+                
+                chuTri: {
+                    description: 'Chứng ngoại cảm phong hàn biểu hư',
+                    symptoms: ['Sợ gió', 'Phát sốt', 'Đau đầu', 'Ra mồ hôi', 'Nghẹt mũi', 'Nôn khan'],
+                    tongue: 'Rêu trắng, không khát',
+                    pulse: 'Mạch phù hoãn hoặc phù nhược'
+                },
+                
+                thanhPhan: [
+                    { name: 'Quế Chi (bỏ vỏ)', dose: '09g', role: 'Quân', function: 'Cay ấm, giải cơ, ôn kinh, tản hàn' },
+                    { name: 'Bạch Thược', dose: '09g', role: 'Thần', function: 'Chua, liễm ấm' },
+                    { name: 'Sinh Khương (cắt lát)', dose: '09g', role: 'Tá', function: 'Cay ấm, hòa Vị, chỉ nôn, trợ Quế Chi tán biểu tà' },
+                    { name: 'Đại Táo (bỏ hạt)', dose: '06g', role: 'Tá', function: 'Ngọt bình, ích khí kiện Tỳ' },
+                    { name: 'Cam Thảo chích', dose: '06g', role: 'Tá, Sứ', function: 'Ích khí hòa trung, điều hòa các vị thuốc' }
+                ],
+                
+                cachDung: 'Sắc uống nóng.',
+                
+                coCheBenhSinh: 'Chứng này do ngoại cảm phong hàn, doanh vệ bất hòa mà hình thành. Ngoại cảm phong tà, phong tính sơ tiết tổn thương vệ khí, tấu lý mở, doanh khí ra khỏi mạch nên ra mồ hôi, sợ gió, phát sốt, đau đầu; tạng Phế chí bì mao, khai khiếu ra mũi, kinh mạch còn đi qua phủ Vị, tà khí phạm biểu, Phế khí không thông, Vị khí thất hòa giáng, nên nghẹt mũi, nôn khan.',
+                
+                quanThanTaSu: {
+                    quan: 'Quế Chi: cay ấm, giải cơ, ôn kinh, tản hàn',
+                    than: 'Bạch Thược: chua, liễm ấm',
+                    ta: 'Sinh Khương: cay ấm, hòa Vị, chỉ nôn, trợ Quế Chi tán biểu tà; Đại Táo: ngọt bình, ích khí kiện Tỳ',
+                    su: 'Cam Thảo chích: ích khí hòa trung, điều hòa các vị thuốc'
+                },
+                
+                chongChiDinh: ['Chứng biểu thực, không ra mồ hôi', 'Biểu hàn lý nhiệt, không ra mồ hôi, bực bội'],
+                
+                giaGiam: [
+                    {
+                        condition: 'Ho suyễn, lại cảm phong hàn',
+                        modification: 'Thêm Hậu Phác 06g, Hạnh Nhân 06g',
+                        newName: 'Quế Chi Gia Hậu Phác Hạnh Nhân Thang',
+                        source: 'Thương Hàn Luận',
+                        congNang: 'Giải cơ phát biểu, giáng khí bình suyễn',
+                        chiDinh: 'Chứng ho suyễn, lại cảm phong hàn (triệu chứng giống bài Quế Chi Thang thêm ho, suyễn)'
+                    }
+                ],
+                
+                phuPhuong: [
+                    {
+                        name: 'Quế Chi Gia Hậu Phác Hạnh Nhân Thang',
+                        source: 'Thương Hàn Luận',
+                        composition: 'Quế Chi Thang + Hậu Phác 06g + Hạnh Nhân 06g',
+                        usage: 'Sắc uống',
+                        congNang: 'Giải cơ phát biểu, giáng khí bình suyễn',
+                        chiDinh: 'Chứng ho suyễn, lại cảm phong hàn'
+                    }
+                ]
+            }
+        ];
+
+        // === CÂU HỎI MCQ ===
+        const MCQ_QUESTIONS = {
+            'ma-hoang-thang': [
+                {
+                    id: 1,
+                    bloomLevel: 2,
+                    question: 'Trong bài Ma Hoàng Thang, vị thuốc đóng vai trò Quân là Ma Hoàng có tác dụng chính là gì?',
+                    options: [
+                        'Phát hãn giải biểu, tuyên Phế bình suyễn',
+                        'Chỉ khái giáng khí',
+                        'Điều hòa doanh vệ',
+                        'Ôn trung tán hàn'
+                    ],
+                    correct: 0,
+                    explanation: 'Ma Hoàng là vị Quân trong bài, có tính cay ấm, chức năng chính là khai tấu lý để giải biểu tản hàn và tuyên thông Phế khí để bình suyễn. Đây là tác dụng cốt lõi của bài thuốc, trị trực tiếp phong hàn biểu thực và Phế khí thất tuyên.'
+                },
+                {
+                    id: 2,
+                    bloomLevel: 3,
+                    question: 'Bệnh nhân sốt cao, sợ lạnh, không ra mồ hôi, đau đầu, nhức mình, suyễn, rêu trắng mỏng, mạch phù khẩn. Nên dùng bài thuốc nào?',
+                    options: [
+                        'Quế Chi Thang',
+                        'Ma Hoàng Thang',
+                        'Ngan Kiều Tán',
+                        'Tiểu Thanh Long Thang'
+                    ],
+                    correct: 1,
+                    explanation: 'Triệu chứng "không ra mồ hôi + sợ lạnh + sốt + suyễn + mạch phù khẩn" là chứng cứ điển hình của phong hàn biểu THỰC, chỉ định cho Ma Hoàng Thang. Quế Chi Thang dùng cho biểu HƯ (có ra mồ hôi), Ngan Kiều Tán trị phong nhiệt, còn Tiểu Thanh Long Thang trị biểu hàn lý ẩm.'
+                },
+                {
+                    id: 3,
+                    bloomLevel: 2,
+                    question: 'Vai trò của Quế Chi trong bài Ma Hoàng Thang là gì?',
+                    options: [
+                        'Vị Quân, phát hãn giải biểu',
+                        'Vị Thần, trợ Ma Hoàng phát tán phong hàn, lợi thủy',
+                        'Vị Tá, giảm tính mạnh của Ma Hoàng',
+                        'Vị Sứ, điều hòa các vị thuốc'
+                    ],
+                    correct: 1,
+                    explanation: 'Quế Chi là vị THẦN trong Ma Hoàng Thang. Quế Chi cay ngọt ấm, có tác dụng phát hãn và lợi thủy, trợ giúp Ma Hoàng (vị Quân) phát tán phong hàn mạnh hơn, đồng thời giúp thoát dịch qua đường tiểu để giảm ứ trệ ở biểu.'
+                },
+                {
+                    id: 4,
+                    bloomLevel: 4,
+                    question: 'Vì sao trong Ma Hoàng Thang phải cho Ma Hoàng sắc trước và bỏ bọt?',
+                    options: [
+                        'Để tăng hiệu lực phát hãn của Ma Hoàng',
+                        'Để giảm tác dụng phụ gây hồi hộp, đánh trống ngực của Ma Hoàng',
+                        'Để Ma Hoàng dễ hòa tan vào nước',
+                        'Để tăng tác dụng bình suyễn'
+                    ],
+                    correct: 1,
+                    explanation: 'Ma Hoàng chứa alkaloid (ephedrine) có thể gây hồi hộp, đánh trống ngực. Sắc trước và bỏ bọt giúp loại bớt các chất kích thích này, giảm tác dụng phụ nhưng vẫn giữ được hiệu quả điều trị. Đây là kỹ thuật bào chế quan trọng trong YHCT.'
+                },
+                {
+                    id: 5,
+                    bloomLevel: 3,
+                    question: 'Bệnh nhân đang dùng Ma Hoàng Thang nhưng thêm triệu chứng nghẹt mũi, ho hen, khó thở, nhiều đờm. Cách gia giảm nào phù hợp?',
+                    options: [
+                        'Thêm Bạch Truật để trị thấp',
+                        'Bỏ Quế Chi thành Tam Đao Thang',
+                        'Thêm Thạch Cao để thanh nhiệt',
+                        'Thêm Bán Hạ để hóa đờm'
+                    ],
+                    correct: 1,
+                    explanation: 'Khi có thêm triệu chứng nghẹt mũi, ho hen nhiều đờm (tức Phế khí ứ trệ nặng hơn), cần tăng cường tuyên Phế giáng khí, giảm bớt tác dụng phát tán qua da. Do đó BỎ Quế Chi (vị phát hãn) để tập trung vào tuyên Phế, tạo thành Tam Đao Thang (3 vị: Ma Hoàng, Hạnh Nhân, Cam Thảo).'
+                },
+                {
+                    id: 6,
+                    bloomLevel: 2,
+                    question: 'Chống chỉ định nào sau đây KHÔNG đúng với Ma Hoàng Thang?',
+                    options: [
+                        'Chứng biểu hư ra mồ hôi nhiều',
+                        'Ngoại cảm phong nhiệt',
+                        'Phụ nữ mới sinh',
+                        'Chứng biểu hàn lý nhiệt'
+                    ],
+                    correct: 3,
+                    explanation: 'Cả A, B, C đều là chống chỉ định của Ma Hoàng Thang vì: (A) biểu hư không dùng Ma Hoàng (tốn tân); (B) phong nhiệt dùng thuốc tản lương; (C) mới sinh thể hư không chịu được phát tán mạnh. Riêng (D) "biểu hàn lý nhiệt" là chỉ định của Ma Hạnh Thạch Cam Thang (biến thể có Thạch Cao), KHÔNG phải chống chỉ định tuyệt đối.'
+                },
+                {
+                    id: 7,
+                    bloomLevel: 4,
+                    question: 'So sánh cơ chế phối ngũ: Ma Hoàng + Quế Chi trong Ma Hoàng Thang và Quế Chi + Bạch Thược trong Quế Chi Thang. Điểm khác biệt cốt lõi là gì?',
+                    options: [
+                        'Ma Hoàng Thang tập trung phát hãn giải biểu mạnh; Quế Chi Thang điều hòa doanh vệ, phát hãn nhẹ nhàng',
+                        'Ma Hoàng Thang trị lý chứng; Quế Chi Thang trị biểu chứng',
+                        'Ma Hoàng Thang dùng cho phong nhiệt; Quế Chi Thang dùng cho phong hàn',
+                        'Hai bài có cơ chế hoàn toàn giống nhau'
+                    ],
+                    correct: 0,
+                    explanation: 'Ma Hoàng + Quế Chi (cả 2 cay ấm phát tán) tạo lực phát hãn MẠNH, trị biểu THỰC (tấu lý đóng, không ra mồ hôi). Quế Chi + Bạch Thược (1 tán 1 liễm) tạo cân bằng điều hòa doanh vệ, phát hãn VỪA PHẢI, trị biểu HƯ (tấu lý mở, đã ra mồ hôi). Đây là sự khác biệt tinh tế trong phối ngũ YHCT.'
+                },
+                {
+                    id: 8,
+                    bloomLevel: 3,
+                    question: 'Bệnh nhân phong hàn biểu thực, thêm triệu chứng nhức mỏi cơ xương, không ra mồ hôi, có dấu hiệu thấp tà. Nên gia giảm thế nào?',
+                    options: [
+                        'Thêm Bạch Truất → Ma Hoàng Gia Truật Thang',
+                        'Thêm Ý Dĩ → Ma Hoàng Ý Dĩ Thang',
+                        'Thêm Phòng Phong, Khương Hoạt',
+                        'Bỏ Quế Chi, thêm Thương Truật'
+                    ],
+                    correct: 0,
+                    explanation: 'Khi phong hàn biểu thực kết hợp thấp tà (nhức mỏi, nặng nề cơ xương), cần thêm Bạch Truật - vị thuốc kiện Tỳ trừ thấp. Bài mới gọi là Ma Hoàng Gia Truật Thang (theo Kim Quỹ Yếu Lược). Bạch Truật giúp Tỳ vận hóa thấp, kết hợp Ma Hoàng phát biểu khử thấp từ bên ngoài.'
+                },
+                {
+                    id: 9,
+                    bloomLevel: 4,
+                    question: 'Phân tích vai trò của Hạnh Nhân trong Ma Hoàng Thang: Vì sao bài thuốc phải có Hạnh Nhân mặc dù triệu chứng chính là phong hàn biểu thực?',
+                    options: [
+                        'Hạnh Nhân chỉ là vị phụ, không quan trọng lắm',
+                        'Hạnh Nhân chỉ khái giáng khí, trị suyễn - triệu chứng do Phế khí thất tuyên, cùng Ma Hoàng tạo cặp tuyên giáng kết hợp',
+                        'Hạnh Nhân dùng để bổ Phế',
+                        'Hạnh Nhân để tăng cường phát hãn'
+                    ],
+                    correct: 1,
+                    explanation: 'Trong chứng phong hàn biểu thực thường kèm SUYỄN do Phế khí thất tuyên (hàn tà ức chế Phế khí). Ma Hoàng TUYÊN Phế (khai thông hướng lên), Hạnh Nhân GIÁNG khí (hướng xuống). 2 vị tạo cặp "nhất tuyên nhất giáng", giúp điều tiết Phế khí hai chiều, vừa giải biểu vừa bình suyễn hiệu quả. Đây là nguyên tắc "tuyên giáng kết hợp" trong YHCT.'
+                },
+                {
+                    id: 10,
+                    bloomLevel: 3,
+                    question: 'Bệnh nhân dùng Ma Hoàng Thang sau 2 ngày, sốt đã giảm nhưng vẫn còn ho khan, khô họng, môi khô. Xử trí đúng là gì?',
+                    options: [
+                        'Tiếp tục dùng Ma Hoàng Thang để trị triệt để',
+                        'Ngưng Ma Hoàng Thang, chuyển sang bài thuốc dưỡng Âm nhuận Phế',
+                        'Tăng liều Ma Hoàng lên gấp đôi',
+                        'Thêm Thạch Cao vào Ma Hoàng Thang'
+                    ],
+                    correct: 1,
+                    explanation: 'Triệu chứng "ho khan, khô họng, môi khô" cho thấy tà khí đã giải nhưng Âm dịch bị tổn do phát hãn quá mức (Ma Hoàng tính tán mạnh, tốn tân hao dịch). Lúc này NGƯNG bài giải biểu, chuyển sang bài dưỡng Âm, nhuận Phế (như Sa Sâm Mai Môn Đông Thang, Bách Hợp Cố Kim Thang). Nếu cứ dùng Ma Hoàng sẽ làm khô thêm, tổn Âm.'
+                }
+            ],
+            'que-chi-thang': [
+                {
+                    id: 1,
+                    bloomLevel: 2,
+                    question: 'Công năng chính của bài Quế Chi Thang là gì?',
+                    options: [
+                        'Phát hãn giải biểu, tuyên Phế bình suyễn',
+                        'Giải cơ phát biểu, điều hòa doanh vệ',
+                        'Thanh nhiệt giải độc',
+                        'Bổ khí dưỡng huyết'
+                    ],
+                    correct: 1,
+                    explanation: 'Quế Chi Thang có công năng "Giải cơ phát biểu, điều hòa doanh vệ". "Giải cơ" là phát tán nhẹ nhàng hơn "phát hãn", phù hợp với chứng biểu hư (vệ khí đã yếu). "Điều hòa doanh vệ" nhấn mạnh cân bằng giữa doanh và vệ (do vệ hư, doanh không được cố), khác với Ma Hoàng Thang tập trung phát hãn mạnh.'
+                },
+                {
+                    id: 2,
+                    bloomLevel: 3,
+                    question: 'Bệnh nhân sốt nhẹ, sợ gió, ra mồ hôi, đau đầu, mạch phù hoãn. Chọn bài thuốc phù hợp nhất?',
+                    options: [
+                        'Ma Hoàng Thang',
+                        'Quế Chi Thang',
+                        'Ngan Kiều Tán',
+                        'Tiểu Thanh Long Thang'
+                    ],
+                    correct: 1,
+                    explanation: 'Dấu hiệu "ra mồ hôi + mạch phù hoãn (hoặc phù nhược)" là chứng cứ quan trọng của biểu HƯ, chỉ định Quế Chi Thang. Ma Hoàng Thang dành cho biểu THỰC (không ra mồ hôi), Ngan Kiều Tán trị phong nhiệt (rêu vàng, khat), Tiểu Thanh Long Thang trị biểu hàn lý ẩm (suyễn, nhiều đờm).'
+                },
+                {
+                    id: 3,
+                    bloomLevel: 2,
+                    question: 'Trong bài Quế Chi Thang, cặp thuốc nào tạo cơ chế "điều hòa doanh vệ"?',
+                    options: [
+                        'Quế Chi + Sinh Khương',
+                        'Quế Chi + Bạch Thược',
+                        'Sinh Khương + Đại Táo',
+                        'Bạch Thược + Cam Thảo'
+                    ],
+                    correct: 1,
+                    explanation: 'Quế Chi (cay ấm, tán) + Bạch Thược (chua, liễm) là cặp thuốc cốt lõi tạo cơ chế điều hòa doanh vệ. Quế Chi giải biểu, trợ vệ khí; Bạch Thược liễm âm, dưỡng doanh. Một tán một liễm, một dương một âm, tạo cân bằng giúp vệ khí không phát tán quá (mất thêm mồ hôi) và doanh âm được bảo tồn.'
+                },
+                {
+                    id: 4,
+                    bloomLevel: 4,
+                    question: 'Vì sao Quế Chi Thang lại có triệu chứng "nôn khan" trong chủ trị?',
+                    options: [
+                        'Do phong tà trực tiếp xâm phạm Vị',
+                        'Do Phế khí thất tuyên, Vị khí thất hòa giáng (Phế và Vị đều bị ảnh hưởng bởi phong tà ở biểu)',
+                        'Do bệnh nhân ăn uống không tiêu',
+                        'Do gan khí phạm Vị'
+                    ],
+                    correct: 1,
+                    explanation: 'Trong YHCT, Phế chủ bì mao, khai khiếu ra mũi. Kinh Phế còn liên hệ với phủ Vị. Khi phong tà phạm biểu → Phế khí bị ảnh hưởng, không thể túc giáng → Vị khí cũng thất hòa giáng (vì Phế và Vị đều thuộc khí cơ giáng) → khí nghịch lên trên → nôn khan, nghẹt mũi. Đây là sự liên quan tạng phủ theo kinh lạc.'
+                },
+                {
+                    id: 5,
+                    bloomLevel: 3,
+                    question: 'Bệnh nhân đang dùng Quế Chi Thang, thêm triệu chứng ho, suyễn. Cách gia giảm phù hợp?',
+                    options: [
+                        'Thêm Ma Hoàng',
+                        'Thêm Hậu Phác + Hạnh Nhân → Quế Chi Gia Hậu Phác Hạnh Nhân Thang',
+                        'Bỏ Bạch Thược',
+                        'Thêm Bán Hạ'
+                    ],
+                    correct: 1,
+                    explanation: 'Khi có thêm ho suyễn (Phế khí ứ trệ, khí nghịch), cần thêm Hậu Phác (hành khí trừ mãn) và Hạnh Nhân (giáng khí bình suyễn) để tăng cường giáng khí Phế. Bài mới là Quế Chi Gia Hậu Phác Hạnh Nhân Thang (theo Thương Hàn Luận), vừa giải biểu vừa giáng khí chỉ khái.'
+                },
+                {
+                    id: 6,
+                    bloomLevel: 2,
+                    question: 'Vai trò của Sinh Khương và Đại Táo trong Quế Chi Thang là gì?',
+                    options: [
+                        'Hai vị Quân, giải biểu chính',
+                        'Hai vị Thần, điều hòa doanh vệ',
+                        'Hai vị Tá: Sinh Khương trợ Quế Chi giải biểu, hòa Vị chỉ nôn; Đại Táo ích khí kiện Tỳ, dưỡng doanh',
+                        'Hai vị Sứ, dẫn thuốc'
+                    ],
+                    correct: 2,
+                    explanation: 'Sinh Khương (cay ấm) là vị TÁ trợ Quế Chi tản biểu tà, đồng thời hòa Vị giáng nghịch chỉ nôn. Đại Táo (ngọt bình) ích khí kiện Tỳ, bổ dưỡng doanh khí. Hai vị kết hợp (gọi là Khương Táo tương hợp) tăng cường Tỳ Vị, bảo vệ trung tiêu, giúp bài thuốc không làm tổn hại khí huyết.'
+                },
+                {
+                    id: 7,
+                    bloomLevel: 4,
+                    question: 'Phân tích sâu: Tại sao Quế Chi Thang dùng cho "biểu hư" lại có thể phát hãn được mà không làm hư thêm?',
+                    options: [
+                        'Vì Quế Chi có tác dụng bổ vệ khí',
+                        'Vì Bạch Thược liễm âm dưỡng doanh, Sinh Khương + Đại Táo bổ ích Tỳ Vị, tạo tiềm lực; Quế Chi chỉ giải cơ nhẹ nhàng, không phát tán quá mức',
+                        'Vì liều Quế Chi rất nhỏ',
+                        'Vì Cam Thảo có tác dụng bổ khí'
+                    ],
+                    correct: 1,
+                    explanation: 'Đây là điểm tinh tế của Quế Chi Thang: (1) Bạch Thược liễm âm, bảo tồn doanh huyết, không để mất mồ hôi quá nhiều; (2) Sinh Khương + Đại Táo bổ ích Tỳ Vị, tạo nguồn sinh khí huyết; (3) Quế Chi "giải cơ" (nhẹ hơn "phát hãn"), chỉ điều hòa vệ khí, không tốn tán mạnh. Nhờ vậy vừa trừ tà vừa giữ chánh, phù hợp thể hư.'
+                },
+                {
+                    id: 8,
+                    bloomLevel: 3,
+                    question: 'Bệnh nhân dùng Quế Chi Thang 1 ngày, mồ hôi càng nhiều, mệt mỏi hơn. Nguyên nhân và xử trí?',
+                    options: [
+                        'Chẩn đoán sai, không phải biểu hư → Chuyển sang Ma Hoàng Thang',
+                        'Liều cao quá → Giảm liều xuống',
+                        'Có thể do khí huyết quá hư, không chịu được Quế Chi phát tán → Ngưng Quế Chi Thang, dùng bài bổ khí cố biểu (như Ngọc Bình Phong Tán)',
+                        'Tiếp tục dùng thêm vài ngày sẽ khỏi'
+                    ],
+                    correct: 2,
+                    explanation: 'Nếu dùng Quế Chi Thang (vốn đã nhẹ nhàng) mà mồ hôi càng nhiều, người càng mệt → thể khí huyết QUÁ HƯ, không còn chịu được thuốc giải biểu. Cần NGƯNG giải biểu, chuyển sang bài bổ khí cố biểu (ví dụ Ngọc Bình Phong Tán: Hoàng Kỳ, Bạch Truật, Phòng Phong) để trước hết bồi bổ chánh khí, sau đó tà tự giải.'
+                },
+                {
+                    id: 9,
+                    bloomLevel: 4,
+                    question: 'So sánh cơ chế bệnh sinh: Vì sao Ma Hoàng Thang "không ra mồ hôi" còn Quế Chi Thang "ra mồ hôi"?',
+                    options: [
+                        'Ma Hoàng Thang dùng cho trời lạnh, Quế Chi Thang dùng cho trời nóng',
+                        'Ma Hoàng Thang: hàn tà đóng chặt tấu lý, vệ khí kháng tà (thực) → không mở được lỗ chân lông. Quế Chi Thang: phong tà sơ tiết vệ khí (hư), tấu lý mở, doanh khí thoát ra ngoài → ra mồ hôi',
+                        'Do liều thuốc khác nhau',
+                        'Do thể chất bệnh nhân'
+                    ],
+                    correct: 1,
+                    explanation: 'Đây là phân biệt cơ chế biểu THỰC và biểu HƯ: (1) Biểu thực: hàn tà mạnh, vệ khí kháng tà quyết liệt → tấu lý ĐÓNG chặt → không ra mồ hôi → cần Ma Hoàng phát hãn mạnh mở tấu lý. (2) Biểu hư: vệ khí đã yếu (bị phong sơ tiết), tấu lý MỞ → doanh khí thoát ra → ra mồ hôi → cần Quế Chi + Bạch Thược điều hòa, không phát tán quá. Đây là nền tảng lý luận YHCT.'
+                },
+                {
+                    id: 10,
+                    bloomLevel: 3,
+                    question: 'Bệnh nhân phong hàn biểu hư, thêm triệu chứng mất ngủ, hồi hộp đánh trống ngực, lo âu. Có thể thêm vị thuốc nào vào Quế Chi Thang?',
+                    options: [
+                        'Thêm Long Cốt, Mẫu Lệ an thần',
+                        'Thêm Hoàng Liên, Hoàng Cầm thanh tâm',
+                        'Tăng liều Bạch Thược, thêm Cam Thảo thành Quế Chi Gia Bạch Thược Thang (dưỡng âm huyết, hòa can giải cân)',
+                        'Bỏ Quế Chi'
+                    ],
+                    correct: 2,
+                    explanation: 'Triệu chứng "mất ngủ, hồi hộp, lo âu" gợi ý âm huyết bất túc, can khí bất hòa. Tăng liều Bạch Thược (dưỡng huyết nhu can, liễm âm) và Cam Thảo (hòa trung, giải cấn) thành Quế Chi Gia Bạch Thược Thang (theo Thương Hàn Luận) - bài này vừa giải biểu vừa dưỡng âm huyết, an thần. Phương án A, B dùng thuốc nặng không phù hợp giai đoạn còn biểu chứng.'
+                }
+            ]
+        };
+
+        // === FLASHCARD DATA ===
+        const FLASHCARDS = {
+            'ma-hoang-thang': [
+                { front: 'Tên bài thuốc', back: 'Ma Hoàng Thang (麻黃湯)\nNguồn: Thương Hàn Luận\nNhóm: Giải Biểu - Tản Ôn' },
+                { front: 'Công năng & Chủ trị của Ma Hoàng Thang', back: 'Công năng: Phát hãn giải biểu, tuyên Phế bình suyễn\n\nChủ trị: Phong hàn biểu THỰC\n- Sợ lạnh, sốt, đau đầu, nhức mình\n- KHÔNG RA MỒ HÔI ⭐\n- Suyễn\n- Rêu trắng mỏng, mạch phù khẩn' },
+                { front: 'Thành phần Ma Hoàng Thang', back: 'Ma Hoàng (bỏ đốt) 09g\nQuế Chi (bỏ vỏ) 06g\nHạnh Nhân (bỏ đầu nhọn) 09g\nCam Thảo chích 03g' },
+                { front: 'Ma Hoàng trong Ma Hoàng Thang - Vai trò & Chức năng', back: 'Vai trò: QUÂN\n\nChức năng:\n- Cay ấm\n- Khai tấu lý → giải biểu tản hàn\n- Tuyên thông Phế khí → bình suyễn\n\n→ Trị trực tiếp phong hàn biểu thực và Phế khí thất tuyên' },
+                { front: 'Quế Chi trong Ma Hoàng Thang - Vai trò & Chức năng', back: 'Vai trò: THẦN\n\nChức năng:\n- Cay ngọt ấm\n- Phát hãn\n- Lợi thủy\n\n→ Trợ Ma Hoàng phát tán phong hàn, giúp thoát dịch qua tiểu tiện' },
+                { front: 'Hạnh Nhân trong Ma Hoàng Thang - Vai trò & Chức năng', back: 'Vai trò: TÁ\n\nChức năng:\n- Chỉ khái\n- Giáng khí bình suyễn\n\n→ Kết hợp Ma Hoàng (tuyên Phế) tạo "nhất tuyên nhất giáng" điều tiết Phế khí hai chiều' },
+                { front: 'Cách dùng Ma Hoàng Thang - Đặc biệt quan trọng', back: '⚠️ Ma Hoàng sắc TRƯỚC với 1 lít nước\n⚠️ Khi nước sôi → BỎ BỌT\n→ Cho các vị khác vào, sắc còn 1/3\n\nChia ngày uống 2 lần\nUống NÓNG để mồ hôi ra đầm đẫm\n\nLý do bỏ bọt: Giảm alkaloid (ephedrine) → giảm tác dụng phụ hồi hộp, đánh trống ngực' },
+                { front: 'Chống chỉ định Ma Hoàng Thang', back: '❌ Biểu hư ra mồ hôi nhiều\n❌ Ngoại cảm phong NHIỆT\n❌ Phụ nữ mới sinh\n❌ Người mất máu nhiều\n\n→ Ma Hoàng tính phát tán mạnh, tốn tân hao dịch, không phù hợp thể hư' },
+                { front: 'Gia giảm: Nghẹt mũi, ho hen, nhiều đờm', back: 'Triệu chứng: Ngoại cảm phong hàn + nghẹt mũi, ho hen, khó thở, nhiều đờm\n\nGia giảm: BỎ Quế Chi\n\n→ Tam Đao Thang (3 vị: Ma Hoàng, Hạnh Nhân, Cam Thảo)\n\nLý do: Giảm phát tán qua da, tập trung tuyên Phế giáng khí trị ho suyễn' },
+                { front: 'Gia giảm: Phong hàn thấp, nhức mỏi cơ xương', back: 'Triệu chứng: Phong hàn + thấp tà (nhức mỏi cơ xương, nặng nề)\n\nGia giảm: THÊM Bạch Truật\n\n→ Ma Hoàng Gia Truật Thang\n\nLý do: Bạch Truật kiện Tỳ trừ thấp, kết hợp Ma Hoàng phát biểu khử thấp từ bên ngoài' },
+                { front: 'Phụ phương: Ma Hoàng Ý Dĩ Hạnh Nhân Cam Thảo Thang', back: 'Thành phần: Ma Hoàng 06g + Hạnh Nhân 09g + Ý Dĩ 12g + Cam Thảo 03g\n\nCông năng: Phát hãn giải biểu, khử phong trừ thấp\n\nChỉ định: Phong thấp ở biểu, thấp uất hóa nhiệt (đau nhức, sốt tăng về chiều)' },
+                { front: 'Cơ chế Quân-Thần-Tá-Sứ của Ma Hoàng Thang', back: 'QUÂN: Ma Hoàng - giải biểu tản hàn, tuyên Phế bình suyễn\n\nTHẦN: Quế Chi - trợ phát tán, lợi thủy\n\nTÁ: Hạnh Nhân - giáng khí bình suyễn\n\nSỨ: Cam Thảo - điều hòa, giảm mạnh liệt Ma Hoàng' },
+                { front: 'So sánh: Ma Hoàng Thang vs Quế Chi Thang - Điểm giống', back: 'GIỐNG NHAU:\n✓ Cùng nhóm Giải Biểu - Tản Ôn\n✓ Cùng nguồn Thương Hàn Luận\n✓ Cùng trị phong hàn\n✓ Đều có Cam Thảo\n✓ Đều cần uống nóng' },
+                { front: 'So sánh: Ma Hoàng Thang vs Quế Chi Thang - Điểm khác', back: 'MA HOÀNG THANG:\n- Biểu THỰC\n- KHÔNG ra mồ hôi ⭐\n- Phát hãn MẠNH\n- Có suyễn\n- Mạch phù KHẨN\n\nQUẾ CHI THANG:\n- Biểu HƯ\n- CÓ ra mồ hôi ⭐\n- Giải cơ NHẸ NHÀNG\n- Có nôn khan\n- Mạch phù HOÃN/NHƯỢC' }
+            ],
+            'que-chi-thang': [
+                { front: 'Tên bài thuốc', back: 'Quế Chi Thang (桂枝湯)\nNguồn: Thương Hàn Luận\nNhóm: Giải Biểu - Tản Ôn' },
+                { front: 'Công năng & Chủ trị của Quế Chi Thang', back: 'Công năng: Giải cơ phát biểu, điều hòa doanh vệ\n\nChủ trị: Phong hàn biểu HƯ\n- Sợ gió, sốt, đau đầu\n- RA MỒ HÔI ⭐\n- Nghẹt mũi, nôn khan\n- Rêu trắng, không khát\n- Mạch phù hoãn/phù nhược' },
+                { front: 'Thành phần Quế Chi Thang', back: 'Quế Chi (bỏ vỏ) 09g\nBạch Thược 09g\nSinh Khương (cắt lát) 09g\nĐại Táo (bỏ hạt) 06g\nCam Thảo chích 06g' },
+                { front: 'Quế Chi trong Quế Chi Thang - Vai trò & Chức năng', back: 'Vai trò: QUÂN\n\nChức năng:\n- Cay ấm\n- Giải cơ (phát tán nhẹ nhàng)\n- Ôn kinh\n- Tản hàn\n\n→ Trợ vệ khí, giải biểu không quá mạnh' },
+                { front: 'Bạch Thược trong Quế Chi Thang - Vai trò & Chức năng', back: 'Vai trò: THẦN\n\nChức năng:\n- Chua, liễm ấm\n- Liễm âm dưỡng doanh\n- Dưỡng huyết nhu can\n\n→ Kết hợp Quế Chi tạo "nhất tán nhất liễm" điều hòa doanh vệ' },
+                { front: 'Sinh Khương & Đại Táo - Vai trò trong Quế Chi Thang', back: 'Sinh Khương (TÁ):\n- Cay ấm\n- Trợ Quế Chi tản biểu tà\n- Hòa Vị chỉ nôn\n\nĐại Táo (TÁ):\n- Ngọt bình\n- Ích khí kiện Tỳ\n- Dưỡng doanh khí\n\nKhương + Táo = Bổ ích Tỳ Vị, bảo vệ trung tiêu' },
+                { front: 'Cơ chế "Điều hòa doanh vệ" của Quế Chi Thang', back: 'Quế Chi (cay ấm, TÁN) + Bạch Thược (chua, LIỄM)\n\n→ Một dương một âm\n→ Một tán một liễm\n\n✓ Quế Chi trợ vệ khí, giải biểu\n✓ Bạch Thược dưỡng doanh, liễm âm\n\n→ Vệ không phát tán quá (mất thêm mồ hôi)\n→ Doanh âm được bảo tồn\n\n= ĐIỀU HÒA DOANH VỆ' },
+                { front: 'Vì sao Quế Chi Thang có triệu chứng "nôn khan"?', back: 'Cơ chế:\n\n1. Phong tà phạm biểu\n2. → Phế khí bị ảnh hưởng, không túc giáng\n3. → Vị khí cũng thất hòa giáng (Phế & Vị đều thuộc khí cơ giáng)\n4. → Khí nghịch lên trên\n5. → NÔN KHAN, nghẹt mũi\n\nĐây là liên quan tạng phủ theo kinh lạc YHCT' },
+                { front: 'Chống chỉ định Quế Chi Thang', back: '❌ Biểu THỰC, không ra mồ hôi\n❌ Biểu hàn lý nhiệt, không ra mồ hôi, bực bội\n\n→ Quế Chi Thang dùng cho biểu HƯ (đã ra mồ hôi), không phù hợp biểu thực' },
+                { front: 'Gia giảm: Ho suyễn + phong hàn', back: 'Triệu chứng: Quế Chi Thang chứng + ho suyễn\n\nGia giảm: THÊM Hậu Phác 06g + Hạnh Nhân 06g\n\n→ Quế Chi Gia Hậu Phác Hạnh Nhân Thang\n\nCông năng: Giải cơ phát biểu, giáng khí bình suyễn\n\nLý do: Hậu Phác hành khí trừ mãn, Hạnh Nhân giáng khí bình suyễn' },
+                { front: 'Vì sao Quế Chi Thang trị "biểu hư" lại phát hãn được mà không làm hư thêm?', back: 'Cơ chế tinh tế:\n\n1. Bạch Thược liễm âm → bảo tồn doanh huyết, không mất mồ hôi quá\n\n2. Sinh Khương + Đại Táo → bổ ích Tỳ Vị, tạo nguồn sinh khí huyết\n\n3. Quế Chi "giải cơ" (nhẹ hơn "phát hãn") → chỉ điều hòa vệ khí\n\n→ VỪA TRỪ TÀ VỪA GIỮ CHÁNH' },
+                { front: 'Cách dùng Quế Chi Thang', back: 'Sắc uống NÓNG\n\n(Không phức tạp như Ma Hoàng Thang)\n\nLưu ý: Uống khi còn ấm để trợ dương khí, giúp giải cơ phát biểu' },
+                { front: 'Cơ chế Quân-Thần-Tá-Sứ của Quế Chi Thang', back: 'QUÂN: Quế Chi - giải cơ, ôn kinh, tản hàn\n\nTHẦN: Bạch Thược - liễm âm dưỡng doanh\n\nTÁ: \n- Sinh Khương: trợ giải biểu, hòa Vị\n- Đại Táo: ích khí kiện Tỳ\n\nSỨ: Cam Thảo - ích khí hòa trung, điều hòa các vị' },
+                { front: 'Xử trí khi dùng Quế Chi Thang: Mồ hôi càng nhiều, mệt mỏi hơn', back: 'Nguyên nhân: Khí huyết QUÁ HƯ, không còn chịu được thuốc giải biểu\n\nXử trí:\n❌ NGƯNG Quế Chi Thang\n✓ Chuyển sang bài BỔ KHÍ CỐ BIỂU\n\nVí dụ: Ngọc Bình Phong Tán (Hoàng Kỳ, Bạch Truật, Phòng Phong)\n\n→ Trước hết bồi bổ chánh khí, sau đó tà tự giải' },
+                { front: 'Phân biệt biểu THỰC vs biểu HƯ - Cơ chế bệnh sinh', back: 'BIỂU THỰC (Ma Hoàng Thang):\n- Hàn tà MẠNH\n- Vệ khí kháng tà quyết liệt\n- Tấu lý ĐÓNG chặt\n- → KHÔNG ra mồ hôi\n- Cần phát hãn MẠNH\n\nBIỂU HƯ (Quế Chi Thang):\n- Vệ khí ĐÃ YẾU (phong sơ tiết)\n- Tấu lý MỞ\n- Doanh khí thoát ra\n- → RA mồ hôi\n- Cần điều hòa, không phát tán quá' },
+                { front: 'Biến thể đặc biệt: Quế Chi Gia Bạch Thược Thang', back: 'Chỉ định: Quế Chi Thang chứng + mất ngủ, hồi hộp, lo âu\n\nGia giảm: TĂNG liều Bạch Thược + Cam Thảo\n\n→ Quế Chi Gia Bạch Thược Thang\n\nCông năng:\n- Giải biểu\n- Dưỡng âm huyết\n- Hòa can giải cân\n- An thần\n\nLý do: Bạch Thược dưỡng huyết nhu can, Cam Thảo hòa trung giải cấn' }
+            ]
+        };
+
+        // === COMPONENTS ===
+        
+        // Progress Circle Component
+        function ProgressCircle({ progress, size = 120 }) {
+            const strokeWidth = 8;
+            const radius = (size - strokeWidth) / 2;
+            const circumference = radius * 2 * Math.PI;
+            const offset = circumference - (progress / 100) * circumference;
+            
+            return (
+                <svg width={size} height={size} className="transform -rotate-90">
+                    <circle
+                        cx={size / 2}
+                        cy={size / 2}
+                        r={radius}
+                        stroke="#f3e9dc"
+                        strokeWidth={strokeWidth}
+                        fill="none"
+                    />
+                    <circle
+                        cx={size / 2}
+                        cy={size / 2}
+                        r={radius}
+                        stroke="#b8860b"
+                        strokeWidth={strokeWidth}
+                        fill="none"
+                        strokeDasharray={circumference}
+                        strokeDashoffset={offset}
+                        className="progress-ring"
+                    />
+                    <text
+                        x="50%"
+                        y="50%"
+                        textAnchor="middle"
+                        dy=".3em"
+                        className="transform rotate-90"
+                        style={{ transformOrigin: 'center' }}
+                        fill="#b8860b"
+                        fontSize="24"
+                        fontWeight="600"
+                    >
+                        {Math.round(progress)}%
+                    </text>
+                </svg>
+            );
+        }
+
+        // Main App Component
+        function App() {
+            const [currentView, setCurrentView] = useState('home');
+            const [selectedFormula, setSelectedFormula] = useState(null);
+            const [userProgress, setUserProgress] = useState(() => {
+                const saved = localStorage.getItem('phuong-te-progress');
+                return saved ? JSON.parse(saved) : {};
+            });
+
+            useEffect(() => {
+                localStorage.setItem('phuong-te-progress', JSON.stringify(userProgress));
+            }, [userProgress]);
+
+            const updateProgress = (formulaId, type, data) => {
+                setUserProgress(prev => ({
+                    ...prev,
+                    [formulaId]: {
+                        ...prev[formulaId],
+                        [type]: data
+                    }
+                }));
+            };
+
+            return (
+                <div className="min-h-screen bg-gradient-to-br from-amber-50 via-orange-50 to-yellow-50">
+                    {currentView === 'home' && (
+                        <HomePage 
+                            formulas={FORMULAS_DATA}
+                            userProgress={userProgress}
+                            onSelectFormula={(formula) => {
+                                setSelectedFormula(formula);
+                                setCurrentView('detail');
+                            }}
+                            onNavigate={setCurrentView}
+                        />
+                    )}
+                    
+                    {currentView === 'detail' && selectedFormula && (
+                        <FormulaDetail 
+                            formula={selectedFormula}
+                            onBack={() => setCurrentView('home')}
+                            onNavigate={(view) => {
+                                if (view === 'flashcard' || view === 'quiz') {
+                                    setCurrentView(view);
+                                }
+                            }}
+                        />
+                    )}
+                    
+                    {currentView === 'flashcard' && selectedFormula && (
+                        <FlashcardView 
+                            formula={selectedFormula}
+                            cards={FLASHCARDS[selectedFormula.id]}
+                            onBack={() => setCurrentView('detail')}
+                            userProgress={userProgress[selectedFormula.id]?.flashcards || {}}
+                            updateProgress={(data) => updateProgress(selectedFormula.id, 'flashcards', data)}
+                        />
+                    )}
+                    
+                    {currentView === 'quiz' && selectedFormula && (
+                        <QuizView 
+                            formula={selectedFormula}
+                            questions={MCQ_QUESTIONS[selectedFormula.id]}
+                            onBack={() => setCurrentView('detail')}
+                            userProgress={userProgress[selectedFormula.id]?.quiz || {}}
+                            updateProgress={(data) => updateProgress(selectedFormula.id, 'quiz', data)}
+                        />
+                    )}
+                </div>
+            );
+        }
+
+        // Home Page Component
+        function HomePage({ formulas, userProgress, onSelectFormula, onNavigate }) {
+            const [searchTerm, setSearchTerm] = useState('');
+            
+            const filteredFormulas = formulas.filter(f => 
+                f.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
+                f.group.toLowerCase().includes(searchTerm.toLowerCase()) ||
+                f.thanhPhan.some(tp => tp.name.toLowerCase().includes(searchTerm.toLowerCase()))
+            );
+
+            const getFormulaProgress = (formulaId) => {
+                const progress = userProgress[formulaId];
+                if (!progress) return 0;
+                
+                const flashcardsDone = Object.keys(progress.flashcards || {}).length;
+                const totalFlashcards = FLASHCARDS[formulaId]?.length || 1;
+                const quizScore = progress.quiz?.score || 0;
+                
+                return ((flashcardsDone / totalFlashcards) * 50) + (quizScore / 10 * 50);
+            };
+
+            return (
+                <div className="container mx-auto px-4 py-8 max-w-7xl">
+                    {/* Header */}
+                    <header className="text-center mb-12">
+                        <h1 className="text-5xl font-bold title-font text-amber-900 mb-4">
+                            Phương Tễ Học
+                        </h1>
+                        <p className="text-xl text-amber-700 mb-2">Hệ Thống Học Tập Tương Tác</p>
+                        <p className="text-sm text-amber-600">Y Học Cổ Truyền - Đại Học Y Dược TP.HCM</p>
+                    </header>
+
+                    {/* Search Bar */}
+                    <div className="mb-8 max-w-2xl mx-auto">
+                        <input
+                            type="text"
+                            placeholder="🔍 Tìm kiếm bài thuốc, vị thuốc, triệu chứng..."
+                            className="w-full px-6 py-4 rounded-xl border-2 border-amber-200 focus:border-amber-400 focus:outline-none text-lg"
+                            value={searchTerm}
+                            onChange={(e) => setSearchTerm(e.target.value)}
+                        />
+                    </div>
+
+                    {/* Formula Cards */}
+                    <div className="grid md:grid-cols-2 gap-6 mb-8">
+                        {filteredFormulas.map(formula => {
+                            const progress = getFormulaProgress(formula.id);
+                            
+                            return (
+                                <div
+                                    key={formula.id}
+                                    onClick={() => onSelectFormula(formula)}
+                                    className="bg-white rounded-xl p-6 card-shadow hover:scale-105 transition-all cursor-pointer border-2 border-amber-100"
+                                >
+                                    <div className="flex justify-between items-start mb-4">
+                                        <div className="flex-1">
+                                            <h2 className="text-2xl font-bold text-amber-900 mb-1 title-font">
+                                                {formula.name}
+                                            </h2>
+                                            <p className="text-lg text-amber-600 mb-2">{formula.nameHan}</p>
+                                            <div className="flex flex-wrap gap-2 mb-3">
+                                                <span className="px-3 py-1 bg-amber-100 text-amber-800 rounded-full text-sm">
+                                                    {formula.group}
+                                                </span>
+                                                <span className="px-3 py-1 bg-orange-100 text-orange-800 rounded-full text-sm">
+                                                    {formula.subgroup}
+                                                </span>
+                                            </div>
+                                        </div>
+                                        <div className="ml-4">
+                                            <ProgressCircle progress={progress} size={80} />
+                                        </div>
+                                    </div>
+                                    
+                                    <p className="text-amber-800 font-medium mb-3">
+                                        📋 {formula.congNang}
+                                    </p>
+                                    
+                                    <div className="text-sm text-gray-600 mb-3">
+                                        <strong>Thành phần chính:</strong> {formula.thanhPhan.map(tp => tp.name.split(' ')[0]).join(', ')}
+                                    </div>
+                                    
+                                    <div className="text-sm text-gray-500">
+                                        <strong>Nguồn:</strong> {formula.origin}
+                                    </div>
+                                </div>
+                            );
+                        })}
+                    </div>
+
+                    {/* Footer */}
+                    <footer className="text-center mt-12 text-sm text-amber-600">
+                        <p>💡 Dữ liệu trích xuất từ Giáo trình Phương Tễ Học - Bộ môn Y học Cổ truyền, ĐHYD TP.HCM</p>
+                        <p className="mt-2">⚠️ Nội dung chỉ phục vụ mục đích học tập, không thay thế tư vấn y tế chuyên nghiệp</p>
+                    </footer>
+                </div>
+            );
+        }
+
+        // Formula Detail Component
+        function FormulaDetail({ formula, onBack, onNavigate }) {
+            return (
+                <div className="min-h-screen bg-gradient-to-br from-amber-50 via-orange-50 to-yellow-50">
+                    <div className="container mx-auto px-4 py-8 max-w-6xl">
+                        {/* Back Button */}
+                        <button
+                            onClick={onBack}
+                            className="mb-6 px-6 py-3 bg-white rounded-lg card-shadow hover:bg-amber-50 transition-colors flex items-center gap-2 text-amber-900 font-medium"
+                        >
+                            ← Quay lại danh sách
+                        </button>
+
+                        {/* Title Card */}
+                        <div className="bg-gradient-to-r from-amber-600 to-orange-600 rounded-xl p-8 mb-6 text-white card-shadow">
+                            <h1 className="text-4xl font-bold title-font mb-2">{formula.name}</h1>
+                            <p className="text-2xl mb-4">{formula.nameHan}</p>
+                            <div className="flex flex-wrap gap-3">
+                                <span className="px-4 py-2 bg-white/20 rounded-full backdrop-blur-sm">
+                                    {formula.origin}
+                                </span>
+                                <span className="px-4 py-2 bg-white/20 rounded-full backdrop-blur-sm">
+                                    {formula.group}
+                                </span>
+                                <span className="px-4 py-2 bg-white/20 rounded-full backdrop-blur-sm">
+                                    {formula.subgroup}
+                                </span>
+                            </div>
+                        </div>
+
+                        {/* Quick Actions */}
+                        <div className="grid md:grid-cols-2 gap-4 mb-6">
+                            <button
+                                onClick={() => onNavigate('flashcard')}
+                                className="bg-blue-500 hover:bg-blue-600 text-white p-6 rounded-xl card-shadow transition-all hover:scale-105 flex items-center justify-center gap-3 text-lg font-semibold"
+                            >
+                                🃏 Luyện Flashcard
+                            </button>
+                            <button
+                                onClick={() => onNavigate('quiz')}
+                                className="bg-green-500 hover:bg-green-600 text-white p-6 rounded-xl card-shadow transition-all hover:scale-105 flex items-center justify-center gap-3 text-lg font-semibold"
+                            >
+                                📝 Làm Bài Trắc Nghiệm
+                            </button>
+                        </div>
+
+                        {/* Content Sections */}
+                        <div className="space-y-6">
+                            {/* Công năng & Chủ trị */}
+                            <div className="bg-white rounded-xl p-6 card-shadow">
+                                <h2 className="text-2xl font-bold text-amber-900 mb-4 title-font">📋 Công Năng & Chủ Trị</h2>
+                                <div className="space-y-4">
+                                    <div>
+                                        <h3 className="font-semibold text-amber-800 mb-2">Công năng:</h3>
+                                        <p className="text-lg text-amber-900 font-medium">{formula.congNang}</p>
+                                    </div>
+                                    <div>
+                                        <h3 className="font-semibold text-amber-800 mb-2">Chủ trị:</h3>
+                                        <p className="text-gray-700 mb-2">{formula.chuTri.description}</p>
+                                        <div className="bg-amber-50 p-4 rounded-lg">
+                                            <p className="font-medium text-amber-900 mb-2">Triệu chứng:</p>
+                                            <ul className="list-disc list-inside space-y-1 text-gray-700">
+                                                {formula.chuTri.symptoms.map((s, i) => (
+                                                    <li key={i}>{s}</li>
+                                                ))}
+                                            </ul>
+                                            <p className="mt-3"><strong>Lưỡi:</strong> {formula.chuTri.tongue}</p>
+                                            <p><strong>Mạch:</strong> {formula.chuTri.pulse}</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            {/* Thành phần */}
+                            <div className="bg-white rounded-xl p-6 card-shadow">
+                                <h2 className="text-2xl font-bold text-amber-900 mb-4 title-font">💊 Thành Phần & Phân Tích</h2>
+                                <div className="overflow-x-auto">
+                                    <table className="w-full">
+                                        <thead className="bg-amber-100">
+                                            <tr>
+                                                <th className="px-4 py-3 text-left font-semibold text-amber-900">Vị Thuốc</th>
+                                                <th className="px-4 py-3 text-left font-semibold text-amber-900">Liều Lượng</th>
+                                                <th className="px-4 py-3 text-left font-semibold text-amber-900">Vai Trò</th>
+                                                <th className="px-4 py-3 text-left font-semibold text-amber-900">Chức Năng</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody className="divide-y divide-amber-100">
+                                            {formula.thanhPhan.map((tp, i) => (
+                                                <tr key={i} className="hover:bg-amber-50">
+                                                    <td className="px-4 py-3 font-medium text-gray-900">{tp.name}</td>
+                                                    <td className="px-4 py-3 text-amber-700 font-semibold">{tp.dose}</td>
+                                                    <td className="px-4 py-3">
+                                                        <span className={`px-3 py-1 rounded-full text-sm font-medium ${
+                                                            tp.role === 'Quân' ? 'bg-red-100 text-red-800' :
+                                                            tp.role === 'Thần' ? 'bg-blue-100 text-blue-800' :
+                                                            tp.role === 'Tá' ? 'bg-green-100 text-green-800' :
+                                                            'bg-purple-100 text-purple-800'
+                                                        }`}>
+                                                            {tp.role}
+                                                        </span>
+                                                    </td>
+                                                    <td className="px-4 py-3 text-gray-700">{tp.function}</td>
+                                                </tr>
+                                            ))}
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                            {/* Quân Thần Tá Sứ */}
+                            <div className="bg-white rounded-xl p-6 card-shadow">
+                                <h2 className="text-2xl font-bold text-amber-900 mb-4 title-font">⚖️ Phân Tích Quân – Thần – Tá – Sứ</h2>
+                                <div className="grid md:grid-cols-2 gap-4">
+                                    <div className="bg-red-50 p-4 rounded-lg border-l-4 border-red-500">
+                                        <h3 className="font-bold text-red-900 mb-2">👑 Quân (君)</h3>
+                                        <p className="text-gray-700">{formula.quanThanTaSu.quan}</p>
+                                    </div>
+                                    <div className="bg-blue-50 p-4 rounded-lg border-l-4 border-blue-500">
+                                        <h3 className="font-bold text-blue-900 mb-2">🤝 Thần (臣)</h3>
+                                        <p className="text-gray-700">{formula.quanThanTaSu.than}</p>
+                                    </div>
+                                    <div className="bg-green-50 p-4 rounded-lg border-l-4 border-green-500">
+                                        <h3 className="font-bold text-green-900 mb-2">🛡️ Tá (佐)</h3>
+                                        <p className="text-gray-700">{formula.quanThanTaSu.ta}</p>
+                                    </div>
+                                    <div className="bg-purple-50 p-4 rounded-lg border-l-4 border-purple-500">
+                                        <h3 className="font-bold text-purple-900 mb-2">📮 Sứ (使)</h3>
+                                        <p className="text-gray-700">{formula.quanThanTaSu.su}</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            {/* Cơ chế bệnh sinh */}
+                            <div className="bg-white rounded-xl p-6 card-shadow">
+                                <h2 className="text-2xl font-bold text-amber-900 mb-4 title-font">🧬 Cơ Chế Bệnh Sinh</h2>
+                                <p className="text-gray-700 leading-relaxed">{formula.coCheBenhSinh}</p>
+                            </div>
+
+                            {/* Cách dùng */}
+                            <div className="bg-white rounded-xl p-6 card-shadow">
+                                <h2 className="text-2xl font-bold text-amber-900 mb-4 title-font">⚗️ Cách Dùng & Bào Chế</h2>
+                                <p className="text-gray-700 leading-relaxed whitespace-pre-line">{formula.cachDung}</p>
+                            </div>
+
+                            {/* Chống chỉ định */}
+                            {formula.chongChiDinh && formula.chongChiDinh.length > 0 && (
+                                <div className="bg-red-50 rounded-xl p-6 card-shadow border-2 border-red-200">
+                                    <h2 className="text-2xl font-bold text-red-900 mb-4 title-font">⚠️ Chống Chỉ Định</h2>
+                                    <ul className="list-disc list-inside space-y-2 text-gray-700">
+                                        {formula.chongChiDinh.map((cc, i) => (
+                                            <li key={i}>{cc}</li>
+                                        ))}
+                                    </ul>
+                                </div>
+                            )}
+
+                            {/* Gia giảm */}
+                            {formula.giaGiam && formula.giaGiam.length > 0 && (
+                                <div className="bg-white rounded-xl p-6 card-shadow">
+                                    <h2 className="text-2xl font-bold text-amber-900 mb-4 title-font">🔄 Gia Giảm</h2>
+                                    <div className="space-y-4">
+                                        {formula.giaGiam.map((gg, i) => (
+                                            <div key={i} className="bg-amber-50 p-4 rounded-lg">
+                                                <p className="font-semibold text-amber-900 mb-2">Tình huống:</p>
+                                                <p className="text-gray-700 mb-3">{gg.condition}</p>
+                                                <p className="font-semibold text-amber-900 mb-2">Gia giảm:</p>
+                                                <p className="text-gray-700 mb-2">{gg.modification}</p>
+                                                {gg.newName && (
+                                                    <p className="text-blue-700 font-medium">→ {gg.newName} ({gg.source})</p>
+                                                )}
+                                                {gg.congNang && (
+                                                    <p className="text-gray-600 mt-2"><strong>Công năng:</strong> {gg.congNang}</p>
+                                                )}
+                                                {gg.chiDinh && (
+                                                    <p className="text-gray-600"><strong>Chỉ định:</strong> {gg.chiDinh}</p>
+                                                )}
+                                            </div>
+                                        ))}
+                                    </div>
+                                </div>
+                            )}
+
+                            {/* Phụ phương */}
+                            {formula.phuPhuong && formula.phuPhuong.length > 0 && (
+                                <div className="bg-white rounded-xl p-6 card-shadow">
+                                    <h2 className="text-2xl font-bold text-amber-900 mb-4 title-font">📚 Phụ Phương</h2>
+                                    <div className="space-y-4">
+                                        {formula.phuPhuong.map((pp, i) => (
+                                            <div key={i} className="bg-blue-50 p-4 rounded-lg border-l-4 border-blue-500">
+                                                <h3 className="font-bold text-blue-900 mb-2">{pp.name}</h3>
+                                                <p className="text-gray-600 text-sm mb-2"><strong>Nguồn:</strong> {pp.source}</p>
+                                                <p className="text-gray-700 mb-2"><strong>Thành phần:</strong> {pp.composition}</p>
+                                                <p className="text-gray-700 mb-2"><strong>Cách dùng:</strong> {pp.usage}</p>
+                                                <p className="text-gray-700 mb-2"><strong>Công năng:</strong> {pp.congNang}</p>
+                                                <p className="text-gray-700"><strong>Chỉ định:</strong> {pp.chiDinh}</p>
+                                            </div>
+                                        ))}
+                                    </div>
+                                </div>
+                            )}
+                        </div>
+                    </div>
+                </div>
+            );
+        }
+
+        // Flashcard View Component
+        function FlashcardView({ formula, cards, onBack, userProgress, updateProgress }) {
+            const [currentIndex, setCurrentIndex] = useState(0);
+            const [isFlipped, setIsFlipped] = useState(false);
+            const [mode, setMode] = useState('all'); // 'all', 'review'
+            const [masteredCards, setMasteredCards] = useState(userProgress.mastered || []);
+
+            const filteredCards = mode === 'review' 
+                ? cards.filter((_, i) => !masteredCards.includes(i))
+                : cards;
+
+            const handleNext = () => {
+                setIsFlipped(false);
+                setCurrentIndex((prev) => (prev + 1) % filteredCards.length);
+            };
+
+            const handlePrev = () => {
+                setIsFlipped(false);
+                setCurrentIndex((prev) => (prev - 1 + filteredCards.length) % filteredCards.length);
+            };
+
+            const handleMastered = () => {
+                const actualIndex = cards.indexOf(filteredCards[currentIndex]);
+                if (!masteredCards.includes(actualIndex)) {
+                    const newMastered = [...masteredCards, actualIndex];
+                    setMasteredCards(newMastered);
+                    updateProgress({ mastered: newMastered });
+                }
+                handleNext();
+            };
+
+            const handleNeedReview = () => {
+                const actualIndex = cards.indexOf(filteredCards[currentIndex]);
+                const newMastered = masteredCards.filter(i => i !== actualIndex);
+                setMasteredCards(newMastered);
+                updateProgress({ mastered: newMastered });
+                handleNext();
+            };
+
+            const progress = (masteredCards.length / cards.length) * 100;
+
+            if (filteredCards.length === 0) {
+                return (
+                    <div className="min-h-screen flex items-center justify-center">
+                        <div className="text-center">
+                            <div className="text-6xl mb-4">🎉</div>
+                            <h2 className="text-3xl font-bold text-amber-900 mb-4">Xuất sắc!</h2>
+                            <p className="text-xl text-gray-700 mb-6">Bạn đã làm chủ tất cả flashcard!</p>
+                            <button
+                                onClick={() => {
+                                    setMode('all');
+                                    setCurrentIndex(0);
+                                }}
+                                className="px-6 py-3 bg-amber-600 text-white rounded-lg hover:bg-amber-700"
+                            >
+                                Ôn tập lại tất cả
+                            </button>
+                            <button
+                                onClick={onBack}
+                                className="ml-4 px-6 py-3 bg-gray-600 text-white rounded-lg hover:bg-gray-700"
+                            >
+                                Quay lại
+                            </button>
+                        </div>
+                    </div>
+                );
+            }
+
+            return (
+                <div className="min-h-screen bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50">
+                    <div className="container mx-auto px-4 py-8 max-w-4xl">
+                        {/* Header */}
+                        <div className="flex justify-between items-center mb-6">
+                            <button
+                                onClick={onBack}
+                                className="px-6 py-3 bg-white rounded-lg card-shadow hover:bg-gray-50"
+                            >
+                                ← Quay lại
+                            </button>
+                            <div className="text-center">
+                                <ProgressCircle progress={progress} size={80} />
+                                <p className="text-sm text-gray-600 mt-2">
+                                    {masteredCards.length}/{cards.length} thẻ đã thuộc
+                                </p>
+                            </div>
+                            <div className="flex gap-2">
+                                <button
+                                    onClick={() => setMode('all')}
+                                    className={`px-4 py-2 rounded-lg ${mode === 'all' ? 'bg-blue-600 text-white' : 'bg-white'}`}
+                                >
+                                    Tất cả
+                                </button>
+                                <button
+                                    onClick={() => {
+                                        setMode('review');
+                                        setCurrentIndex(0);
+                                    }}
+                                    className={`px-4 py-2 rounded-lg ${mode === 'review' ? 'bg-orange-600 text-white' : 'bg-white'}`}
+                                >
+                                    Cần ôn ({cards.length - masteredCards.length})
+                                </button>
+                            </div>
+                        </div>
+
+                        <h1 className="text-3xl font-bold text-center text-blue-900 mb-8 title-font">
+                            🃏 Flashcard: {formula.name}
+                        </h1>
+
+                        {/* Flashcard */}
+                        <div className="mb-8">
+                            <div
+                                className={`flip-card ${isFlipped ? 'flipped' : ''}`}
+                                style={{ height: '400px' }}
+                                onClick={() => setIsFlipped(!isFlipped)}
+                            >
+                                <div className="flip-card-inner">
+                                    <div className="flip-card-front bg-gradient-to-br from-blue-500 to-indigo-600 card-shadow flex items-center justify-center cursor-pointer">
+                                        <div className="text-center px-8">
+                                            <p className="text-white text-3xl font-bold whitespace-pre-line">
+                                                {filteredCards[currentIndex].front}
+                                            </p>
+                                            <p className="text-blue-100 mt-6">👆 Nhấn để lật thẻ</p>
+                                        </div>
+                                    </div>
+                                    <div className="flip-card-back bg-gradient-to-br from-purple-500 to-pink-600 card-shadow flex items-center justify-center cursor-pointer overflow-y-auto">
+                                        <div className="text-center px-8">
+                                            <p className="text-white text-xl whitespace-pre-line leading-relaxed">
+                                                {filteredCards[currentIndex].back}
+                                            </p>
+                                            <p className="text-purple-100 mt-6">👆 Nhấn để lật lại</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        {/* Controls */}
+                        <div className="flex justify-center gap-4 mb-6">
+                            <button
+                                onClick={handlePrev}
+                                className="px-8 py-4 bg-white rounded-lg card-shadow hover:bg-gray-50 font-semibold text-lg"
+                            >
+                                ← Trước
+                            </button>
+                            <button
+                                onClick={handleNext}
+                                className="px-8 py-4 bg-white rounded-lg card-shadow hover:bg-gray-50 font-semibold text-lg"
+                            >
+                                Sau →
+                            </button>
+                        </div>
+
+                        {/* Mastery Buttons */}
+                        <div className="flex justify-center gap-4">
+                            <button
+                                onClick={handleNeedReview}
+                                className="px-6 py-3 bg-orange-500 text-white rounded-lg hover:bg-orange-600 font-medium"
+                            >
+                                🔄 Cần ôn lại
+                            </button>
+                            <button
+                                onClick={handleMastered}
+                                className="px-6 py-3 bg-green-500 text-white rounded-lg hover:bg-green-600 font-medium"
+                            >
+                                ✓ Đã thuộc
+                            </button>
+                        </div>
+
+                        <div className="text-center mt-6 text-gray-600">
+                            Thẻ {currentIndex + 1} / {filteredCards.length}
+                        </div>
+                    </div>
+                </div>
+            );
+        }
+
+        // Quiz View Component
+        function QuizView({ formula, questions, onBack, userProgress, updateProgress }) {
+            const [currentQuestion, setCurrentQuestion] = useState(0);
+            const [selectedAnswer, setSelectedAnswer] = useState(null);
+            const [showExplanation, setShowExplanation] = useState(false);
+            const [answers, setAnswers] = useState([]);
+            const [quizComplete, setQuizComplete] = useState(false);
+
+            const handleAnswer = (index) => {
+                setSelectedAnswer(index);
+                setShowExplanation(true);
+                
+                const isCorrect = index === questions[currentQuestion].correct;
+                setAnswers([...answers, isCorrect]);
+            };
+
+            const handleNext = () => {
+                if (currentQuestion < questions.length - 1) {
+                    setCurrentQuestion(currentQuestion + 1);
+                    setSelectedAnswer(null);
+                    setShowExplanation(false);
+                } else {
+                    const score = answers.filter(a => a).length;
+                    updateProgress({ score, total: questions.length, date: new Date().toISOString() });
+                    setQuizComplete(true);
+                }
+            };
+
+            if (quizComplete) {
+                const score = answers.filter(a => a).length;
+                const percentage = (score / questions.length) * 100;
+
+                return (
+                    <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-green-50 via-emerald-50 to-teal-50">
+                        <div className="bg-white rounded-xl p-12 card-shadow max-w-2xl text-center">
+                            <div className="text-6xl mb-6">
+                                {percentage >= 80 ? '🎉' : percentage >= 60 ? '👍' : '📚'}
+                            </div>
+                            <h2 className="text-4xl font-bold text-green-900 mb-4">
+                                {percentage >= 80 ? 'Xuất sắc!' : percentage >= 60 ? 'Khá tốt!' : 'Cần cố gắng thêm!'}
+                            </h2>
+                            <div className="mb-8">
+                                <ProgressCircle progress={percentage} size={150} />
+                            </div>
+                            <p className="text-2xl text-gray-700 mb-8">
+                                Điểm: {score}/{questions.length} ({Math.round(percentage)}%)
+                            </p>
+                            <div className="flex gap-4 justify-center">
+                                <button
+                                    onClick={() => {
+                                        setCurrentQuestion(0);
+                                        setSelectedAnswer(null);
+                                        setShowExplanation(false);
+                                        setAnswers([]);
+                                        setQuizComplete(false);
+                                    }}
+                                    className="px-8 py-4 bg-green-600 text-white rounded-lg hover:bg-green-700 text-lg font-semibold"
+                                >
+                                    Làm lại
+                                </button>
+                                <button
+                                    onClick={onBack}
+                                    className="px-8 py-4 bg-gray-600 text-white rounded-lg hover:bg-gray-700 text-lg font-semibold"
+                                >
+                                    Quay lại
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                );
+            }
+
+            const q = questions[currentQuestion];
+            const isCorrect = selectedAnswer === q.correct;
+
+            return (
+                <div className="min-h-screen bg-gradient-to-br from-green-50 via-emerald-50 to-teal-50">
+                    <div className="container mx-auto px-4 py-8 max-w-4xl">
+                        {/* Header */}
+                        <div className="flex justify-between items-center mb-6">
+                            <button
+                                onClick={onBack}
+                                className="px-6 py-3 bg-white rounded-lg card-shadow hover:bg-gray-50"
+                            >
+                                ← Quay lại
+                            </button>
+                            <div className="text-lg font-semibold text-gray-700">
+                                Câu {currentQuestion + 1} / {questions.length}
+                            </div>
+                        </div>
+
+                        <h1 className="text-3xl font-bold text-center text-green-900 mb-8 title-font">
+                            📝 Trắc Nghiệm: {formula.name}
+                        </h1>
+
+                        {/* Question Card */}
+                        <div className="bg-white rounded-xl p-8 card-shadow mb-6">
+                            <div className="flex items-start gap-3 mb-6">
+                                <span className={`px-3 py-1 rounded-full text-sm font-medium ${
+                                    q.bloomLevel === 2 ? 'bg-blue-100 text-blue-800' :
+                                    q.bloomLevel === 3 ? 'bg-purple-100 text-purple-800' :
+                                    'bg-red-100 text-red-800'
+                                }`}>
+                                    Mức {q.bloomLevel} - {q.bloomLevel === 2 ? 'Hiểu' : q.bloomLevel === 3 ? 'Vận dụng' : 'Phân tích'}
+                                </span>
+                            </div>
+                            
+                            <p className="text-xl text-gray-800 mb-6 leading-relaxed">
+                                {q.question}
+                            </p>
+
+                            <div className="space-y-3">
+                                {q.options.map((option, index) => {
+                                    const isSelected = selectedAnswer === index;
+                                    const isCorrectAnswer = index === q.correct;
+                                    
+                                    let bgColor = 'bg-gray-50 hover:bg-gray-100';
+                                    if (showExplanation) {
+                                        if (isCorrectAnswer) bgColor = 'bg-green-100 border-green-500';
+                                        else if (isSelected) bgColor = 'bg-red-100 border-red-500';
+                                    } else if (isSelected) {
+                                        bgColor = 'bg-blue-100 border-blue-500';
+                                    }
+
+                                    return (
+                                        <button
+                                            key={index}
+                                            onClick={() => !showExplanation && handleAnswer(index)}
+                                            disabled={showExplanation}
+                                            className={`w-full text-left p-4 rounded-lg border-2 transition-all ${bgColor} ${
+                                                showExplanation ? 'cursor-not-allowed' : 'cursor-pointer'
+                                            }`}
+                                        >
+                                            <div className="flex items-start gap-3">
+                                                <span className="font-bold text-gray-700 mt-1">
+                                                    {String.fromCharCode(65 + index)}.
+                                                </span>
+                                                <span className="flex-1">{option}</span>
+                                                {showExplanation && isCorrectAnswer && <span className="text-green-600 text-xl">✓</span>}
+                                                {showExplanation && isSelected && !isCorrectAnswer && <span className="text-red-600 text-xl">✗</span>}
+                                            </div>
+                                        </button>
+                                    );
+                                })}
+                            </div>
+
+                            {showExplanation && (
+                                <div className={`mt-6 p-6 rounded-lg ${isCorrect ? 'bg-green-50 border-2 border-green-200' : 'bg-red-50 border-2 border-red-200'}`}>
+                                    <h3 className={`font-bold text-lg mb-3 ${isCorrect ? 'text-green-900' : 'text-red-900'}`}>
+                                        {isCorrect ? '✓ Chính xác!' : '✗ Chưa đúng'}
+                                    </h3>
+                                    <p className="text-gray-700 leading-relaxed whitespace-pre-line">
+                                        <strong>Giải thích:</strong> {q.explanation}
+                                    </p>
+                                </div>
+                            )}
+                        </div>
+
+                        {/* Next Button */}
+                        {showExplanation && (
+                            <div className="flex justify-center">
+                                <button
+                                    onClick={handleNext}
+                                    className="px-12 py-4 bg-green-600 text-white rounded-lg hover:bg-green-700 text-lg font-semibold"
+                                >
+                                    {currentQuestion < questions.length - 1 ? 'Câu tiếp theo →' : 'Xem kết quả'}
+                                </button>
+                            </div>
+                        )}
+                    </div>
+                </div>
+            );
+        }
+
+        // Render App
+        ReactDOM.render(<App />, document.getElementById('root'));
+    </script>
+</body>
+</html>
