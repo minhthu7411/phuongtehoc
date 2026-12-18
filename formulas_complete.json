@@ -1,0 +1,551 @@
+[
+  {
+    "id": "ma-hoang-thang",
+    "group": "Giải Biểu",
+    "name": "Ma Hoàng Thang",
+    "english_name": "Ephedra Decoction",
+    "source": "Thương Hàn Luận",
+    "thanh_phan": {
+      "Ma hoàng (bỏ đét)": "09g",
+      "Quế chi (bỏ vỏ)": "06g",
+      "Hạnh nhân (bỏ đầu nhọn)": "09g",
+      "Cam thảo chích": "03g"
+    },
+    "cach_dung": "Ma hoàng sắc trước với 1 lít nước, khi nước sôi bỏ bọt, cho các vị thuốc khác vào sắc còn lại khoảng 1/3. Chia ra ngày uống 2 lần. Uống nóng để mồ hôi ra đầm đẫm là được.",
+    "cong_nang": "Phát hàn giải biểu, tuyên Phế bình suyễn",
+    "chu_tri": "Chứng ngoại cảm phong hàn biểu thực, biểu hiện: sợ lạnh, phát sốt, đau đầu, đau nhức mình, không ra mồ hôi, suyễn, lưỡi trắng mỏng, mạch phù khẩn.",
+    "co_che": "Chứng này do phong hàn phạm biểu, Phế khí thất tuyên mà hình thành. Phong hàn phạm cơ biểu, vệ khí kháng tà, chính tà đấu tranh, nên sợ lạnh, phát sốt; đĩnh vệ không thông, tấu lý đóng, kinh mạch tắc trệ, nên đau đầu, đau nhức mình, không ra mồ hôi; tạng Phế chủ bì mao, hàn tà phạm biểu, Phế khí thất tuyên lên trên nên suyễn; lưỡi trắng mỏng, mạch phù khẩn đều là biểu hiện của phong hàn phạm biểu.",
+    "quan_than_ta_su": {
+      "Ma hoàng": "Quân - Cay ấm, khai tấu lý để giải biểu tán hàn, tuyên thông Phế khí để bình suyễn",
+      "Quế chi": "Thần - Cay ngọt ấm, phát hàn, lợi thủy, trợ Ma hoàng phát tán phong hàn",
+      "Hạnh nhân": "Tá - Chỉ khái, giáng khí bình suyễn",
+      "Cam thảo chích": "Sứ - Điều hòa các vị thuốc, giảm sự mạnh liệt của Ma hoàng"
+    },
+    "chong_chi_dinh": "Chứng biểu hư ra mồ hôi nhiều; ngoại cảm phong nhiệt; phụ nữ mới sinh; người mất máu nhiều.",
+    "gia_giam": "Nếu ngoại cảm phong hàn, nghẹt mũi, ho hen, khó thở, nhiều đờm có thể bỏ Quế chi gọi là bài Tam độ thang. Nếu ngoại cảm phong hàn thấp, sợ lạnh, không ra mồ hôi, nhức mỏi cơ xương, thêm Bạch truật để trị thấp gọi là bài Ma hoàng gia truật thang."
+  },
+  {
+    "id": "que-chi-thang",
+    "group": "Giải Biểu",
+    "name": "Quế Chi Thang",
+    "english_name": "Cinnamon Twig Decoction",
+    "source": "Thương Hàn Luận",
+    "thanh_phan": {
+      "Quế chi (bỏ vỏ)": "09g",
+      "Sinh khương (cắt lát)": "09g",
+      "Bạch thược": "09g",
+      "Đại táo (bỏ hạt)": "06g",
+      "Cam thảo chích": "06g"
+    },
+    "cach_dung": "Sắc uống nóng.",
+    "cong_nang": "Giải cơ phát biểu, điều hòa dĩnh vệ",
+    "chu_tri": "Chứng ngoại cảm phong hàn biểu hư, biểu hiện: sợ gió, phát sốt, đau đầu, ra mồ hôi, ngạt mũi, nôn khan, lưỡi trắng, không khát, mạch phù hoãn hoặc phù nhược.",
+    "co_che": "Chứng này do phong hàn phạm biểu, dĩnh vệ không hòa, biểu khí hư yếu. Phong tà phạm biểu, vệ dương không cố, nên sợ gió; vệ khí kháng tà nên phát sốt; dĩnh vệ bất hòa, tấu lý không mật, nên ra mồ hôi tự nhiên; phong tà thượng công, thanh khiếu bất lợi, nên đầu đau ngạt mũi; vị khí bất hòa, nên nôn khan; lưỡi trắng mỏng, mạch phù hoãn hoặc phù nhược là biểu hiện của biểu hư có hàn.",
+    "quan_than_ta_su": {
+      "Quế chi": "Quân - Phát tán phong hàn, giải biểu",
+      "Bạch thược": "Thần - Dưỡng âm huyết, điều hòa dĩnh vệ",
+      "Sinh khương": "Tá - Trợ Quế chi phát tán phong hàn",
+      "Đại táo": "Tá - Bổ tỳ ích khí, dưỡng dĩnh huyết",
+      "Cam thảo": "Sứ - Điều hòa các vị thuốc, bổ trung ích khí"
+    },
+    "chong_chi_dinh": "Chứng biểu thực không ra mồ hôi; chứng ngoại cảm phong nhiệt; chứng ôn bệnh; người âm hư hỏa vượng.",
+    "gia_giam": "Nếu hàn trọng, sợ lạnh rõ, có thể tăng Sinh khương hoặc thêm Phụ tử. Nếu phong trọng, đau đầu nhiều, có thể tăng Quế chi hoặc thêm Phòng phong, Mạn kinh tử. Nếu ra mồ hôi nhiều, có thể giảm Quế chi, Sinh khương hoặc thêm Mẫu lệ, Long cốt để liễm hãn cố biểu."
+  },
+  {
+    "id": "huong-to-am",
+    "group": "Giải Biểu",
+    "name": "Hương Tô Ẩm",
+    "english_name": "Perilla Leaf Beverage",
+    "source": "Thái Bình Huệ Dân Hòa Tễ Cục Phương",
+    "thanh_phan": {
+      "Hương phu (sao thơm)": "12g",
+      "Tô diệp": "12g",
+      "Trần bì (không bỏ lớp trắng)": "06g",
+      "Cam thảo chích": "03g"
+    },
+    "cach_dung": "Sắc uống nóng.",
+    "cong_nang": "Phát tán phong hàn, lý khí hòa trung",
+    "chu_tri": "Chứng ngoại cảm phong hàn kèm khí trệ, biểu hiện: sợ lạnh, phát sốt, đau đầu, không ra mồ hôi, ngực bụng đầy tức, nôn ói, ăn không ngon, lưỡi trắng mỏng, mạch phù.",
+    "co_che": "Chứng này do phong hàn phạm biểu, khí trệ trung tiêu. Phong hàn ở biểu nên sợ lạnh, phát sốt, đau đầu, không mồ hôi; khí trệ trung tiêu nên ngực bụng đầy, nôn ói, ăn kém; lưỡi trắng mỏng, mạch phù là biểu hiện của phong hàn ở biểu.",
+    "quan_than_ta_su": {
+      "Tô diệp": "Quân - Phát tán phong hàn, hành khí bình vị",
+      "Hương phu": "Thần - Hành khí giải uất, điều kinh chỉ thống",
+      "Trần bì": "Tá - Lý khí điều trung, táo thấp hóa đờm",
+      "Cam thảo": "Sứ - Điều hòa các vị, bổ khí hòa trung"
+    },
+    "chong_chi_dinh": "Chứng khí hư, âm hư; chứng ngoại cảm phong nhiệt.",
+    "gia_giam": "Nếu kèm đầy bụng, có thể thêm Hậu phác, Chi thực để hành khí tiêu trướng. Nếu kèm nôn nhiều, có thể thêm Bán hạ, Sinh khương để giáng nghịch chỉ ẩu."
+  },
+  {
+    "id": "tieu-thanh-long-thang",
+    "group": "Giải Biểu",
+    "name": "Tiểu Thanh Long Thang",
+    "english_name": "Minor Green Dragon Decoction",
+    "source": "Thương Hàn Luận",
+    "thanh_phan": {
+      "Ma hoàng (bỏ đét)": "09g",
+      "Quế chi (bỏ vỏ)": "09g",
+      "Tế tân": "03g",
+      "Bạch thược": "09g",
+      "Bán hạ chế": "09g",
+      "Ngũ vị tử": "09g",
+      "Can khương": "06g",
+      "Cam thảo chích": "06g"
+    },
+    "cach_dung": "Sắc uống nóng.",
+    "cong_nang": "Phát tán phong hàn, ôn Phế hóa âm",
+    "chu_tri": "Chứng ngoại cảm phong hàn, Phế hàn âm uất, biểu hiện: sợ lạnh, phát sốt, không ra mồ hôi, ho, ngực tức khó thở, đờm loãng nhiều, lưỡi trắng nhẵn, mạch phù khẩn.",
+    "co_che": "Chứng này do phong hàn thúc biểu, Phế hàn âm uất. Phong hàn ở biểu nên sợ lạnh, phát sốt, không mồ hôi; Phế hàn âm uất, Phế khí thất tuyên nên ho, ngực tức, khó thở; hàn thủy tương kết nên đờm loãng màu trắng; lưỡi trắng nhẵn, mạch phù khẩn là biểu hiện phong hàn thúc biểu, hàn âm nội uất.",
+    "quan_than_ta_su": {
+      "Ma hoàng, Quế chi": "Quân - Phát tán phong hàn, giải biểu",
+      "Can khương, Tế tân": "Thần - Ôn Phế tán hàn, hóa đờm chỉ khái",
+      "Bán hạ": "Tá - Táo thấp hóa đờm, giáng nghịch chỉ ẩu",
+      "Ngũ vị tử": "Tá - Liễm Phế khí, chỉ khái",
+      "Bạch thược, Cam thảo": "Sứ - Hòa dĩnh, điều trung"
+    },
+    "chong_chi_dinh": "Chứng ngoại cảm phong nhiệt; chứng Phế nhiệt; chứng khô ho không đờm; chứng âm hư khô khát.",
+    "gia_giam": "Nếu kèm khát muốn uống nước, bỏ Bán hạ thêm Quả lâu căn để sinh tân chỉ khát. Nếu kèm tiểu tiện bất lợi, có thể thêm Phục linh, Trạch tả để lợi thủy tiêu âm."
+  },
+  {
+    "id": "chi-thau-tan",
+    "group": "Giải Biểu",
+    "name": "Chỉ Thấu Tán",
+    "english_name": "Gardenia and Allium Powder",
+    "source": "Y Học Tâm Ngộ",
+    "thanh_phan": {
+      "Cát cánh (sao)": "12g",
+      "Kinh giới": "12g",
+      "Tử uyển (chưng)": "12g",
+      "Bạch bộ (chưng)": "12g",
+      "Bạch tiền (chưng)": "12g",
+      "Trần bì (rửa sạch, bỏ lớp trắng)": "06g",
+      "Cam thảo (sao)": "06g"
+    },
+    "cach_dung": "Tán bột mịn, mỗi lần dùng 10-12g, sắc với Gừng và Bạc hà, uống nóng.",
+    "cong_nang": "Phát tán phong hàn, tuyên Phế chỉ khái",
+    "chu_tri": "Chứng phong hàn thúc Phế, biểu hiện: sợ lạnh, phát sốt, không ra mồ hôi, ho, ngực tức, đờm trắng, lưỡi trắng mỏng, mạch phù.",
+    "co_che": "Chứng này do phong hàn phạm biểu, thúc Phế khí thất tuyên. Phong hàn ở biểu nên sợ lạnh, phát sốt, không mồ hôi; Phế khí thất tuyên nên ho; hàn đờm uất Phế nên ngực tức, đờm trắng; lưỡi trắng mỏng, mạch phù là biểu hiện phong hàn thúc biểu.",
+    "quan_than_ta_su": {
+      "Kinh giới": "Quân - Phát tán phong hàn, giải biểu",
+      "Cát cánh, Tử uyển, Bạch bộ, Bạch tiền": "Thần - Tuyên Phế, chỉ khái, hóa đờm",
+      "Trần bì": "Tá - Lý khí, táo thấp",
+      "Cam thảo": "Sứ - Điều hòa các vị, nhuận Phế hóa đờm"
+    },
+    "chong_chi_dinh": "Chứng Phế nhiệt; chứng ho khan không đờm; chứng âm hư khô khát.",
+    "gia_giam": "Nếu kèm đờm vàng, có thể thêm Tri mẫu, Bối mẫu để thanh nhiệt hóa đờm. Nếu kèm khí hư, có thể thêm Nhân sâm, Hoàng kỳ để bổ khí tuyên Phế."
+  },
+  {
+    "id": "ngan-kieu-tan",
+    "group": "Giải Biểu",
+    "name": "Ngân Kiều Tán",
+    "english_name": "Lonicera and Forsythia Powder",
+    "source": "Ôn Bệnh Điều Biện",
+    "thanh_phan": {
+      "Kim ngân hoa": "30g",
+      "Liên kiều": "30g",
+      "Cát cánh": "18g",
+      "Ngưu bàng tử": "18g",
+      "Bạc hà": "18g",
+      "Lô căn": "18g",
+      "Kinh giới": "12g",
+      "Trúc diệp": "12g",
+      "Đạm đậu xì": "15g",
+      "Cam thảo sống": "15g"
+    },
+    "cach_dung": "Tán bột mịn, mỗi lần 15-18g, sắc uống ấm. Hoặc sắc thang thuốc.",
+    "cong_nang": "Tán phong thanh nhiệt, tuyên Phế giải độc",
+    "chu_tri": "Chứng ôn bệnh sơ khởi, biểu hiện: phát sốt, nhẹ sợ lạnh, khát muốn uống nước, ho, đau họng, lưỡi đỏ, mạch phù số.",
+    "co_che": "Chứng này do phong nhiệt tà khí phạm biểu, Phế vệ thất tuyên. Phong nhiệt ở biểu, vệ khí kháng tà nên phát sốt nhẹ sợ lạnh; nhiệt thương tân dịch nên khát muốn uống nước; Phế khí thất tuyên nên ho; phong nhiệt thượng công nên đau họng; lưỡi đỏ, mạch phù số là biểu hiện của phong nhiệt tại biểu.",
+    "quan_than_ta_su": {
+      "Kim ngân hoa, Liên kiều": "Quân - Thanh nhiệt giải độc, tán phong",
+      "Bạc hà, Ngưu bàng tử": "Thần - Sơ tán phong nhiệt, lợi thanh lợi họng",
+      "Cát cánh, Kinh giới, Đạm đậu xì": "Tá - Tuyên Phế giải biểu",
+      "Trúc diệp, Lô căn": "Tá - Thanh nhiệt, sinh tân",
+      "Cam thảo": "Sứ - Điều hòa các vị, giải độc lợi họng"
+    },
+    "chong_chi_dinh": "Chứng phong hàn; chứng khí hư, tỳ vị hư hàn.",
+    "gia_giam": "Nếu nhiệt trọng, sốt cao, có thể thêm Thạch cao, Tri mẫu để tăng lực thanh nhiệt. Nếu ho nhiều, có thể thêm Hạnh nhân, Bối mẫu để nhuận Phế chỉ khái. Nếu đau họng nặng, có thể thêm Huyền sâm, Mã bột để thanh nhiệt lợi họng."
+  },
+  {
+    "id": "tang-cuc-am",
+    "group": "Giải Biểu",
+    "name": "Tang Cúc Ẩm",
+    "english_name": "Morus and Chrysanthemum Beverage",
+    "source": "Ôn Bệnh Điều Biện",
+    "thanh_phan": {
+      "Tang diệp": "7.5g",
+      "Cúc hoa": "3g",
+      "Bạc hà": "2.5g",
+      "Hạnh nhân": "6g",
+      "Cát cánh": "6g",
+      "Liên kiều": "5g",
+      "Lô căn": "6g",
+      "Cam thảo sống": "2.5g"
+    },
+    "cach_dung": "Sắc uống ngày 1 thang, chia 2 lần.",
+    "cong_nang": "Tán phong thanh nhiệt, tuyên Phế chỉ khái",
+    "chu_tri": "Chứng phong ôn sơ khởi, biểu hiện: phát sốt, nhẹ sợ lạnh, không ra mồ hôi hoặc ra ít mồ hôi, ho, đau đầu, lưỡi đỏ, mạch phù số.",
+    "co_che": "Chứng này do phong nhiệt phạm Phế, Phế khí thất tuyên. Phong nhiệt ở biểu nên phát sốt nhẹ sợ lạnh; Phế khí thất tuyên nên ho; phông nhiệt thượng công nên đau đầu; lưỡi đỏ, mạch phù số là biểu hiện phong nhiệt tại biểu.",
+    "quan_than_ta_su": {
+      "Tang diệp, Cúc hoa": "Quân - Tán phong thanh nhiệt, thanh Phế nhuận táo",
+      "Bạc hà, Cát cánh": "Thần - Sơ tán phong nhiệt, tuyên Phế",
+      "Hạnh nhân": "Tá - Giáng Phế khí, chỉ khái",
+      "Liên kiều, Lô căn": "Tá - Thanh nhiệt, sinh tân",
+      "Cam thảo": "Sứ - Điều hòa các vị, nhuận Phế"
+    },
+    "chong_chi_dinh": "Chứng phong hàn; chứng Phế hàn; chứng tỳ vị hư hàn.",
+    "gia_giam": "Nếu nhiệt trọng, có thể thêm Thạch cao, Tri mẫu. Nếu ho khan, có thể thêm Bối mẫu, Sa sâm để nhuận Phế."
+  },
+  {
+    "id": "sai-cat-giai-co-thang",
+    "group": "Giải Biểu",
+    "name": "Sài Cát Giải Cơ Thang",
+    "english_name": "Bupleurum and Pueraria Decoction to Release Muscle",
+    "source": "Thương Hàn Lục Thư",
+    "thanh_phan": {
+      "Sài hồ": "6g",
+      "Cát căn": "3g",
+      "Bạch chi": "3g",
+      "Khương hoạt": "3g",
+      "Cát cánh": "9g",
+      "Hoàng cầm": "6g",
+      "Thạch cao": "3g",
+      "Bạch thược": "6g",
+      "Cam thảo": "3g"
+    },
+    "cach_dung": "Sắc uống ấm.",
+    "cong_nang": "Giải cơ giải biểu, thanh nhiệt",
+    "chu_tri": "Chứng thương hàn ban biểu ban lý, biểu hiện: hàn nhiệt vãng lai, nhức đầu, đau mắt, đau ngực, lưỡi trắng hoặc vàng, mạch phù.",
+    "co_che": "Chứng này do ngoại cảm phong hàn, bắt đầu hóa nhiệt, tà khí ở ban biểu ban lý. Tà ở biểu và lý nên hàn nhiệt vãng lai; phong hàn thượng công nên đau đầu, đau mắt; khí trệ nên đau ngực; lưỡi trắng hoặc vàng, mạch phù là biểu hiện tà khí ở ban biểu ban lý.",
+    "quan_than_ta_su": {
+      "Sài hồ, Cát căn": "Quân - Giải cơ giải biểu, thoái nhiệt",
+      "Khương hoạt, Bạch chi": "Thần - Khứ phong tán hàn, chỉ thống",
+      "Cát cánh, Thạch cao, Hoàng cầm": "Tá - Thanh nhiệt, tuyên Phế",
+      "Bạch thược": "Tá - Dưỡng âm huyết, hòa dĩnh",
+      "Cam thảo": "Sứ - Điều hòa các vị"
+    },
+    "chong_chi_dinh": "Chứng âm hư; chứng khí hư; chứng thực nhiệt tại lý.",
+    "gia_giam": "Nếu nhiệt trọng, tăng Thạch cao, Hoàng cầm. Nếu hàn trọng, thêm Sinh khương, Phòng phong."
+  },
+  {
+    "id": "thuong-ma-cat-can-thang",
+    "group": "Giải Biểu",
+    "name": "Thăng Ma Cát Căn Thang",
+    "english_name": "Cimicifuga and Pueraria Decoction",
+    "source": "Thái Bình Huệ Dân Hòa Tễ Cục Phương",
+    "thanh_phan": {
+      "Thăng ma": "6g",
+      "Cát căn": "9g",
+      "Bạch thược": "6g",
+      "Cam thảo chích": "6g"
+    },
+    "cach_dung": "Nếu dùng dạng tán bột thì mỗi lần dùng 9g, hòa với nước uống. Hoặc sắc uống.",
+    "cong_nang": "Giải cơ giải biểu, thấu chẩn phát ban",
+    "chu_tri": "Chứng mà chẩn sơ khởi, biểu hiện: phát sốt, sợ lạnh, không ra mồ hôi, nhức đầu, đau mắt, lưỡi đỏ, mạch phù.",
+    "co_che": "Chứng này do phong nhiệt tà khí ở biểu, chẩn độc nội uất. Tà ở biểu nên sợ lạnh, phát sốt, không mồ hôi; phong nhiệt thượng công nên đau đầu, đau mắt; lưỡi đỏ, mạch phù là biểu hiện phong nhiệt tại biểu.",
+    "quan_than_ta_su": {
+      "Cát căn": "Quân - Giải cơ giải biểu, thấu chẩn",
+      "Thăng ma": "Thần - Giải biểu thấu chẩn, thanh nhiệt giải độc",
+      "Bạch thược": "Tá - Dưỡng huyết liễm âm, hòa dĩnh",
+      "Cam thảo": "Sứ - Điều hòa các vị, giải độc"
+    },
+    "chong_chi_dinh": "Chứng chẩn đã thấu; chứng khí hư, âm hư.",
+    "gia_giam": "Nếu chẩn chưa thấu, có thể thêm Thiền thốt, Ngưu bàng tử để tăng lực thấu chẩn. Nếu nhiệt trọng, có thể thêm Kim ngân hoa, Liên kiều để tăng lực thanh nhiệt giải độc."
+  },
+  {
+    "id": "ma-hanh-thach-cam-thang",
+    "group": "Giải Biểu",
+    "name": "Ma Hạnh Thạch Cam Thang",
+    "english_name": "Ephedra, Apricot Kernel, Gypsum and Licorice Decoction",
+    "source": "Thương Hàn Luận",
+    "thanh_phan": {
+      "Ma hoàng (bỏ đét)": "9g",
+      "Hạnh nhân (bỏ đầu nhọn)": "9g",
+      "Thạch cao (đập vụn, bọc vải)": "18g",
+      "Cam thảo chích": "6g"
+    },
+    "cach_dung": "Sắc uống.",
+    "cong_nang": "Tán lương giải biểu, thanh Phế bình suyễn",
+    "chu_tri": "Chứng phong hàn hóa nhiệt, biểu hiện: phát sốt, không ra mồ hôi hoặc ra ít mồ hôi, sợ lạnh nhẹ, ho, khó thở, khát muốn uống nước, lưỡi đỏ, mạch phù số.",
+    "co_che": "Chứng này do ngoại cảm phong hàn, hóa nhiệt nhập Phế. Hàn chưa hết ở biểu nên sợ lạnh nhẹ, không mồ hôi; hàn đã hóa nhiệt nên phát sốt, khát nước; nhiệt uất Phế nên ho, khó thở; lưỡi đỏ, mạch phù số là biểu hiện phong hàn hóa nhiệt.",
+    "quan_than_ta_su": {
+      "Ma hoàng": "Quân - Phát tán phong hàn, tuyên Phế",
+      "Thạch cao": "Quân - Thanh nhiệt tả hỏa, trừ phiền chỉ khát",
+      "Hạnh nhân": "Thần - Giáng Phế khí, chỉ khái bình suyễn",
+      "Cam thảo": "Sứ - Điều hòa các vị, nhuận Phế hòa trung"
+    },
+    "chong_chi_dinh": "Chứng phong hàn thuần túy; chứng Phế hàn; chứng tỳ vị hư hàn.",
+    "gia_giam": "Nếu nhiệt trọng, tăng Thạch cao. Nếu khái nhiều, thêm Tô tử, Bán hạ. Nếu khát nhiều, thêm Sa sâm, Tri mẫu."
+  },
+  {
+    "id": "on-ty-thang",
+    "group": "Thống Hạ",
+    "name": "Ôn Tỳ Thang",
+    "english_name": "Warm the Spleen Decoction",
+    "source": "Bị Cấp Thiên Kim Yếu Phương",
+    "thanh_phan": {
+      "Đương quy": "9g",
+      "Nhân sâm": "6g",
+      "Mang tiêu": "6g",
+      "Cam thảo": "6g",
+      "Đại hoàng": "15g",
+      "Phụ tử chế": "6g",
+      "Can khương": "9g"
+    },
+    "cach_dung": "Sắc uống ấm.",
+    "cong_nang": "Công hạ trừ hàn, ôn bổ tỳ dương",
+    "chu_tri": "Chứng tỳ dương hư, hàn tích nội kết, biểu hiện: táo bí nhiều ngày, bụng lạnh đau, tay chân lạnh, miệng nhạt không khát, lưỡi trắng trơn, mạch trầm trì.",
+    "co_che": "Chứng này do tỳ dương hư suy, hàn tích nội uất, trung tiêu không ôn. Tỳ dương hư nên bụng lạnh, tay chân lạnh; hàn tích nội kết nên táo bí, bụng đau; lưỡi trắng trơn, mạch trầm trì là biểu hiện tỳ dương hư hàn tích.",
+    "quan_than_ta_su": {
+      "Đại hoàng, Mang tiêu": "Quân - Công hạ tích trệ, thông tiện",
+      "Phụ tử, Can khương": "Thần - Ôn trung tán hàn, hỗ trợ dương khí",
+      "Nhân sâm": "Tá - Bổ khí kiện tỳ",
+      "Đương quy": "Tá - Dưỡng huyết nhuận táo",
+      "Cam thảo": "Sứ - Điều hòa các vị, hòa trung"
+    },
+    "chong_chi_dinh": "Chứng thực nhiệt; chứng âm hư; phụ nữ có thai.",
+    "gia_giam": "Nếu hàn trọng, tăng Phụ tử, Can khương. Nếu tích trệ nhẹ, giảm Đại hoàng. Nếu khí hư rõ, tăng Nhân sâm hoặc thêm Hoàng kỳ."
+  },
+  {
+    "id": "dai-hoang-phu-tu-thang",
+    "group": "Thống Hạ",
+    "name": "Đại Hoàng Phụ Tử Thang",
+    "english_name": "Rhubarb and Aconite Decoction",
+    "source": "Kim Quỹ Yếu Lược",
+    "thanh_phan": {
+      "Đại hoàng": "9g",
+      "Tế tân": "3g",
+      "Phụ tử chế": "12g"
+    },
+    "cach_dung": "Sắc uống, chia 3 lần trong ngày, uống nóng.",
+    "cong_nang": "Ôn lý hàn tích, thông tiện chỉ thống",
+    "chu_tri": "Chứng hàn tích nội kết, biểu hiện: bụng lạnh đau, táo bí, tay chân lạnh, lưỡi trắng trơn, mạch trầm khẩn hoặc trầm trì.",
+    "co_che": "Chứng này do hàn tà nội uất, tích trệ trung tiêu. Hàn uất nội kết nên bụng lạnh đau; tích trệ trung tiêu nên táo bí; dương khí bị uất nên tay chân lạnh; lưỡi trắng trơn, mạch trầm khẩn là biểu hiện hàn tích.",
+    "quan_than_ta_su": {
+      "Đại hoàng": "Quân - Công hạ tích trệ, thông tiện",
+      "Phụ tử": "Thần - Ôn trung tán hàn, hỗ trợ dương khí",
+      "Tế tân": "Tá - Thông dương tán hàn, chỉ thống"
+    },
+    "chong_chi_dinh": "Chứng thực nhiệt; chứng âm hư nội nhiệt; phụ nữ có thai; người suy nhược.",
+    "gia_giam": "Nếu đau nhiều, tăng Tế tân. Nếu táo bí nặng, tăng Đại hoàng. Nếu khí hư, thêm Nhân sâm, Bạch truật."
+  },
+  {
+    "id": "ma-tu-nhan-hoan",
+    "group": "Thống Hạ",
+    "name": "Ma Tử Nhân Hoàn",
+    "english_name": "Cannabis Seed Pill",
+    "source": "Thương Hàn Luận",
+    "thanh_phan": {
+      "Ma tử nhân": "20g",
+      "Hậu phác (nướng, bỏ vỏ)": "9g",
+      "Chi thực (nướng)": "9g",
+      "Bạch thược": "9g",
+      "Hạnh nhân (bỏ đầu nhọn, nghiền nát)": "10g",
+      "Đại hoàng (bỏ vỏ)": "12g"
+    },
+    "cach_dung": "Tán thành bột mịn, làm hoàn với mật ong. Mỗi lần uống 1 hoàn với nước ấm, ngày uống 3 lần sáng, trưa, tối. Có thể sắc uống.",
+    "cong_nang": "Nhuận tràng thông tiện, hành khí",
+    "chu_tri": "Chứng tỳ ước tân hư, táo bí, biểu hiện: đại tiện khan, bụng đầy không đau, lưỡi khan, mạch sáp hoặc trầm trì.",
+    "co_che": "Chứng này do tỳ ước tân khô, trung khí bất túc. Tân dịch khô nên táo bí; khí trệ nên bụng đầy; không có thực nhiệt nên không đau; lưỡi khan, mạch sáp là biểu hiện tân hư, khí trệ.",
+    "quan_than_ta_su": {
+      "Ma tử nhân": "Quân - Nhuận tràng thông tiện, dưỡng âm",
+      "Hạnh nhân": "Thần - Nhuận Phế, nhuận tràng",
+      "Bạch thược": "Thần - Dưỡng huyết liễm âm, hòa dĩnh",
+      "Đại hoàng, Chi thực, Hậu phác": "Tá - Hạ khí thông tiện, hành khí tiêu trướng"
+    },
+    "chong_chi_dinh": "Chứng thực nhiệt tích trệ; phụ nữ có thai; người tỳ hư tiêu chảy.",
+    "gia_giam": "Nếu tân hư rõ, tăng Ma tử nhân, Hạnh nhân hoặc thêm Đào nhân, Sa sâm. Nếu khí trệ rõ, tăng Chi thực, Hậu phác."
+  },
+  {
+    "id": "tang-dich-thua-khi-thang",
+    "group": "Thống Hạ",
+    "name": "Tăng Dịch Thừa Khí Thang",
+    "english_name": "Increase Fluids and Free the Stool Decoction",
+    "source": "Ôn Bệnh Điều Biện",
+    "thanh_phan": {
+      "Huyền sâm": "30g",
+      "Mạch môn đông (cả lõi)": "24g",
+      "Sinh địa": "24g",
+      "Đại hoàng": "9g",
+      "Mang tiêu": "4.5g"
+    },
+    "cach_dung": "Nước 8 chén, đun cạn lấy 3 chén, trước hết uống 1 chén, bệnh chưa giảm uống thêm.",
+    "cong_nang": "Tăng dịch nhuận táo, tả nhiệt thông tiện",
+    "chu_tri": "Chứng dương minh ôn bệnh, nhiệt thịnh thương âm, biểu hiện: đại tiện khan, không ra nhiều ngày, bụng đầy không đau, miệng khô, lưỡi đỏ ít tẻ, mạch tế số hoặc trầm nhi.",
+    "co_che": "Chứng này do ôn nhiệt vào lý, thương tân hao dịch. Nhiệt thịnh thương âm, tân dịch bất túc nên đại tiện khan; thực nhiệt uất kết nên bụng đầy; lưỡi đỏ ít tẻ, mạch tế số là biểu hiện nhiệt thịnh thương âm.",
+    "quan_than_ta_su": {
+      "Huyền sâm, Mạch môn, Sinh địa": "Quân - Tăng dịch dưỡng âm, nhuận táo",
+      "Đại hoàng": "Thần - Tả nhiệt thông tiện, thanh nhiệt",
+      "Mang tiêu": "Tá - Nhuận táo nhu hạ, thanh nhiệt"
+    },
+    "chong_chi_dinh": "Chứng tỳ vị hư hàn; chứng khí hư; phụ nữ có thai.",
+    "gia_giam": "Nếu nhiệt trọng, tăng Đại hoàng. Nếu tân hư rõ, tăng Huyền sâm, Mạch môn, Sinh địa hoặc thêm Ngọc trúc, Sa sâm."
+  },
+  {
+    "id": "hoang-long-thang",
+    "group": "Thống Hạ",
+    "name": "Hoàng Long Thang",
+    "english_name": "Yellow Dragon Decoction",
+    "source": "Thương Hàn Lục Thư",
+    "thanh_phan": {
+      "Đại hoàng": "9g",
+      "Mang tiêu": "6g",
+      "Chi thực": "12g",
+      "Hậu phác": "12g",
+      "Cam thảo": "6g",
+      "Nhân sâm": "9g",
+      "Đương quy": "9g",
+      "Sinh khương": "3 lát",
+      "Đại táo": "2 quả"
+    },
+    "cach_dung": "Sắc uống ấm.",
+    "cong_nang": "Công hạ nhiệt kết, bổ khí dưỡng huyết",
+    "chu_tri": "Chứng dương minh phủ thực chứng, kiêm chính khí hư, biểu hiện: bụng đầy đau, táo bí, không ăn được, mệt mỏi, lưỡi đỏ tẻ vàng khô, mạch trầm thực hữu lực hoặc hư số vô lực.",
+    "co_che": "Chứng này do nhiệt kết dương minh, chính khí đã hư. Nhiệt kết tại trung nên bụng đầy đau; táo bí; chính khí hư nên mệt mỏi, không ăn được; lưỡi đỏ tẻ vàng khô, mạch trầm thực là biểu hiện thực nhiệt nội kết kiêm chính khí hư.",
+    "quan_than_ta_su": {
+      "Đại hoàng, Mang tiêu": "Quân - Công hạ nhiệt kết, thông tiện",
+      "Chi thực, Hậu phác": "Thần - Hành khí tiêu trướng, trừ mãn",
+      "Nhân sâm, Cam thảo, Đại táo, Sinh khương": "Tá - Bổ khí kiện tỳ, hỗ trợ chính khí",
+      "Đương quy": "Tá - Dưỡng huyết nhuận táo"
+    },
+    "chong_chi_dinh": "Chứng thực nhiệt không có hư; phụ nữ có thai; người già yếu rất hư.",
+    "gia_giam": "Nếu khí hư rõ, tăng Nhân sâm hoặc thêm Hoàng kỳ. Nếu huyết hư, tăng Đương quy hoặc thêm Bạch thược. Nếu nhiệt trọng, tăng Đại hoàng."
+  },
+  {
+    "id": "tieu-sai-ho-thang",
+    "group": "Hòa Giải",
+    "name": "Tiểu Sài Hồ Thang",
+    "english_name": "Minor Bupleurum Decoction",
+    "source": "Thương Hàn Luận",
+    "thanh_phan": {
+      "Sài hồ": "24g",
+      "Hoàng cầm": "9g",
+      "Nhân sâm": "9g",
+      "Bán hạ chế (rửa sạch)": "9g",
+      "Cam thảo chích": "9g",
+      "Sinh khương (cắt lát)": "9g",
+      "Đại táo (bỏ hạt)": "4 quả"
+    },
+    "cach_dung": "Sắc uống ấm.",
+    "cong_nang": "Hòa giải thiểu dương, sơ tán trừ nhiệt",
+    "chu_tri": "Chứng thương hàn thiểu dương, biểu hiện: hàn nhiệt vãng lai, ngực sườn đầy tức, buồn nôn muốn nôn, không thích ăn uống, miệng đắng họng khô, hoa mắt, lưỡi trắng hoặc vàng, mạch huyền.",
+    "co_che": "Chứng này do tà khí vào kinh thiểu dương, chính tà phân tranh. Tà khí ở ban biểu ban lý, chính tà tranh đấu nên hàn nhiệt vãng lai; Đảm khí uất kết nên ngực sườn đầy tức; Đảm vị bất hòa nên buồn nôn, không thích ăn; Đảm khí thượng nghịch nên miệng đắng họng khô; lưỡi trắng hoặc vàng, mạch huyền là biểu hiện thiểu dương bệnh.",
+    "quan_than_ta_su": {
+      "Sài hồ": "Quân - Sơ tán thiểu dương, hòa giải",
+      "Hoàng cầm": "Thần - Thanh nhiệt táo thấp, trừ trung tiêu nhiệt",
+      "Nhân sâm, Cam thảo, Đại táo": "Tá - Bổ khí kiện tỳ, hỗ trợ chính khí",
+      "Bán hạ": "Tá - Giáng nghịch chỉ ẩu, hòa vị",
+      "Sinh khương": "Sứ - Hòa vị, trợ Sài hồ giải biểu"
+    },
+    "chong_chi_dinh": "Chứng âm hư; chứng can dương thượng kháng; chứng khí hư hạ hãm.",
+    "gia_giam": "Nếu khẩu khát, tăng Hoa phấn, Tri mẫu. Nếu ngực sườn đau, thêm Hương phụ, Uất kim. Nếu ho, thêm Ngũ vị tử, Can khương. Nếu không buồn nôn, bỏ Sinh khương. Nếu không hàn nhiệt vãng lai, bỏ Nhân sâm, Đại táo."
+  },
+  {
+    "id": "tieu-dao-tan",
+    "group": "Hòa Giải",
+    "name": "Tiêu Dao Tán",
+    "english_name": "Free Wanderer Powder",
+    "source": "Thái Bình Huệ Dân Hòa Tễ Cục Phương",
+    "thanh_phan": {
+      "Sài hồ (bỏ rễ con)": "9g",
+      "Đương quy (bỏ rễ con, cắt lát, sao vừa)": "9g",
+      "Bạch thược": "9g",
+      "Bạch truật": "9g",
+      "Bạch linh (bỏ vỏ)": "9g",
+      "Cam thảo chích": "4.5g"
+    },
+    "cach_dung": "Tán bột trộn đều, mỗi lần dùng 10-12g, ngày 2-3 lần. Hoặc sắc thuốc chung với Gừng và Bạc hà, uống nóng.",
+    "cong_nang": "Sơ can giải uất, kiện tỳ dưỡng huyết",
+    "chu_tri": "Chứng can uất tỳ hư, biểu hiện: ngực sườn đầy tức đau, đau đầu chóng mặt, miệng đắng họng khô, buồn nôn, ăn kém, mệt mỏi, kinh nguyệt không đều, lưỡi hồng hoặc đỏ, mạch huyền.",
+    "co_che": "Chứng này do can khí uất kết, tỳ vị hư nhược. Can khí uất nên ngực sườn đầy đau; can dương thượng kháng nên đau đầu, chóng mặt; can Đảm hỏa thịnh nên miệng đắng họng khô; can phạm tỳ vị nên buồn nôn, ăn kém; tỳ hư nên mệt mỏi; huyết hư nên kinh nguyệt không đều; lưỡi hồng hoặc đỏ, mạch huyền là biểu hiện can uất.",
+    "quan_than_ta_su": {
+      "Sài hồ": "Quân - Sơ can giải uất",
+      "Đương quy, Bạch thược": "Thần - Dưỡng huyết liễm âm, nhu can",
+      "Bạch truật, Bạch linh": "Tá - Kiện tỳ táo thấp",
+      "Cam thảo": "Sứ - Điều hòa các vị, bổ trung ích khí"
+    },
+    "chong_chi_dinh": "Chứng âm hư hỏa vượng; chứng khí hư hạ hãm.",
+    "gia_giam": "Nếu nhiệt trọng, thêm Mẫu đơn bì, Trành tử để thanh nhiệt. Nếu huyết hư rõ, thêm Thục địa, Hà thủ ô. Nếu khí uất nặng, thêm Hương phụ, Thanh bì."
+  },
+  {
+    "id": "tu-nghich-tan",
+    "group": "Hòa Giải",
+    "name": "Tứ Nghịch Tán",
+    "english_name": "Frigid Extremities Powder",
+    "source": "Thương Hàn Luận",
+    "thanh_phan": {
+      "Sài hồ": "6g",
+      "Chi thực (xát nhỏ, tẩm rượu, nướng khô)": "6g",
+      "Bạch thược": "6g",
+      "Cam thảo chích": "6g"
+    },
+    "cach_dung": "Tán bột, mỗi ngày uống 2 lần, mỗi lần 10g hoặc sắc thuốc thang, ngày uống 1 thang, chia làm 2 lần.",
+    "cong_nang": "Thấu đạt can khí, hành khí giải uất",
+    "chu_tri": "Chứng dương khí uất trệ, biểu hiện: tay chân lạnh, hoặc bụng đau tiêu chảy, hoặc ho, hoặc huyễn hốc, hoặc phụ nữ kinh nguyệt không đều, lưỡi nhạt, mạch huyền.",
+    "co_che": "Chứng này do can khí uất kết, dương khí bị uất. Can khí uất nên dương khí không đạt tứ chi nên tay chân lạnh; can phạm tỳ nên bụng đau tiêu chảy; can khí uất nên ho, huyễn hốc; can uất khí trệ nên kinh nguyệt không đều; lưỡi nhạt, mạch huyền là biểu hiện can uất khí trệ.",
+    "quan_than_ta_su": {
+      "Sài hồ": "Quân - Sơ can giải uất, thấu đạt can khí",
+      "Chi thực": "Thần - Hành khí phá kết, tiêu trướng",
+      "Bạch thược": "Tá - Dưỡng huyết nhu can, hòa dĩnh",
+      "Cam thảo": "Sứ - Điều hòa các vị, hòa trung"
+    },
+    "chong_chi_dinh": "Chứng chân hàn tứ nghịch do dương khí suy vong.",
+    "gia_giam": "Nếu khí uất nặng, thêm Hương phụ, Uất kim. Nếu khí hư, thêm Nhân sâm, Hoàng kỳ. Nếu huyết hư, thêm Đương quy, Thục địa."
+  },
+  {
+    "id": "bach-ho-thang",
+    "group": "Hòa Giải",
+    "name": "Bạch Hổ Thang",
+    "english_name": "White Tiger Decoction",
+    "source": "Thương Hàn Luận",
+    "thanh_phan": {
+      "Thạch cao (đập vụn)": "50g",
+      "Tri mẫu": "18g",
+      "Nganh mễ": "9g",
+      "Cam thảo chích": "6g"
+    },
+    "cach_dung": "Sắc uống ấm.",
+    "cong_nang": "Thanh nhiệt sinh tân, trừ phiền chỉ khát",
+    "chu_tri": "Chứng khí phân nhiệt thịnh, biểu hiện: sốt cao, không sợ lạnh, ra nhiều mồ hôi, miệng khô khát muốn uống nước lạnh, phiền táo bồn chồn, lưỡi đỏ tẻ vàng khô, mạch hồng đại hữu lực hoặc trượng số.",
+    "co_che": "Chứng này do nhiệt tà thịnh ở khí phân, thương tân hao khí. Nhiệt thịnh nên sốt cao; nhiệt bức tấu lý nên ra nhiều mồ hôi; nhiệt thương tân dịch nên khát muốn uống nước lạnh; nhiệt nhiễu tâm thần nên phiền táo; lưỡi đỏ tẻ vàng, mạch hồng đại là biểu hiện khí phân nhiệt thịnh.",
+    "quan_than_ta_su": {
+      "Thạch cao": "Quân - Thanh nhiệt tả hỏa, trừ phiền chỉ khát",
+      "Tri mẫu": "Thần - Trợ Thạch cao thanh nhiệt, nhuận táo sinh tân",
+      "Nganh mễ": "Tá - Ích vị sinh tân, hòa trung",
+      "Cam thảo": "Sứ - Điều hòa các vị, ích khí hòa trung"
+    },
+    "chong_chi_dinh": "Chứng biểu chứng chưa giải; chứng âm hư; chứng tỳ vị hư hàn; chứng huyết hư.",
+    "gia_giam": "Nếu kèm phiền táo rõ, thêm Trúc diệp, Mạch môn để thanh tâm trừ phiền. Nếu kèm khát nhiều, thêm Thiên hoa phấn, Sa sâm để sinh tân chỉ khát. Nếu kèm khí hư, thêm Nhân sâm thành bài Bạch hổ gia nhân sâm thang."
+  },
+  {
+    "id": "thanh-dinh-thang",
+    "group": "Hòa Giải",
+    "name": "Thanh Doanh Thang",
+    "english_name": "Clear the Nutritive Level Decoction",
+    "source": "Ôn Bệnh Điều Biện",
+    "thanh_phan": {
+      "Tê giác": "30g",
+      "Sinh địa": "15g",
+      "Huyền sâm": "9g",
+      "Trúc diệp": "3g",
+      "Kim ngân hoa": "9g",
+      "Liên kiều (cả tâm)": "6g",
+      "Hoàng liên": "5g",
+      "Đan sâm": "6g",
+      "Mạch môn": "9g"
+    },
+    "cach_dung": "Sắc uống ấm.",
+    "cong_nang": "Thanh doanh giải nhiệt, nhuận táo lương huyết",
+    "chu_tri": "Chứng nhiệt nhập doanh huyết, biểu hiện: sốt cao về đêm nặng hơn, minh mẫn hoặc hôn mê mê sảng, lưỡi đỏ sẫm khô, mạch tế số.",
+    "co_che": "Chứng này do nhiệt tà thâm nhập doanh huyết, nhiễu loạn tâm thần. Nhiệt thịnh nên sốt cao; nhiệt vào doannh huyết nên về đêm nặng hơn; nhiệt nhiễu tâm thần nên minh mẫn, hôn mê; huyết nhiệt vọng hành có thể chảy máu; lưỡi đỏ sẫm khô, mạch tế số là biểu hiện nhiệt nhập doanh huyết.",
+    "quan_than_ta_su": {
+      "Tê giác (Sừng trâu)": "Quân - Thanh nhiệt lương huyết, giải độc định kinh",
+      "Sinh địa, Huyền sâm, Mạch môn": "Thần - Thanh nhiệt dưỡng âm, nhuận táo",
+      "Kim ngân hoa, Liên kiều, Hoàng liên": "Tá - Thanh nhiệt giải độc",
+      "Đan sâm": "Tá - Lương huyết hoạt huyết, thanh tâm trừ phiền",
+      "Trúc diệp": "Sứ - Thanh tâm trừ phiền"
+    },
+    "chong_chi_dinh": "Chứng khí hư; chứng tỳ vị hư hàn; chứng dương hư.",
+    "gia_giam": "Nếu hôn mê nặng, thêm Xạ hương, Thạch xương bồ để khai khiếu tỉnh thần. Nếu chảy máu, thêm Tiểu kê, Bạch mao căn để lương huyết chỉ huyết. Nếu động kinh, thêm Long cốt, Mẫu lệ để trấn kinh an thần."
+  }
+]

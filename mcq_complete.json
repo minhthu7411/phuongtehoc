@@ -1,0 +1,2987 @@
+[
+  {
+    "question": "Công năng chính của bài Ma Hoàng Thang là gì?",
+    "options": [
+      "Phát hàn giải biểu, tuyên Phế bình suyễn",
+      "Bổ khí dưỡng huyết, kiện tỳ ích thận",
+      "Ôn trung tán hàn, bổ khí kiện tỳ",
+      "Nhuận tràng thông tiện, dưỡng âm thanh nhiệt"
+    ],
+    "correct": 0,
+    "explanation": "Bài Ma Hoàng Thang có công năng chính là: Phát hàn giải biểu, tuyên Phế bình suyễn. Đây là chức năng đặc trưng để điều trị Chứng ngoại cảm phong hàn biểu thực.",
+    "bloom_level": 2,
+    "formula_id": "ma-hoang-thang",
+    "formula_name": "Ma Hoàng Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Bài Ma Hoàng Thang chủ trị chứng nào sau đây?",
+    "options": [
+      "Chứng ngoại cảm phong hàn biểu thực",
+      "Chứng lý nhiệt tích trệ",
+      "Chứng can dương thượng kháng",
+      "Chứng tỳ thận dương hư"
+    ],
+    "correct": 0,
+    "explanation": "Bài Ma Hoàng Thang chủ trị Chứng ngoại cảm phong hàn biểu thực. Chứng này do phong hàn phạm biểu, Phế khí thất tuyên mà hình thành.",
+    "bloom_level": 2,
+    "formula_id": "ma-hoang-thang",
+    "formula_name": "Ma Hoàng Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Vị Quân thuốc trong bài Ma Hoàng Thang là gì?",
+    "options": [
+      "Ma hoàng",
+      "Cam thảo",
+      "Bạch truật",
+      "Đương quy"
+    ],
+    "correct": 0,
+    "explanation": "Vị Quân thuốc là Ma hoàng. Quân - Cay ấm, khai tấu lý để giải biểu tán hàn, tuyên thông Phế khí để bình suyễn",
+    "bloom_level": 2,
+    "formula_id": "ma-hoang-thang",
+    "formula_name": "Ma Hoàng Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Bệnh nhân có các triệu chứng: Chứng ngoại cảm phong hàn biểu thực,  biểu hiện: sợ lạnh. Nên dùng bài thuốc nào?",
+    "options": [
+      "Ma Hoàng Thang",
+      "Bát Trân Thang",
+      "Tứ Quân Tử Thang",
+      "Thập Toàn Đại Bổ Thang"
+    ],
+    "correct": 0,
+    "explanation": "Với các triệu chứng trên, đây là Chứng ngoại cảm phong hàn biểu thực, phù hợp với chỉ định của bài Ma Hoàng Thang. Phát hàn giải biểu, tuyên Phế bình suyễn.",
+    "bloom_level": 3,
+    "formula_id": "ma-hoang-thang",
+    "formula_name": "Ma Hoàng Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Khi sử dụng bài Ma Hoàng Thang, trường hợp nào sau đây là chống chỉ định?",
+    "options": [
+      "Chứng biểu hư ra mồ hôi nhiều",
+      "Người khí huyết lưỡng hư",
+      "Người gan thận âm hư",
+      "Người cao tuổi suy nhược"
+    ],
+    "correct": 0,
+    "explanation": "Bài Ma Hoàng Thang chống chỉ định trong trường hợp: Chứng biểu hư ra mồ hôi nhiều. Cần phân biệt rõ chứng thực - hư, hàn - nhiệt trước khi dùng thuốc.",
+    "bloom_level": 3,
+    "formula_id": "ma-hoang-thang",
+    "formula_name": "Ma Hoàng Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Nếu bệnh nhân dùng bài Ma Hoàng Thang nhưng có thêm triệu chứng khác, cần gia giảm như thế nào?",
+    "options": [
+      "ngoại cảm phong hàn, nghẹt mũi, ho hen, khó thở, nhiều đờm có thể bỏ Quế chi gọi là bài Tam độ thang.",
+      "Thêm Nhân sâm, Hoàng kỳ để bổ khí",
+      "Thêm Thạch cao, Tri mẫu để thanh nhiệt",
+      "Thêm Đương quy, Bạch thược để dưỡng huyết"
+    ],
+    "correct": 0,
+    "explanation": "Theo nguyên tắc gia giảm: Nếu ngoại cảm phong hàn, nghẹt mũi, ho hen, khó thở, nhiều đờm có thể bỏ Quế chi gọi là bài Tam độ thang. Đây là cách biến thông bài thuốc để phù hợp với biến chứng lâm sàng.",
+    "bloom_level": 3,
+    "formula_id": "ma-hoang-thang",
+    "formula_name": "Ma Hoàng Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Trong bài Ma Hoàng Thang, Ma hoàng (bỏ đét) và Quế chi (bỏ vỏ) phối hợp với nhau có tác dụng gì?",
+    "options": [
+      "Tăng cường phát hàn giải biểu",
+      "Bổ khí dưỡng huyết",
+      "Hóa đờm chỉ khái",
+      "Nhuận tràng thông tiện"
+    ],
+    "correct": 0,
+    "explanation": "Hai vị thuốc này phối hợp tăng cường phát hàn giải biểu, đây là phối ngẫu quan trọng trong bài Ma Hoàng Thang.",
+    "bloom_level": 3,
+    "formula_id": "ma-hoang-thang",
+    "formula_name": "Ma Hoàng Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Phân tích cơ chế bệnh sinh của Chứng ngoại cảm phong hàn biểu thực mà bài Ma Hoàng Thang điều trị?",
+    "options": [
+      "Chứng này do phong hàn phạm biểu, Phế khí thất tuyên mà hình thành.",
+      "Do thận dương hư suy, mệnh môn hỏa suy",
+      "Do can khí uất kết, tỳ vị bất hòa",
+      "Do âm hư hỏa vượng, hư hỏa nhiễu động"
+    ],
+    "correct": 0,
+    "explanation": "Cơ chế bệnh sinh: Chứng này do phong hàn phạm biểu, Phế khí thất tuyên mà hình thành. Hiểu rõ cơ chế này giúp vận dụng bài thuốc chính xác.",
+    "bloom_level": 4,
+    "formula_id": "ma-hoang-thang",
+    "formula_name": "Ma Hoàng Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Phân tích vai trò Quân-Thần-Tá-Sứ trong bài Ma Hoàng Thang để hiểu cấu trúc bài thuốc?",
+    "options": [
+      "Quân thuốc Ma hoàng đóng vai trò chủ đạo, Thần thuốc hỗ trợ, Tá-Sứ điều hòa và tăng cường hiệu quả",
+      "Tất cả các vị thuốc đều có vai trò ngang nhau",
+      "Chỉ có Quân thuốc là quan trọng, các vị khác có thể thay thế",
+      "Vai trò các vị thuốc phụ thuộc vào liều lượng, không có phân chia rõ ràng"
+    ],
+    "correct": 0,
+    "explanation": "Trong bài Ma Hoàng Thang: Quân (Ma hoàng) giải quyết bệnh chính; Thần (Quế chi) trợ Quân; Tá-Sứ điều hòa và xử lý triệu chứng phụ.",
+    "bloom_level": 4,
+    "formula_id": "ma-hoang-thang",
+    "formula_name": "Ma Hoàng Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Tại sao bài Ma Hoàng Thang lại có hiệu quả điều trị Chứng ngoại cảm phong hàn biểu thực?",
+    "options": [
+      "Vì cấu trúc bài thuốc phù hợp với cơ chế bệnh: Chứng này do phong hàn phạm biểu, Phế khí thất tuyên mà hình thành",
+      "Vì các vị thuốc đều là thuốc quý hiếm",
+      "Vì liều lượng thuốc rất cao",
+      "Vì bài thuốc có nhiều vị thuốc"
+    ],
+    "correct": 0,
+    "explanation": "Hiệu quả của bài Ma Hoàng Thang đến từ sự phối hợp hợp lý các vị thuốc theo nguyên tắc Quân-Thần-Tá-Sứ, nhắm đúng cơ chế bệnh sinh. Phát hàn giải biểu, tuyên Phế bình suyễn là kết quả của sự kết hợp này.",
+    "bloom_level": 4,
+    "formula_id": "ma-hoang-thang",
+    "formula_name": "Ma Hoàng Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Công năng chính của bài Quế Chi Thang là gì?",
+    "options": [
+      "Giải cơ phát biểu, điều hòa dĩnh vệ",
+      "Bổ khí dưỡng huyết, kiện tỳ ích thận",
+      "Hoạt huyết hóa ứ, lý khí chỉ thống",
+      "Nhuận tràng thông tiện, dưỡng âm thanh nhiệt"
+    ],
+    "correct": 0,
+    "explanation": "Bài Quế Chi Thang có công năng chính là: Giải cơ phát biểu, điều hòa dĩnh vệ. Đây là chức năng đặc trưng để điều trị Chứng ngoại cảm phong hàn biểu hư.",
+    "bloom_level": 2,
+    "formula_id": "que-chi-thang",
+    "formula_name": "Quế Chi Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Bài Quế Chi Thang chủ trị chứng nào sau đây?",
+    "options": [
+      "Chứng ngoại cảm phong hàn biểu hư",
+      "Chứng lý nhiệt tích trệ",
+      "Chứng can dương thượng kháng",
+      "Chứng tỳ thận dương hư"
+    ],
+    "correct": 0,
+    "explanation": "Bài Quế Chi Thang chủ trị Chứng ngoại cảm phong hàn biểu hư. Chứng này do phong hàn phạm biểu, dĩnh vệ không hòa, biểu khí hư yếu.",
+    "bloom_level": 2,
+    "formula_id": "que-chi-thang",
+    "formula_name": "Quế Chi Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Vị Quân thuốc trong bài Quế Chi Thang là gì?",
+    "options": [
+      "Quế chi",
+      "Cam thảo",
+      "Bạch truật",
+      "Đương quy"
+    ],
+    "correct": 0,
+    "explanation": "Vị Quân thuốc là Quế chi. Quân - Phát tán phong hàn, giải biểu",
+    "bloom_level": 2,
+    "formula_id": "que-chi-thang",
+    "formula_name": "Quế Chi Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Bệnh nhân có các triệu chứng: Chứng ngoại cảm phong hàn biểu hư,  biểu hiện: sợ gió. Nên dùng bài thuốc nào?",
+    "options": [
+      "Quế Chi Thang",
+      "Bát Trân Thang",
+      "Tứ Quân Tử Thang",
+      "Thập Toàn Đại Bổ Thang"
+    ],
+    "correct": 0,
+    "explanation": "Với các triệu chứng trên, đây là Chứng ngoại cảm phong hàn biểu hư, phù hợp với chỉ định của bài Quế Chi Thang. Giải cơ phát biểu, điều hòa dĩnh vệ.",
+    "bloom_level": 3,
+    "formula_id": "que-chi-thang",
+    "formula_name": "Quế Chi Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Khi sử dụng bài Quế Chi Thang, trường hợp nào sau đây là chống chỉ định?",
+    "options": [
+      "Chứng biểu thực không ra mồ hôi",
+      "Người thể hư có ngoại cảm",
+      "Người gan thận âm hư",
+      "Người cao tuổi suy nhược"
+    ],
+    "correct": 0,
+    "explanation": "Bài Quế Chi Thang chống chỉ định trong trường hợp: Chứng biểu thực không ra mồ hôi. Cần phân biệt rõ chứng thực - hư, hàn - nhiệt trước khi dùng thuốc.",
+    "bloom_level": 3,
+    "formula_id": "que-chi-thang",
+    "formula_name": "Quế Chi Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Nếu bệnh nhân dùng bài Quế Chi Thang nhưng có thêm triệu chứng khác, cần gia giảm như thế nào?",
+    "options": [
+      "hàn trọng, sợ lạnh rõ, có thể tăng Sinh khương hoặc thêm Phụ tử.",
+      "Thêm Nhân sâm, Hoàng kỳ để bổ khí",
+      "Thêm Thạch cao, Tri mẫu để thanh nhiệt",
+      "Thêm Đương quy, Bạch thược để dưỡng huyết"
+    ],
+    "correct": 0,
+    "explanation": "Theo nguyên tắc gia giảm: Nếu hàn trọng, sợ lạnh rõ, có thể tăng Sinh khương hoặc thêm Phụ tử. Đây là cách biến thông bài thuốc để phù hợp với biến chứng lâm sàng.",
+    "bloom_level": 3,
+    "formula_id": "que-chi-thang",
+    "formula_name": "Quế Chi Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Trong bài Quế Chi Thang, Quế chi (bỏ vỏ) và Sinh khương (cắt lát) phối hợp với nhau có tác dụng gì?",
+    "options": [
+      "Tăng cường giải cơ phát biểu",
+      "Bổ khí dưỡng huyết",
+      "Hóa đờm chỉ khái",
+      "Nhuận tràng thông tiện"
+    ],
+    "correct": 0,
+    "explanation": "Hai vị thuốc này phối hợp tăng cường giải cơ phát biểu, đây là phối ngẫu quan trọng trong bài Quế Chi Thang.",
+    "bloom_level": 3,
+    "formula_id": "que-chi-thang",
+    "formula_name": "Quế Chi Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Phân tích cơ chế bệnh sinh của Chứng ngoại cảm phong hàn biểu hư mà bài Quế Chi Thang điều trị?",
+    "options": [
+      "Chứng này do phong hàn phạm biểu, dĩnh vệ không hòa, biểu khí hư yếu.",
+      "Do thận dương hư suy, mệnh môn hỏa suy",
+      "Do can khí uất kết, tỳ vị bất hòa",
+      "Do âm hư hỏa vượng, hư hỏa nhiễu động"
+    ],
+    "correct": 0,
+    "explanation": "Cơ chế bệnh sinh: Chứng này do phong hàn phạm biểu, dĩnh vệ không hòa, biểu khí hư yếu. Hiểu rõ cơ chế này giúp vận dụng bài thuốc chính xác.",
+    "bloom_level": 4,
+    "formula_id": "que-chi-thang",
+    "formula_name": "Quế Chi Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Phân tích vai trò Quân-Thần-Tá-Sứ trong bài Quế Chi Thang để hiểu cấu trúc bài thuốc?",
+    "options": [
+      "Quân thuốc Quế chi đóng vai trò chủ đạo, Thần thuốc hỗ trợ, Tá-Sứ điều hòa và tăng cường hiệu quả",
+      "Tất cả các vị thuốc đều có vai trò ngang nhau",
+      "Chỉ có Quân thuốc là quan trọng, các vị khác có thể thay thế",
+      "Vai trò các vị thuốc phụ thuộc vào liều lượng, không có phân chia rõ ràng"
+    ],
+    "correct": 0,
+    "explanation": "Trong bài Quế Chi Thang: Quân (Quế chi) giải quyết bệnh chính; Thần (Bạch thược) trợ Quân; Tá-Sứ điều hòa và xử lý triệu chứng phụ.",
+    "bloom_level": 4,
+    "formula_id": "que-chi-thang",
+    "formula_name": "Quế Chi Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Tại sao bài Quế Chi Thang lại có hiệu quả điều trị Chứng ngoại cảm phong hàn biểu hư?",
+    "options": [
+      "Vì cấu trúc bài thuốc phù hợp với cơ chế bệnh: Chứng này do phong hàn phạm biểu, dĩnh vệ không hòa, biểu khí hư yếu",
+      "Vì các vị thuốc đều là thuốc quý hiếm",
+      "Vì liều lượng thuốc rất cao",
+      "Vì bài thuốc có nhiều vị thuốc"
+    ],
+    "correct": 0,
+    "explanation": "Hiệu quả của bài Quế Chi Thang đến từ sự phối hợp hợp lý các vị thuốc theo nguyên tắc Quân-Thần-Tá-Sứ, nhắm đúng cơ chế bệnh sinh. Giải cơ phát biểu, điều hòa dĩnh vệ là kết quả của sự kết hợp này.",
+    "bloom_level": 4,
+    "formula_id": "que-chi-thang",
+    "formula_name": "Quế Chi Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Công năng chính của bài Hương Tô Ẩm là gì?",
+    "options": [
+      "Phát tán phong hàn, lý khí hòa trung",
+      "Bổ khí dưỡng huyết, kiện tỳ ích thận",
+      "Hoạt huyết hóa ứ, lý khí chỉ thống",
+      "Nhuận tràng thông tiện, dưỡng âm thanh nhiệt"
+    ],
+    "correct": 0,
+    "explanation": "Bài Hương Tô Ẩm có công năng chính là: Phát tán phong hàn, lý khí hòa trung. Đây là chức năng đặc trưng để điều trị Chứng ngoại cảm phong hàn kèm khí trệ.",
+    "bloom_level": 2,
+    "formula_id": "huong-to-am",
+    "formula_name": "Hương Tô Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Bài Hương Tô Ẩm chủ trị chứng nào sau đây?",
+    "options": [
+      "Chứng ngoại cảm phong hàn kèm khí trệ",
+      "Chứng lý nhiệt tích trệ",
+      "Chứng can dương thượng kháng",
+      "Chứng tỳ thận dương hư"
+    ],
+    "correct": 0,
+    "explanation": "Bài Hương Tô Ẩm chủ trị Chứng ngoại cảm phong hàn kèm khí trệ. Chứng này do phong hàn phạm biểu, khí trệ trung tiêu.",
+    "bloom_level": 2,
+    "formula_id": "huong-to-am",
+    "formula_name": "Hương Tô Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Vị Quân thuốc trong bài Hương Tô Ẩm là gì?",
+    "options": [
+      "Tô diệp",
+      "Cam thảo",
+      "Bạch truật",
+      "Đương quy"
+    ],
+    "correct": 0,
+    "explanation": "Vị Quân thuốc là Tô diệp. Quân - Phát tán phong hàn, hành khí bình vị",
+    "bloom_level": 2,
+    "formula_id": "huong-to-am",
+    "formula_name": "Hương Tô Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Bệnh nhân có các triệu chứng: Chứng ngoại cảm phong hàn kèm khí trệ,  biểu hiện: sợ lạnh. Nên dùng bài thuốc nào?",
+    "options": [
+      "Hương Tô Ẩm",
+      "Bát Trân Thang",
+      "Tứ Quân Tử Thang",
+      "Thập Toàn Đại Bổ Thang"
+    ],
+    "correct": 0,
+    "explanation": "Với các triệu chứng trên, đây là Chứng ngoại cảm phong hàn kèm khí trệ, phù hợp với chỉ định của bài Hương Tô Ẩm. Phát tán phong hàn, lý khí hòa trung.",
+    "bloom_level": 3,
+    "formula_id": "huong-to-am",
+    "formula_name": "Hương Tô Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Khi sử dụng bài Hương Tô Ẩm, trường hợp nào sau đây là chống chỉ định?",
+    "options": [
+      "Chứng khí hư, âm hư",
+      "Người thể hư có ngoại cảm",
+      "Người gan thận âm hư",
+      "Người cao tuổi suy nhược"
+    ],
+    "correct": 0,
+    "explanation": "Bài Hương Tô Ẩm chống chỉ định trong trường hợp: Chứng khí hư, âm hư. Cần phân biệt rõ chứng thực - hư, hàn - nhiệt trước khi dùng thuốc.",
+    "bloom_level": 3,
+    "formula_id": "huong-to-am",
+    "formula_name": "Hương Tô Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Nếu bệnh nhân dùng bài Hương Tô Ẩm nhưng có thêm triệu chứng khác, cần gia giảm như thế nào?",
+    "options": [
+      "kèm đầy bụng, có thể thêm Hậu phác, Chi thực để hành khí tiêu trướng.",
+      "Thêm Sinh địa, Mạch môn để dưỡng âm",
+      "Thêm Thạch cao, Tri mẫu để thanh nhiệt",
+      "Thêm Đương quy, Bạch thược để dưỡng huyết"
+    ],
+    "correct": 0,
+    "explanation": "Theo nguyên tắc gia giảm: Nếu kèm đầy bụng, có thể thêm Hậu phác, Chi thực để hành khí tiêu trướng. Đây là cách biến thông bài thuốc để phù hợp với biến chứng lâm sàng.",
+    "bloom_level": 3,
+    "formula_id": "huong-to-am",
+    "formula_name": "Hương Tô Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Trong bài Hương Tô Ẩm, Hương phu (sao thơm) và Tô diệp phối hợp với nhau có tác dụng gì?",
+    "options": [
+      "Tăng cường phát tán phong hàn",
+      "Bổ khí dưỡng huyết",
+      "Hóa đờm chỉ khái",
+      "Nhuận tràng thông tiện"
+    ],
+    "correct": 0,
+    "explanation": "Hai vị thuốc này phối hợp tăng cường phát tán phong hàn, đây là phối ngẫu quan trọng trong bài Hương Tô Ẩm.",
+    "bloom_level": 3,
+    "formula_id": "huong-to-am",
+    "formula_name": "Hương Tô Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Phân tích cơ chế bệnh sinh của Chứng ngoại cảm phong hàn kèm khí trệ mà bài Hương Tô Ẩm điều trị?",
+    "options": [
+      "Chứng này do phong hàn phạm biểu, khí trệ trung tiêu.",
+      "Do thận dương hư suy, mệnh môn hỏa suy",
+      "Do can khí uất kết, tỳ vị bất hòa",
+      "Do âm hư hỏa vượng, hư hỏa nhiễu động"
+    ],
+    "correct": 0,
+    "explanation": "Cơ chế bệnh sinh: Chứng này do phong hàn phạm biểu, khí trệ trung tiêu. Hiểu rõ cơ chế này giúp vận dụng bài thuốc chính xác.",
+    "bloom_level": 4,
+    "formula_id": "huong-to-am",
+    "formula_name": "Hương Tô Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Phân tích vai trò Quân-Thần-Tá-Sứ trong bài Hương Tô Ẩm để hiểu cấu trúc bài thuốc?",
+    "options": [
+      "Quân thuốc Tô diệp đóng vai trò chủ đạo, Thần thuốc hỗ trợ, Tá-Sứ điều hòa và tăng cường hiệu quả",
+      "Tất cả các vị thuốc đều có vai trò ngang nhau",
+      "Chỉ có Quân thuốc là quan trọng, các vị khác có thể thay thế",
+      "Vai trò các vị thuốc phụ thuộc vào liều lượng, không có phân chia rõ ràng"
+    ],
+    "correct": 0,
+    "explanation": "Trong bài Hương Tô Ẩm: Quân (Tô diệp) giải quyết bệnh chính; Thần (Hương phu) trợ Quân; Tá-Sứ điều hòa và xử lý triệu chứng phụ.",
+    "bloom_level": 4,
+    "formula_id": "huong-to-am",
+    "formula_name": "Hương Tô Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Tại sao bài Hương Tô Ẩm lại có hiệu quả điều trị Chứng ngoại cảm phong hàn kèm khí trệ?",
+    "options": [
+      "Vì cấu trúc bài thuốc phù hợp với cơ chế bệnh: Chứng này do phong hàn phạm biểu, khí trệ trung tiêu",
+      "Vì các vị thuốc đều là thuốc quý hiếm",
+      "Vì liều lượng thuốc rất cao",
+      "Vì bài thuốc có nhiều vị thuốc"
+    ],
+    "correct": 0,
+    "explanation": "Hiệu quả của bài Hương Tô Ẩm đến từ sự phối hợp hợp lý các vị thuốc theo nguyên tắc Quân-Thần-Tá-Sứ, nhắm đúng cơ chế bệnh sinh. Phát tán phong hàn, lý khí hòa trung là kết quả của sự kết hợp này.",
+    "bloom_level": 4,
+    "formula_id": "huong-to-am",
+    "formula_name": "Hương Tô Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Công năng chính của bài Tiểu Thanh Long Thang là gì?",
+    "options": [
+      "Phát tán phong hàn, ôn Phế hóa âm",
+      "Bổ khí dưỡng huyết, kiện tỳ ích thận",
+      "Hoạt huyết hóa ứ, lý khí chỉ thống",
+      "Nhuận tràng thông tiện, dưỡng âm thanh nhiệt"
+    ],
+    "correct": 0,
+    "explanation": "Bài Tiểu Thanh Long Thang có công năng chính là: Phát tán phong hàn, ôn Phế hóa âm. Đây là chức năng đặc trưng để điều trị Chứng ngoại cảm phong hàn.",
+    "bloom_level": 2,
+    "formula_id": "tieu-thanh-long-thang",
+    "formula_name": "Tiểu Thanh Long Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Bài Tiểu Thanh Long Thang chủ trị chứng nào sau đây?",
+    "options": [
+      "Chứng ngoại cảm phong hàn",
+      "Chứng lý nhiệt tích trệ",
+      "Chứng can dương thượng kháng",
+      "Chứng tỳ thận dương hư"
+    ],
+    "correct": 0,
+    "explanation": "Bài Tiểu Thanh Long Thang chủ trị Chứng ngoại cảm phong hàn. Chứng này do phong hàn thúc biểu, Phế hàn âm uất.",
+    "bloom_level": 2,
+    "formula_id": "tieu-thanh-long-thang",
+    "formula_name": "Tiểu Thanh Long Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Vị Quân thuốc trong bài Tiểu Thanh Long Thang là gì?",
+    "options": [
+      "Ma hoàng, Quế chi",
+      "Cam thảo",
+      "Bạch truật",
+      "Đương quy"
+    ],
+    "correct": 0,
+    "explanation": "Vị Quân thuốc là Ma hoàng, Quế chi. Quân - Phát tán phong hàn, giải biểu",
+    "bloom_level": 2,
+    "formula_id": "tieu-thanh-long-thang",
+    "formula_name": "Tiểu Thanh Long Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Bệnh nhân có các triệu chứng: Chứng ngoại cảm phong hàn,  Phế hàn âm uất. Nên dùng bài thuốc nào?",
+    "options": [
+      "Tiểu Thanh Long Thang",
+      "Bát Trân Thang",
+      "Tứ Quân Tử Thang",
+      "Thập Toàn Đại Bổ Thang"
+    ],
+    "correct": 0,
+    "explanation": "Với các triệu chứng trên, đây là Chứng ngoại cảm phong hàn, phù hợp với chỉ định của bài Tiểu Thanh Long Thang. Phát tán phong hàn, ôn Phế hóa âm.",
+    "bloom_level": 3,
+    "formula_id": "tieu-thanh-long-thang",
+    "formula_name": "Tiểu Thanh Long Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Khi sử dụng bài Tiểu Thanh Long Thang, trường hợp nào sau đây là chống chỉ định?",
+    "options": [
+      "Chứng ngoại cảm phong nhiệt",
+      "Người thể hư có ngoại cảm",
+      "Người gan thận âm hư",
+      "Người cao tuổi suy nhược"
+    ],
+    "correct": 0,
+    "explanation": "Bài Tiểu Thanh Long Thang chống chỉ định trong trường hợp: Chứng ngoại cảm phong nhiệt. Cần phân biệt rõ chứng thực - hư, hàn - nhiệt trước khi dùng thuốc.",
+    "bloom_level": 3,
+    "formula_id": "tieu-thanh-long-thang",
+    "formula_name": "Tiểu Thanh Long Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Nếu bệnh nhân dùng bài Tiểu Thanh Long Thang nhưng có thêm triệu chứng khác, cần gia giảm như thế nào?",
+    "options": [
+      "kèm khát muốn uống nước, bỏ Bán hạ thêm Quả lâu căn để sinh tân chỉ khát.",
+      "Thêm Nhân sâm, Hoàng kỳ để bổ khí",
+      "Thêm Phụ tử, Can khương để ôn dương",
+      "Thêm Đương quy, Bạch thược để dưỡng huyết"
+    ],
+    "correct": 0,
+    "explanation": "Theo nguyên tắc gia giảm: Nếu kèm khát muốn uống nước, bỏ Bán hạ thêm Quả lâu căn để sinh tân chỉ khát. Đây là cách biến thông bài thuốc để phù hợp với biến chứng lâm sàng.",
+    "bloom_level": 3,
+    "formula_id": "tieu-thanh-long-thang",
+    "formula_name": "Tiểu Thanh Long Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Trong bài Tiểu Thanh Long Thang, Ma hoàng (bỏ đét) và Quế chi (bỏ vỏ) phối hợp với nhau có tác dụng gì?",
+    "options": [
+      "Tăng cường phát tán phong hàn",
+      "Bổ khí dưỡng huyết",
+      "Hóa đờm chỉ khái",
+      "Nhuận tràng thông tiện"
+    ],
+    "correct": 0,
+    "explanation": "Hai vị thuốc này phối hợp tăng cường phát tán phong hàn, đây là phối ngẫu quan trọng trong bài Tiểu Thanh Long Thang.",
+    "bloom_level": 3,
+    "formula_id": "tieu-thanh-long-thang",
+    "formula_name": "Tiểu Thanh Long Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Phân tích cơ chế bệnh sinh của Chứng ngoại cảm phong hàn mà bài Tiểu Thanh Long Thang điều trị?",
+    "options": [
+      "Chứng này do phong hàn thúc biểu, Phế hàn âm uất.",
+      "Do thận dương hư suy, mệnh môn hỏa suy",
+      "Do can khí uất kết, tỳ vị bất hòa",
+      "Do thực nhiệt nội uất, tích trệ trung tiêu"
+    ],
+    "correct": 0,
+    "explanation": "Cơ chế bệnh sinh: Chứng này do phong hàn thúc biểu, Phế hàn âm uất. Hiểu rõ cơ chế này giúp vận dụng bài thuốc chính xác.",
+    "bloom_level": 4,
+    "formula_id": "tieu-thanh-long-thang",
+    "formula_name": "Tiểu Thanh Long Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Phân tích vai trò Quân-Thần-Tá-Sứ trong bài Tiểu Thanh Long Thang để hiểu cấu trúc bài thuốc?",
+    "options": [
+      "Quân thuốc Ma hoàng, Quế chi đóng vai trò chủ đạo, Thần thuốc hỗ trợ, Tá-Sứ điều hòa và tăng cường hiệu quả",
+      "Tất cả các vị thuốc đều có vai trò ngang nhau",
+      "Chỉ có Quân thuốc là quan trọng, các vị khác có thể thay thế",
+      "Vai trò các vị thuốc phụ thuộc vào liều lượng, không có phân chia rõ ràng"
+    ],
+    "correct": 0,
+    "explanation": "Trong bài Tiểu Thanh Long Thang: Quân (Ma hoàng, Quế chi) giải quyết bệnh chính; Thần (Can khương, Tế tân) trợ Quân; Tá-Sứ điều hòa và xử lý triệu chứng phụ.",
+    "bloom_level": 4,
+    "formula_id": "tieu-thanh-long-thang",
+    "formula_name": "Tiểu Thanh Long Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Tại sao bài Tiểu Thanh Long Thang lại có hiệu quả điều trị Chứng ngoại cảm phong hàn?",
+    "options": [
+      "Vì cấu trúc bài thuốc phù hợp với cơ chế bệnh: Chứng này do phong hàn thúc biểu, Phế hàn âm uất",
+      "Vì các vị thuốc đều là thuốc quý hiếm",
+      "Vì liều lượng thuốc rất cao",
+      "Vì bài thuốc có nhiều vị thuốc"
+    ],
+    "correct": 0,
+    "explanation": "Hiệu quả của bài Tiểu Thanh Long Thang đến từ sự phối hợp hợp lý các vị thuốc theo nguyên tắc Quân-Thần-Tá-Sứ, nhắm đúng cơ chế bệnh sinh. Phát tán phong hàn, ôn Phế hóa âm là kết quả của sự kết hợp này.",
+    "bloom_level": 4,
+    "formula_id": "tieu-thanh-long-thang",
+    "formula_name": "Tiểu Thanh Long Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Công năng chính của bài Chỉ Thấu Tán là gì?",
+    "options": [
+      "Phát tán phong hàn, tuyên Phế chỉ khái",
+      "Bổ khí dưỡng huyết, kiện tỳ ích thận",
+      "Hoạt huyết hóa ứ, lý khí chỉ thống",
+      "Nhuận tràng thông tiện, dưỡng âm thanh nhiệt"
+    ],
+    "correct": 0,
+    "explanation": "Bài Chỉ Thấu Tán có công năng chính là: Phát tán phong hàn, tuyên Phế chỉ khái. Đây là chức năng đặc trưng để điều trị Chứng phong hàn thúc Phế.",
+    "bloom_level": 2,
+    "formula_id": "chi-thau-tan",
+    "formula_name": "Chỉ Thấu Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Bài Chỉ Thấu Tán chủ trị chứng nào sau đây?",
+    "options": [
+      "Chứng phong hàn thúc Phế",
+      "Chứng lý nhiệt tích trệ",
+      "Chứng can dương thượng kháng",
+      "Chứng tỳ thận dương hư"
+    ],
+    "correct": 0,
+    "explanation": "Bài Chỉ Thấu Tán chủ trị Chứng phong hàn thúc Phế. Chứng này do phong hàn phạm biểu, thúc Phế khí thất tuyên.",
+    "bloom_level": 2,
+    "formula_id": "chi-thau-tan",
+    "formula_name": "Chỉ Thấu Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Vị Quân thuốc trong bài Chỉ Thấu Tán là gì?",
+    "options": [
+      "Kinh giới",
+      "Cam thảo",
+      "Bạch truật",
+      "Đương quy"
+    ],
+    "correct": 0,
+    "explanation": "Vị Quân thuốc là Kinh giới. Quân - Phát tán phong hàn, giải biểu",
+    "bloom_level": 2,
+    "formula_id": "chi-thau-tan",
+    "formula_name": "Chỉ Thấu Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Bệnh nhân có các triệu chứng: Chứng phong hàn thúc Phế,  biểu hiện: sợ lạnh. Nên dùng bài thuốc nào?",
+    "options": [
+      "Chỉ Thấu Tán",
+      "Bát Trân Thang",
+      "Tứ Quân Tử Thang",
+      "Thập Toàn Đại Bổ Thang"
+    ],
+    "correct": 0,
+    "explanation": "Với các triệu chứng trên, đây là Chứng phong hàn thúc Phế, phù hợp với chỉ định của bài Chỉ Thấu Tán. Phát tán phong hàn, tuyên Phế chỉ khái.",
+    "bloom_level": 3,
+    "formula_id": "chi-thau-tan",
+    "formula_name": "Chỉ Thấu Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Khi sử dụng bài Chỉ Thấu Tán, trường hợp nào sau đây là chống chỉ định?",
+    "options": [
+      "Chứng Phế nhiệt",
+      "Người thể hư có ngoại cảm",
+      "Người tỳ vị hư hàn",
+      "Người cao tuổi suy nhược"
+    ],
+    "correct": 0,
+    "explanation": "Bài Chỉ Thấu Tán chống chỉ định trong trường hợp: Chứng Phế nhiệt. Cần phân biệt rõ chứng thực - hư, hàn - nhiệt trước khi dùng thuốc.",
+    "bloom_level": 3,
+    "formula_id": "chi-thau-tan",
+    "formula_name": "Chỉ Thấu Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Nếu bệnh nhân dùng bài Chỉ Thấu Tán nhưng có thêm triệu chứng khác, cần gia giảm như thế nào?",
+    "options": [
+      "kèm đờm vàng, có thể thêm Tri mẫu, Bối mẫu để thanh nhiệt hóa đờm.",
+      "Thêm Nhân sâm, Hoàng kỳ để bổ khí",
+      "Thêm Phụ tử, Can khương để ôn dương",
+      "Thêm Đương quy, Bạch thược để dưỡng huyết"
+    ],
+    "correct": 0,
+    "explanation": "Theo nguyên tắc gia giảm: Nếu kèm đờm vàng, có thể thêm Tri mẫu, Bối mẫu để thanh nhiệt hóa đờm. Đây là cách biến thông bài thuốc để phù hợp với biến chứng lâm sàng.",
+    "bloom_level": 3,
+    "formula_id": "chi-thau-tan",
+    "formula_name": "Chỉ Thấu Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Trong bài Chỉ Thấu Tán, Cát cánh (sao) và Kinh giới phối hợp với nhau có tác dụng gì?",
+    "options": [
+      "Tăng cường phát tán phong hàn",
+      "Bổ khí dưỡng huyết",
+      "Hóa đờm chỉ khái",
+      "Nhuận tràng thông tiện"
+    ],
+    "correct": 0,
+    "explanation": "Hai vị thuốc này phối hợp tăng cường phát tán phong hàn, đây là phối ngẫu quan trọng trong bài Chỉ Thấu Tán.",
+    "bloom_level": 3,
+    "formula_id": "chi-thau-tan",
+    "formula_name": "Chỉ Thấu Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Phân tích cơ chế bệnh sinh của Chứng phong hàn thúc Phế mà bài Chỉ Thấu Tán điều trị?",
+    "options": [
+      "Chứng này do phong hàn phạm biểu, thúc Phế khí thất tuyên.",
+      "Do thận dương hư suy, mệnh môn hỏa suy",
+      "Do can khí uất kết, tỳ vị bất hòa",
+      "Do âm hư hỏa vượng, hư hỏa nhiễu động"
+    ],
+    "correct": 0,
+    "explanation": "Cơ chế bệnh sinh: Chứng này do phong hàn phạm biểu, thúc Phế khí thất tuyên. Hiểu rõ cơ chế này giúp vận dụng bài thuốc chính xác.",
+    "bloom_level": 4,
+    "formula_id": "chi-thau-tan",
+    "formula_name": "Chỉ Thấu Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Phân tích vai trò Quân-Thần-Tá-Sứ trong bài Chỉ Thấu Tán để hiểu cấu trúc bài thuốc?",
+    "options": [
+      "Quân thuốc Kinh giới đóng vai trò chủ đạo, Thần thuốc hỗ trợ, Tá-Sứ điều hòa và tăng cường hiệu quả",
+      "Tất cả các vị thuốc đều có vai trò ngang nhau",
+      "Chỉ có Quân thuốc là quan trọng, các vị khác có thể thay thế",
+      "Vai trò các vị thuốc phụ thuộc vào liều lượng, không có phân chia rõ ràng"
+    ],
+    "correct": 0,
+    "explanation": "Trong bài Chỉ Thấu Tán: Quân (Kinh giới) giải quyết bệnh chính; Thần (Cát cánh, Tử uyển, Bạch bộ, Bạch tiền) trợ Quân; Tá-Sứ điều hòa và xử lý triệu chứng phụ.",
+    "bloom_level": 4,
+    "formula_id": "chi-thau-tan",
+    "formula_name": "Chỉ Thấu Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Tại sao bài Chỉ Thấu Tán lại có hiệu quả điều trị Chứng phong hàn thúc Phế?",
+    "options": [
+      "Vì cấu trúc bài thuốc phù hợp với cơ chế bệnh: Chứng này do phong hàn phạm biểu, thúc Phế khí thất tuyên",
+      "Vì các vị thuốc đều là thuốc quý hiếm",
+      "Vì liều lượng thuốc rất cao",
+      "Vì bài thuốc có nhiều vị thuốc"
+    ],
+    "correct": 0,
+    "explanation": "Hiệu quả của bài Chỉ Thấu Tán đến từ sự phối hợp hợp lý các vị thuốc theo nguyên tắc Quân-Thần-Tá-Sứ, nhắm đúng cơ chế bệnh sinh. Phát tán phong hàn, tuyên Phế chỉ khái là kết quả của sự kết hợp này.",
+    "bloom_level": 4,
+    "formula_id": "chi-thau-tan",
+    "formula_name": "Chỉ Thấu Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Công năng chính của bài Ngân Kiều Tán là gì?",
+    "options": [
+      "Tán phong thanh nhiệt, tuyên Phế giải độc",
+      "Bổ khí dưỡng huyết, kiện tỳ ích thận",
+      "Hoạt huyết hóa ứ, lý khí chỉ thống",
+      "Nhuận tràng thông tiện, dưỡng âm thanh nhiệt"
+    ],
+    "correct": 0,
+    "explanation": "Bài Ngân Kiều Tán có công năng chính là: Tán phong thanh nhiệt, tuyên Phế giải độc. Đây là chức năng đặc trưng để điều trị Chứng ôn bệnh sơ khởi.",
+    "bloom_level": 2,
+    "formula_id": "ngan-kieu-tan",
+    "formula_name": "Ngân Kiều Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Bài Ngân Kiều Tán chủ trị chứng nào sau đây?",
+    "options": [
+      "Chứng ôn bệnh sơ khởi",
+      "Chứng lý nhiệt tích trệ",
+      "Chứng thận dương hư suy",
+      "Chứng tâm huyết bất túc"
+    ],
+    "correct": 0,
+    "explanation": "Bài Ngân Kiều Tán chủ trị Chứng ôn bệnh sơ khởi. Chứng này do phong nhiệt tà khí phạm biểu, Phế vệ thất tuyên.",
+    "bloom_level": 2,
+    "formula_id": "ngan-kieu-tan",
+    "formula_name": "Ngân Kiều Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Vị Quân thuốc trong bài Ngân Kiều Tán là gì?",
+    "options": [
+      "Kim ngân hoa, Liên kiều",
+      "Cam thảo",
+      "Bạch truật",
+      "Đương quy"
+    ],
+    "correct": 0,
+    "explanation": "Vị Quân thuốc là Kim ngân hoa, Liên kiều. Quân - Thanh nhiệt giải độc, tán phong",
+    "bloom_level": 2,
+    "formula_id": "ngan-kieu-tan",
+    "formula_name": "Ngân Kiều Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Bệnh nhân có các triệu chứng: Chứng ôn bệnh sơ khởi,  biểu hiện: phát sốt. Nên dùng bài thuốc nào?",
+    "options": [
+      "Ngân Kiều Tán",
+      "Bát Trân Thang",
+      "Tứ Quân Tử Thang",
+      "Thập Toàn Đại Bổ Thang"
+    ],
+    "correct": 0,
+    "explanation": "Với các triệu chứng trên, đây là Chứng ôn bệnh sơ khởi, phù hợp với chỉ định của bài Ngân Kiều Tán. Tán phong thanh nhiệt, tuyên Phế giải độc.",
+    "bloom_level": 3,
+    "formula_id": "ngan-kieu-tan",
+    "formula_name": "Ngân Kiều Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Khi sử dụng bài Ngân Kiều Tán, trường hợp nào sau đây là chống chỉ định?",
+    "options": [
+      "Chứng phong hàn",
+      "Người khí huyết lưỡng hư",
+      "Người tỳ vị hư hàn",
+      "Người cao tuổi suy nhược"
+    ],
+    "correct": 0,
+    "explanation": "Bài Ngân Kiều Tán chống chỉ định trong trường hợp: Chứng phong hàn. Cần phân biệt rõ chứng thực - hư, hàn - nhiệt trước khi dùng thuốc.",
+    "bloom_level": 3,
+    "formula_id": "ngan-kieu-tan",
+    "formula_name": "Ngân Kiều Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Nếu bệnh nhân dùng bài Ngân Kiều Tán nhưng có thêm triệu chứng khác, cần gia giảm như thế nào?",
+    "options": [
+      "nhiệt trọng, sốt cao, có thể thêm Thạch cao, Tri mẫu để tăng lực thanh nhiệt.",
+      "Thêm Nhân sâm, Hoàng kỳ để bổ khí",
+      "Thêm Phụ tử, Can khương để ôn dương",
+      "Thêm Đương quy, Bạch thược để dưỡng huyết"
+    ],
+    "correct": 0,
+    "explanation": "Theo nguyên tắc gia giảm: Nếu nhiệt trọng, sốt cao, có thể thêm Thạch cao, Tri mẫu để tăng lực thanh nhiệt. Đây là cách biến thông bài thuốc để phù hợp với biến chứng lâm sàng.",
+    "bloom_level": 3,
+    "formula_id": "ngan-kieu-tan",
+    "formula_name": "Ngân Kiều Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Trong bài Ngân Kiều Tán, Kim ngân hoa và Liên kiều phối hợp với nhau có tác dụng gì?",
+    "options": [
+      "Tăng cường tán phong thanh nhiệt",
+      "Bổ khí dưỡng huyết",
+      "Hóa đờm chỉ khái",
+      "Nhuận tràng thông tiện"
+    ],
+    "correct": 0,
+    "explanation": "Hai vị thuốc này phối hợp tăng cường tán phong thanh nhiệt, đây là phối ngẫu quan trọng trong bài Ngân Kiều Tán.",
+    "bloom_level": 3,
+    "formula_id": "ngan-kieu-tan",
+    "formula_name": "Ngân Kiều Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Phân tích cơ chế bệnh sinh của Chứng ôn bệnh sơ khởi mà bài Ngân Kiều Tán điều trị?",
+    "options": [
+      "Chứng này do phong nhiệt tà khí phạm biểu, Phế vệ thất tuyên.",
+      "Do thận dương hư suy, mệnh môn hỏa suy",
+      "Do can khí uất kết, tỳ vị bất hòa",
+      "Do âm hư hỏa vượng, hư hỏa nhiễu động"
+    ],
+    "correct": 0,
+    "explanation": "Cơ chế bệnh sinh: Chứng này do phong nhiệt tà khí phạm biểu, Phế vệ thất tuyên. Hiểu rõ cơ chế này giúp vận dụng bài thuốc chính xác.",
+    "bloom_level": 4,
+    "formula_id": "ngan-kieu-tan",
+    "formula_name": "Ngân Kiều Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Phân tích vai trò Quân-Thần-Tá-Sứ trong bài Ngân Kiều Tán để hiểu cấu trúc bài thuốc?",
+    "options": [
+      "Quân thuốc Kim ngân hoa, Liên kiều đóng vai trò chủ đạo, Thần thuốc hỗ trợ, Tá-Sứ điều hòa và tăng cường hiệu quả",
+      "Tất cả các vị thuốc đều có vai trò ngang nhau",
+      "Chỉ có Quân thuốc là quan trọng, các vị khác có thể thay thế",
+      "Vai trò các vị thuốc phụ thuộc vào liều lượng, không có phân chia rõ ràng"
+    ],
+    "correct": 0,
+    "explanation": "Trong bài Ngân Kiều Tán: Quân (Kim ngân hoa, Liên kiều) giải quyết bệnh chính; Thần (Bạc hà, Ngưu bàng tử) trợ Quân; Tá-Sứ điều hòa và xử lý triệu chứng phụ.",
+    "bloom_level": 4,
+    "formula_id": "ngan-kieu-tan",
+    "formula_name": "Ngân Kiều Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Tại sao bài Ngân Kiều Tán lại có hiệu quả điều trị Chứng ôn bệnh sơ khởi?",
+    "options": [
+      "Vì cấu trúc bài thuốc phù hợp với cơ chế bệnh: Chứng này do phong nhiệt tà khí phạm biểu, Phế vệ thất tuyên",
+      "Vì các vị thuốc đều là thuốc quý hiếm",
+      "Vì liều lượng thuốc rất cao",
+      "Vì bài thuốc có nhiều vị thuốc"
+    ],
+    "correct": 0,
+    "explanation": "Hiệu quả của bài Ngân Kiều Tán đến từ sự phối hợp hợp lý các vị thuốc theo nguyên tắc Quân-Thần-Tá-Sứ, nhắm đúng cơ chế bệnh sinh. Tán phong thanh nhiệt, tuyên Phế giải độc là kết quả của sự kết hợp này.",
+    "bloom_level": 4,
+    "formula_id": "ngan-kieu-tan",
+    "formula_name": "Ngân Kiều Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Công năng chính của bài Tang Cúc Ẩm là gì?",
+    "options": [
+      "Tán phong thanh nhiệt, tuyên Phế chỉ khái",
+      "Bổ khí dưỡng huyết, kiện tỳ ích thận",
+      "Hoạt huyết hóa ứ, lý khí chỉ thống",
+      "Nhuận tràng thông tiện, dưỡng âm thanh nhiệt"
+    ],
+    "correct": 0,
+    "explanation": "Bài Tang Cúc Ẩm có công năng chính là: Tán phong thanh nhiệt, tuyên Phế chỉ khái. Đây là chức năng đặc trưng để điều trị Chứng phong ôn sơ khởi.",
+    "bloom_level": 2,
+    "formula_id": "tang-cuc-am",
+    "formula_name": "Tang Cúc Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Bài Tang Cúc Ẩm chủ trị chứng nào sau đây?",
+    "options": [
+      "Chứng phong ôn sơ khởi",
+      "Chứng lý nhiệt tích trệ",
+      "Chứng can dương thượng kháng",
+      "Chứng tâm huyết bất túc"
+    ],
+    "correct": 0,
+    "explanation": "Bài Tang Cúc Ẩm chủ trị Chứng phong ôn sơ khởi. Chứng này do phong nhiệt phạm Phế, Phế khí thất tuyên.",
+    "bloom_level": 2,
+    "formula_id": "tang-cuc-am",
+    "formula_name": "Tang Cúc Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Vị Quân thuốc trong bài Tang Cúc Ẩm là gì?",
+    "options": [
+      "Tang diệp, Cúc hoa",
+      "Cam thảo",
+      "Bạch truật",
+      "Đương quy"
+    ],
+    "correct": 0,
+    "explanation": "Vị Quân thuốc là Tang diệp, Cúc hoa. Quân - Tán phong thanh nhiệt, thanh Phế nhuận táo",
+    "bloom_level": 2,
+    "formula_id": "tang-cuc-am",
+    "formula_name": "Tang Cúc Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Bệnh nhân có các triệu chứng: Chứng phong ôn sơ khởi,  biểu hiện: phát sốt. Nên dùng bài thuốc nào?",
+    "options": [
+      "Tang Cúc Ẩm",
+      "Bát Trân Thang",
+      "Tứ Quân Tử Thang",
+      "Thập Toàn Đại Bổ Thang"
+    ],
+    "correct": 0,
+    "explanation": "Với các triệu chứng trên, đây là Chứng phong ôn sơ khởi, phù hợp với chỉ định của bài Tang Cúc Ẩm. Tán phong thanh nhiệt, tuyên Phế chỉ khái.",
+    "bloom_level": 3,
+    "formula_id": "tang-cuc-am",
+    "formula_name": "Tang Cúc Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Khi sử dụng bài Tang Cúc Ẩm, trường hợp nào sau đây là chống chỉ định?",
+    "options": [
+      "Chứng phong hàn",
+      "Người khí huyết lưỡng hư",
+      "Người tỳ vị hư hàn",
+      "Người cao tuổi suy nhược"
+    ],
+    "correct": 0,
+    "explanation": "Bài Tang Cúc Ẩm chống chỉ định trong trường hợp: Chứng phong hàn. Cần phân biệt rõ chứng thực - hư, hàn - nhiệt trước khi dùng thuốc.",
+    "bloom_level": 3,
+    "formula_id": "tang-cuc-am",
+    "formula_name": "Tang Cúc Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Nếu bệnh nhân dùng bài Tang Cúc Ẩm nhưng có thêm triệu chứng khác, cần gia giảm như thế nào?",
+    "options": [
+      "nhiệt trọng, có thể thêm Thạch cao, Tri mẫu.",
+      "Thêm Nhân sâm, Hoàng kỳ để bổ khí",
+      "Thêm Phụ tử, Can khương để ôn dương",
+      "Thêm Đương quy, Bạch thược để dưỡng huyết"
+    ],
+    "correct": 0,
+    "explanation": "Theo nguyên tắc gia giảm: Nếu nhiệt trọng, có thể thêm Thạch cao, Tri mẫu. Đây là cách biến thông bài thuốc để phù hợp với biến chứng lâm sàng.",
+    "bloom_level": 3,
+    "formula_id": "tang-cuc-am",
+    "formula_name": "Tang Cúc Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Trong bài Tang Cúc Ẩm, Tang diệp và Cúc hoa phối hợp với nhau có tác dụng gì?",
+    "options": [
+      "Tăng cường tán phong thanh nhiệt",
+      "Bổ khí dưỡng huyết",
+      "Hóa đờm chỉ khái",
+      "Nhuận tràng thông tiện"
+    ],
+    "correct": 0,
+    "explanation": "Hai vị thuốc này phối hợp tăng cường tán phong thanh nhiệt, đây là phối ngẫu quan trọng trong bài Tang Cúc Ẩm.",
+    "bloom_level": 3,
+    "formula_id": "tang-cuc-am",
+    "formula_name": "Tang Cúc Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Phân tích cơ chế bệnh sinh của Chứng phong ôn sơ khởi mà bài Tang Cúc Ẩm điều trị?",
+    "options": [
+      "Chứng này do phong nhiệt phạm Phế, Phế khí thất tuyên.",
+      "Do thận dương hư suy, mệnh môn hỏa suy",
+      "Do can khí uất kết, tỳ vị bất hòa",
+      "Do âm hư hỏa vượng, hư hỏa nhiễu động"
+    ],
+    "correct": 0,
+    "explanation": "Cơ chế bệnh sinh: Chứng này do phong nhiệt phạm Phế, Phế khí thất tuyên. Hiểu rõ cơ chế này giúp vận dụng bài thuốc chính xác.",
+    "bloom_level": 4,
+    "formula_id": "tang-cuc-am",
+    "formula_name": "Tang Cúc Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Phân tích vai trò Quân-Thần-Tá-Sứ trong bài Tang Cúc Ẩm để hiểu cấu trúc bài thuốc?",
+    "options": [
+      "Quân thuốc Tang diệp, Cúc hoa đóng vai trò chủ đạo, Thần thuốc hỗ trợ, Tá-Sứ điều hòa và tăng cường hiệu quả",
+      "Tất cả các vị thuốc đều có vai trò ngang nhau",
+      "Chỉ có Quân thuốc là quan trọng, các vị khác có thể thay thế",
+      "Vai trò các vị thuốc phụ thuộc vào liều lượng, không có phân chia rõ ràng"
+    ],
+    "correct": 0,
+    "explanation": "Trong bài Tang Cúc Ẩm: Quân (Tang diệp, Cúc hoa) giải quyết bệnh chính; Thần (Bạc hà, Cát cánh) trợ Quân; Tá-Sứ điều hòa và xử lý triệu chứng phụ.",
+    "bloom_level": 4,
+    "formula_id": "tang-cuc-am",
+    "formula_name": "Tang Cúc Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Tại sao bài Tang Cúc Ẩm lại có hiệu quả điều trị Chứng phong ôn sơ khởi?",
+    "options": [
+      "Vì cấu trúc bài thuốc phù hợp với cơ chế bệnh: Chứng này do phong nhiệt phạm Phế, Phế khí thất tuyên",
+      "Vì các vị thuốc đều là thuốc quý hiếm",
+      "Vì liều lượng thuốc rất cao",
+      "Vì bài thuốc có nhiều vị thuốc"
+    ],
+    "correct": 0,
+    "explanation": "Hiệu quả của bài Tang Cúc Ẩm đến từ sự phối hợp hợp lý các vị thuốc theo nguyên tắc Quân-Thần-Tá-Sứ, nhắm đúng cơ chế bệnh sinh. Tán phong thanh nhiệt, tuyên Phế chỉ khái là kết quả của sự kết hợp này.",
+    "bloom_level": 4,
+    "formula_id": "tang-cuc-am",
+    "formula_name": "Tang Cúc Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Công năng chính của bài Sài Cát Giải Cơ Thang là gì?",
+    "options": [
+      "Giải cơ giải biểu, thanh nhiệt",
+      "Bổ khí dưỡng huyết, kiện tỳ ích thận",
+      "Ôn trung tán hàn, bổ khí kiện tỳ",
+      "Nhuận tràng thông tiện, dưỡng âm thanh nhiệt"
+    ],
+    "correct": 0,
+    "explanation": "Bài Sài Cát Giải Cơ Thang có công năng chính là: Giải cơ giải biểu, thanh nhiệt. Đây là chức năng đặc trưng để điều trị Chứng thương hàn ban biểu ban lý.",
+    "bloom_level": 2,
+    "formula_id": "sai-cat-giai-co-thang",
+    "formula_name": "Sài Cát Giải Cơ Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Bài Sài Cát Giải Cơ Thang chủ trị chứng nào sau đây?",
+    "options": [
+      "Chứng thương hàn ban biểu ban lý",
+      "Chứng lý nhiệt tích trệ",
+      "Chứng thận dương hư suy",
+      "Chứng tỳ thận dương hư"
+    ],
+    "correct": 0,
+    "explanation": "Bài Sài Cát Giải Cơ Thang chủ trị Chứng thương hàn ban biểu ban lý. Chứng này do ngoại cảm phong hàn, bắt đầu hóa nhiệt, tà khí ở ban biểu ban lý.",
+    "bloom_level": 2,
+    "formula_id": "sai-cat-giai-co-thang",
+    "formula_name": "Sài Cát Giải Cơ Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Vị Quân thuốc trong bài Sài Cát Giải Cơ Thang là gì?",
+    "options": [
+      "Sài hồ, Cát căn",
+      "Cam thảo",
+      "Bạch truật",
+      "Đương quy"
+    ],
+    "correct": 0,
+    "explanation": "Vị Quân thuốc là Sài hồ, Cát căn. Quân - Giải cơ giải biểu, thoái nhiệt",
+    "bloom_level": 2,
+    "formula_id": "sai-cat-giai-co-thang",
+    "formula_name": "Sài Cát Giải Cơ Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Bệnh nhân có các triệu chứng: Chứng thương hàn ban biểu ban lý,  biểu hiện: hàn nhiệt vãng lai. Nên dùng bài thuốc nào?",
+    "options": [
+      "Sài Cát Giải Cơ Thang",
+      "Bát Trân Thang",
+      "Tứ Quân Tử Thang",
+      "Thập Toàn Đại Bổ Thang"
+    ],
+    "correct": 0,
+    "explanation": "Với các triệu chứng trên, đây là Chứng thương hàn ban biểu ban lý, phù hợp với chỉ định của bài Sài Cát Giải Cơ Thang. Giải cơ giải biểu, thanh nhiệt.",
+    "bloom_level": 3,
+    "formula_id": "sai-cat-giai-co-thang",
+    "formula_name": "Sài Cát Giải Cơ Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Khi sử dụng bài Sài Cát Giải Cơ Thang, trường hợp nào sau đây là chống chỉ định?",
+    "options": [
+      "Chứng âm hư",
+      "Người thể hư có ngoại cảm",
+      "Người tỳ vị hư hàn",
+      "Người cao tuổi suy nhược"
+    ],
+    "correct": 0,
+    "explanation": "Bài Sài Cát Giải Cơ Thang chống chỉ định trong trường hợp: Chứng âm hư. Cần phân biệt rõ chứng thực - hư, hàn - nhiệt trước khi dùng thuốc.",
+    "bloom_level": 3,
+    "formula_id": "sai-cat-giai-co-thang",
+    "formula_name": "Sài Cát Giải Cơ Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Nếu bệnh nhân dùng bài Sài Cát Giải Cơ Thang nhưng có thêm triệu chứng khác, cần gia giảm như thế nào?",
+    "options": [
+      "nhiệt trọng, tăng Thạch cao, Hoàng cầm.",
+      "Thêm Nhân sâm, Hoàng kỳ để bổ khí",
+      "Thêm Phụ tử, Can khương để ôn dương",
+      "Thêm Đương quy, Bạch thược để dưỡng huyết"
+    ],
+    "correct": 0,
+    "explanation": "Theo nguyên tắc gia giảm: Nếu nhiệt trọng, tăng Thạch cao, Hoàng cầm. Đây là cách biến thông bài thuốc để phù hợp với biến chứng lâm sàng.",
+    "bloom_level": 3,
+    "formula_id": "sai-cat-giai-co-thang",
+    "formula_name": "Sài Cát Giải Cơ Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Trong bài Sài Cát Giải Cơ Thang, Sài hồ và Cát căn phối hợp với nhau có tác dụng gì?",
+    "options": [
+      "Tăng cường giải cơ giải biểu",
+      "Bổ khí dưỡng huyết",
+      "Hóa đờm chỉ khái",
+      "Nhuận tràng thông tiện"
+    ],
+    "correct": 0,
+    "explanation": "Hai vị thuốc này phối hợp tăng cường giải cơ giải biểu, đây là phối ngẫu quan trọng trong bài Sài Cát Giải Cơ Thang.",
+    "bloom_level": 3,
+    "formula_id": "sai-cat-giai-co-thang",
+    "formula_name": "Sài Cát Giải Cơ Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Phân tích cơ chế bệnh sinh của Chứng thương hàn ban biểu ban lý mà bài Sài Cát Giải Cơ Thang điều trị?",
+    "options": [
+      "Chứng này do ngoại cảm phong hàn, bắt đầu hóa nhiệt, tà khí ở ban biểu ban lý.",
+      "Do thận dương hư suy, mệnh môn hỏa suy",
+      "Do can khí uất kết, tỳ vị bất hòa",
+      "Do âm hư hỏa vượng, hư hỏa nhiễu động"
+    ],
+    "correct": 0,
+    "explanation": "Cơ chế bệnh sinh: Chứng này do ngoại cảm phong hàn, bắt đầu hóa nhiệt, tà khí ở ban biểu ban lý. Hiểu rõ cơ chế này giúp vận dụng bài thuốc chính xác.",
+    "bloom_level": 4,
+    "formula_id": "sai-cat-giai-co-thang",
+    "formula_name": "Sài Cát Giải Cơ Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Phân tích vai trò Quân-Thần-Tá-Sứ trong bài Sài Cát Giải Cơ Thang để hiểu cấu trúc bài thuốc?",
+    "options": [
+      "Quân thuốc Sài hồ, Cát căn đóng vai trò chủ đạo, Thần thuốc hỗ trợ, Tá-Sứ điều hòa và tăng cường hiệu quả",
+      "Tất cả các vị thuốc đều có vai trò ngang nhau",
+      "Chỉ có Quân thuốc là quan trọng, các vị khác có thể thay thế",
+      "Vai trò các vị thuốc phụ thuộc vào liều lượng, không có phân chia rõ ràng"
+    ],
+    "correct": 0,
+    "explanation": "Trong bài Sài Cát Giải Cơ Thang: Quân (Sài hồ, Cát căn) giải quyết bệnh chính; Thần (Khương hoạt, Bạch chi) trợ Quân; Tá-Sứ điều hòa và xử lý triệu chứng phụ.",
+    "bloom_level": 4,
+    "formula_id": "sai-cat-giai-co-thang",
+    "formula_name": "Sài Cát Giải Cơ Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Tại sao bài Sài Cát Giải Cơ Thang lại có hiệu quả điều trị Chứng thương hàn ban biểu ban lý?",
+    "options": [
+      "Vì cấu trúc bài thuốc phù hợp với cơ chế bệnh: Chứng này do ngoại cảm phong hàn, bắt đầu hóa nhiệt, tà khí ở ban biểu ban lý",
+      "Vì các vị thuốc đều là thuốc quý hiếm",
+      "Vì liều lượng thuốc rất cao",
+      "Vì bài thuốc có nhiều vị thuốc"
+    ],
+    "correct": 0,
+    "explanation": "Hiệu quả của bài Sài Cát Giải Cơ Thang đến từ sự phối hợp hợp lý các vị thuốc theo nguyên tắc Quân-Thần-Tá-Sứ, nhắm đúng cơ chế bệnh sinh. Giải cơ giải biểu, thanh nhiệt là kết quả của sự kết hợp này.",
+    "bloom_level": 4,
+    "formula_id": "sai-cat-giai-co-thang",
+    "formula_name": "Sài Cát Giải Cơ Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Công năng chính của bài Thăng Ma Cát Căn Thang là gì?",
+    "options": [
+      "Giải cơ giải biểu, thấu chẩn phát ban",
+      "Bổ khí dưỡng huyết, kiện tỳ ích thận",
+      "Ôn trung tán hàn, bổ khí kiện tỳ",
+      "Nhuận tràng thông tiện, dưỡng âm thanh nhiệt"
+    ],
+    "correct": 0,
+    "explanation": "Bài Thăng Ma Cát Căn Thang có công năng chính là: Giải cơ giải biểu, thấu chẩn phát ban. Đây là chức năng đặc trưng để điều trị Chứng mà chẩn sơ khởi.",
+    "bloom_level": 2,
+    "formula_id": "thuong-ma-cat-can-thang",
+    "formula_name": "Thăng Ma Cát Căn Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Bài Thăng Ma Cát Căn Thang chủ trị chứng nào sau đây?",
+    "options": [
+      "Chứng mà chẩn sơ khởi",
+      "Chứng lý nhiệt tích trệ",
+      "Chứng thận dương hư suy",
+      "Chứng tâm huyết bất túc"
+    ],
+    "correct": 0,
+    "explanation": "Bài Thăng Ma Cát Căn Thang chủ trị Chứng mà chẩn sơ khởi. Chứng này do phong nhiệt tà khí ở biểu, chẩn độc nội uất.",
+    "bloom_level": 2,
+    "formula_id": "thuong-ma-cat-can-thang",
+    "formula_name": "Thăng Ma Cát Căn Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Vị Quân thuốc trong bài Thăng Ma Cát Căn Thang là gì?",
+    "options": [
+      "Cát căn",
+      "Cam thảo",
+      "Bạch truật",
+      "Đương quy"
+    ],
+    "correct": 0,
+    "explanation": "Vị Quân thuốc là Cát căn. Quân - Giải cơ giải biểu, thấu chẩn",
+    "bloom_level": 2,
+    "formula_id": "thuong-ma-cat-can-thang",
+    "formula_name": "Thăng Ma Cát Căn Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Bệnh nhân có các triệu chứng: Chứng mà chẩn sơ khởi,  biểu hiện: phát sốt. Nên dùng bài thuốc nào?",
+    "options": [
+      "Thăng Ma Cát Căn Thang",
+      "Bát Trân Thang",
+      "Tứ Quân Tử Thang",
+      "Thập Toàn Đại Bổ Thang"
+    ],
+    "correct": 0,
+    "explanation": "Với các triệu chứng trên, đây là Chứng mà chẩn sơ khởi, phù hợp với chỉ định của bài Thăng Ma Cát Căn Thang. Giải cơ giải biểu, thấu chẩn phát ban.",
+    "bloom_level": 3,
+    "formula_id": "thuong-ma-cat-can-thang",
+    "formula_name": "Thăng Ma Cát Căn Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Khi sử dụng bài Thăng Ma Cát Căn Thang, trường hợp nào sau đây là chống chỉ định?",
+    "options": [
+      "Chứng chẩn đã thấu",
+      "Người thể hư có ngoại cảm",
+      "Người tỳ vị hư hàn",
+      "Người cao tuổi suy nhược"
+    ],
+    "correct": 0,
+    "explanation": "Bài Thăng Ma Cát Căn Thang chống chỉ định trong trường hợp: Chứng chẩn đã thấu. Cần phân biệt rõ chứng thực - hư, hàn - nhiệt trước khi dùng thuốc.",
+    "bloom_level": 3,
+    "formula_id": "thuong-ma-cat-can-thang",
+    "formula_name": "Thăng Ma Cát Căn Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Nếu bệnh nhân dùng bài Thăng Ma Cát Căn Thang nhưng có thêm triệu chứng khác, cần gia giảm như thế nào?",
+    "options": [
+      "chẩn chưa thấu, có thể thêm Thiền thốt, Ngưu bàng tử để tăng lực thấu chẩn.",
+      "Thêm Nhân sâm, Hoàng kỳ để bổ khí",
+      "Thêm Phụ tử, Can khương để ôn dương",
+      "Thêm Đương quy, Bạch thược để dưỡng huyết"
+    ],
+    "correct": 0,
+    "explanation": "Theo nguyên tắc gia giảm: Nếu chẩn chưa thấu, có thể thêm Thiền thốt, Ngưu bàng tử để tăng lực thấu chẩn. Đây là cách biến thông bài thuốc để phù hợp với biến chứng lâm sàng.",
+    "bloom_level": 3,
+    "formula_id": "thuong-ma-cat-can-thang",
+    "formula_name": "Thăng Ma Cát Căn Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Trong bài Thăng Ma Cát Căn Thang, Thăng ma và Cát căn phối hợp với nhau có tác dụng gì?",
+    "options": [
+      "Tăng cường giải cơ giải biểu",
+      "Bổ khí dưỡng huyết",
+      "Hóa đờm chỉ khái",
+      "Nhuận tràng thông tiện"
+    ],
+    "correct": 0,
+    "explanation": "Hai vị thuốc này phối hợp tăng cường giải cơ giải biểu, đây là phối ngẫu quan trọng trong bài Thăng Ma Cát Căn Thang.",
+    "bloom_level": 3,
+    "formula_id": "thuong-ma-cat-can-thang",
+    "formula_name": "Thăng Ma Cát Căn Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Phân tích cơ chế bệnh sinh của Chứng mà chẩn sơ khởi mà bài Thăng Ma Cát Căn Thang điều trị?",
+    "options": [
+      "Chứng này do phong nhiệt tà khí ở biểu, chẩn độc nội uất.",
+      "Do thận dương hư suy, mệnh môn hỏa suy",
+      "Do can khí uất kết, tỳ vị bất hòa",
+      "Do âm hư hỏa vượng, hư hỏa nhiễu động"
+    ],
+    "correct": 0,
+    "explanation": "Cơ chế bệnh sinh: Chứng này do phong nhiệt tà khí ở biểu, chẩn độc nội uất. Hiểu rõ cơ chế này giúp vận dụng bài thuốc chính xác.",
+    "bloom_level": 4,
+    "formula_id": "thuong-ma-cat-can-thang",
+    "formula_name": "Thăng Ma Cát Căn Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Phân tích vai trò Quân-Thần-Tá-Sứ trong bài Thăng Ma Cát Căn Thang để hiểu cấu trúc bài thuốc?",
+    "options": [
+      "Quân thuốc Cát căn đóng vai trò chủ đạo, Thần thuốc hỗ trợ, Tá-Sứ điều hòa và tăng cường hiệu quả",
+      "Tất cả các vị thuốc đều có vai trò ngang nhau",
+      "Chỉ có Quân thuốc là quan trọng, các vị khác có thể thay thế",
+      "Vai trò các vị thuốc phụ thuộc vào liều lượng, không có phân chia rõ ràng"
+    ],
+    "correct": 0,
+    "explanation": "Trong bài Thăng Ma Cát Căn Thang: Quân (Cát căn) giải quyết bệnh chính; Thần (Thăng ma) trợ Quân; Tá-Sứ điều hòa và xử lý triệu chứng phụ.",
+    "bloom_level": 4,
+    "formula_id": "thuong-ma-cat-can-thang",
+    "formula_name": "Thăng Ma Cát Căn Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Tại sao bài Thăng Ma Cát Căn Thang lại có hiệu quả điều trị Chứng mà chẩn sơ khởi?",
+    "options": [
+      "Vì cấu trúc bài thuốc phù hợp với cơ chế bệnh: Chứng này do phong nhiệt tà khí ở biểu, chẩn độc nội uất",
+      "Vì các vị thuốc đều là thuốc quý hiếm",
+      "Vì liều lượng thuốc rất cao",
+      "Vì bài thuốc có nhiều vị thuốc"
+    ],
+    "correct": 0,
+    "explanation": "Hiệu quả của bài Thăng Ma Cát Căn Thang đến từ sự phối hợp hợp lý các vị thuốc theo nguyên tắc Quân-Thần-Tá-Sứ, nhắm đúng cơ chế bệnh sinh. Giải cơ giải biểu, thấu chẩn phát ban là kết quả của sự kết hợp này.",
+    "bloom_level": 4,
+    "formula_id": "thuong-ma-cat-can-thang",
+    "formula_name": "Thăng Ma Cát Căn Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Công năng chính của bài Ma Hạnh Thạch Cam Thang là gì?",
+    "options": [
+      "Tán lương giải biểu, thanh Phế bình suyễn",
+      "Bổ khí dưỡng huyết, kiện tỳ ích thận",
+      "Ôn trung tán hàn, bổ khí kiện tỳ",
+      "Nhuận tràng thông tiện, dưỡng âm thanh nhiệt"
+    ],
+    "correct": 0,
+    "explanation": "Bài Ma Hạnh Thạch Cam Thang có công năng chính là: Tán lương giải biểu, thanh Phế bình suyễn. Đây là chức năng đặc trưng để điều trị Chứng phong hàn hóa nhiệt.",
+    "bloom_level": 2,
+    "formula_id": "ma-hanh-thach-cam-thang",
+    "formula_name": "Ma Hạnh Thạch Cam Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Bài Ma Hạnh Thạch Cam Thang chủ trị chứng nào sau đây?",
+    "options": [
+      "Chứng phong hàn hóa nhiệt",
+      "Chứng lý nhiệt tích trệ",
+      "Chứng can dương thượng kháng",
+      "Chứng tỳ thận dương hư"
+    ],
+    "correct": 0,
+    "explanation": "Bài Ma Hạnh Thạch Cam Thang chủ trị Chứng phong hàn hóa nhiệt. Chứng này do ngoại cảm phong hàn, hóa nhiệt nhập Phế.",
+    "bloom_level": 2,
+    "formula_id": "ma-hanh-thach-cam-thang",
+    "formula_name": "Ma Hạnh Thạch Cam Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Vị Quân thuốc trong bài Ma Hạnh Thạch Cam Thang là gì?",
+    "options": [
+      "Ma hoàng",
+      "Cam thảo",
+      "Bạch truật",
+      "Đương quy"
+    ],
+    "correct": 0,
+    "explanation": "Vị Quân thuốc là Ma hoàng. Quân - Phát tán phong hàn, tuyên Phế",
+    "bloom_level": 2,
+    "formula_id": "ma-hanh-thach-cam-thang",
+    "formula_name": "Ma Hạnh Thạch Cam Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Bệnh nhân có các triệu chứng: Chứng phong hàn hóa nhiệt,  biểu hiện: phát sốt. Nên dùng bài thuốc nào?",
+    "options": [
+      "Ma Hạnh Thạch Cam Thang",
+      "Bát Trân Thang",
+      "Tứ Quân Tử Thang",
+      "Thập Toàn Đại Bổ Thang"
+    ],
+    "correct": 0,
+    "explanation": "Với các triệu chứng trên, đây là Chứng phong hàn hóa nhiệt, phù hợp với chỉ định của bài Ma Hạnh Thạch Cam Thang. Tán lương giải biểu, thanh Phế bình suyễn.",
+    "bloom_level": 3,
+    "formula_id": "ma-hanh-thach-cam-thang",
+    "formula_name": "Ma Hạnh Thạch Cam Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Khi sử dụng bài Ma Hạnh Thạch Cam Thang, trường hợp nào sau đây là chống chỉ định?",
+    "options": [
+      "Chứng phong hàn thuần túy",
+      "Người khí huyết lưỡng hư",
+      "Người tỳ vị hư hàn",
+      "Người cao tuổi suy nhược"
+    ],
+    "correct": 0,
+    "explanation": "Bài Ma Hạnh Thạch Cam Thang chống chỉ định trong trường hợp: Chứng phong hàn thuần túy. Cần phân biệt rõ chứng thực - hư, hàn - nhiệt trước khi dùng thuốc.",
+    "bloom_level": 3,
+    "formula_id": "ma-hanh-thach-cam-thang",
+    "formula_name": "Ma Hạnh Thạch Cam Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Nếu bệnh nhân dùng bài Ma Hạnh Thạch Cam Thang nhưng có thêm triệu chứng khác, cần gia giảm như thế nào?",
+    "options": [
+      "nhiệt trọng, tăng Thạch cao.",
+      "Thêm Nhân sâm, Hoàng kỳ để bổ khí",
+      "Thêm Phụ tử, Can khương để ôn dương",
+      "Thêm Đương quy, Bạch thược để dưỡng huyết"
+    ],
+    "correct": 0,
+    "explanation": "Theo nguyên tắc gia giảm: Nếu nhiệt trọng, tăng Thạch cao. Đây là cách biến thông bài thuốc để phù hợp với biến chứng lâm sàng.",
+    "bloom_level": 3,
+    "formula_id": "ma-hanh-thach-cam-thang",
+    "formula_name": "Ma Hạnh Thạch Cam Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Trong bài Ma Hạnh Thạch Cam Thang, Ma hoàng (bỏ đét) và Hạnh nhân (bỏ đầu nhọn) phối hợp với nhau có tác dụng gì?",
+    "options": [
+      "Tăng cường tán lương giải biểu",
+      "Bổ khí dưỡng huyết",
+      "Hóa đờm chỉ khái",
+      "Nhuận tràng thông tiện"
+    ],
+    "correct": 0,
+    "explanation": "Hai vị thuốc này phối hợp tăng cường tán lương giải biểu, đây là phối ngẫu quan trọng trong bài Ma Hạnh Thạch Cam Thang.",
+    "bloom_level": 3,
+    "formula_id": "ma-hanh-thach-cam-thang",
+    "formula_name": "Ma Hạnh Thạch Cam Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Phân tích cơ chế bệnh sinh của Chứng phong hàn hóa nhiệt mà bài Ma Hạnh Thạch Cam Thang điều trị?",
+    "options": [
+      "Chứng này do ngoại cảm phong hàn, hóa nhiệt nhập Phế.",
+      "Do khí hư huyết nhược, tạng phủ thất điều",
+      "Do can khí uất kết, tỳ vị bất hòa",
+      "Do âm hư hỏa vượng, hư hỏa nhiễu động"
+    ],
+    "correct": 0,
+    "explanation": "Cơ chế bệnh sinh: Chứng này do ngoại cảm phong hàn, hóa nhiệt nhập Phế. Hiểu rõ cơ chế này giúp vận dụng bài thuốc chính xác.",
+    "bloom_level": 4,
+    "formula_id": "ma-hanh-thach-cam-thang",
+    "formula_name": "Ma Hạnh Thạch Cam Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Phân tích vai trò Quân-Thần-Tá-Sứ trong bài Ma Hạnh Thạch Cam Thang để hiểu cấu trúc bài thuốc?",
+    "options": [
+      "Quân thuốc Ma hoàng đóng vai trò chủ đạo, Thần thuốc hỗ trợ, Tá-Sứ điều hòa và tăng cường hiệu quả",
+      "Tất cả các vị thuốc đều có vai trò ngang nhau",
+      "Chỉ có Quân thuốc là quan trọng, các vị khác có thể thay thế",
+      "Vai trò các vị thuốc phụ thuộc vào liều lượng, không có phân chia rõ ràng"
+    ],
+    "correct": 0,
+    "explanation": "Trong bài Ma Hạnh Thạch Cam Thang: Quân (Ma hoàng) giải quyết bệnh chính; Thần (Thạch cao) trợ Quân; Tá-Sứ điều hòa và xử lý triệu chứng phụ.",
+    "bloom_level": 4,
+    "formula_id": "ma-hanh-thach-cam-thang",
+    "formula_name": "Ma Hạnh Thạch Cam Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Tại sao bài Ma Hạnh Thạch Cam Thang lại có hiệu quả điều trị Chứng phong hàn hóa nhiệt?",
+    "options": [
+      "Vì cấu trúc bài thuốc phù hợp với cơ chế bệnh: Chứng này do ngoại cảm phong hàn, hóa nhiệt nhập Phế",
+      "Vì các vị thuốc đều là thuốc quý hiếm",
+      "Vì liều lượng thuốc rất cao",
+      "Vì bài thuốc có nhiều vị thuốc"
+    ],
+    "correct": 0,
+    "explanation": "Hiệu quả của bài Ma Hạnh Thạch Cam Thang đến từ sự phối hợp hợp lý các vị thuốc theo nguyên tắc Quân-Thần-Tá-Sứ, nhắm đúng cơ chế bệnh sinh. Tán lương giải biểu, thanh Phế bình suyễn là kết quả của sự kết hợp này.",
+    "bloom_level": 4,
+    "formula_id": "ma-hanh-thach-cam-thang",
+    "formula_name": "Ma Hạnh Thạch Cam Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "Công năng chính của bài Ôn Tỳ Thang là gì?",
+    "options": [
+      "Công hạ trừ hàn, ôn bổ tỳ dương",
+      "Thanh nhiệt giải biểu, tuyên Phế chỉ khái",
+      "Hoạt huyết hóa ứ, lý khí chỉ thống",
+      "Nhuận tràng thông tiện, dưỡng âm thanh nhiệt"
+    ],
+    "correct": 0,
+    "explanation": "Bài Ôn Tỳ Thang có công năng chính là: Công hạ trừ hàn, ôn bổ tỳ dương. Đây là chức năng đặc trưng để điều trị Chứng tỳ dương hư.",
+    "bloom_level": 2,
+    "formula_id": "on-ty-thang",
+    "formula_name": "Ôn Tỳ Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Bài Ôn Tỳ Thang chủ trị chứng nào sau đây?",
+    "options": [
+      "Chứng tỳ dương hư",
+      "Chứng lý nhiệt tích trệ",
+      "Chứng thận dương hư suy",
+      "Chứng tỳ thận dương hư"
+    ],
+    "correct": 0,
+    "explanation": "Bài Ôn Tỳ Thang chủ trị Chứng tỳ dương hư. Chứng này do tỳ dương hư suy, hàn tích nội uất, trung tiêu không ôn.",
+    "bloom_level": 2,
+    "formula_id": "on-ty-thang",
+    "formula_name": "Ôn Tỳ Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Vị Quân thuốc trong bài Ôn Tỳ Thang là gì?",
+    "options": [
+      "Đại hoàng, Mang tiêu",
+      "Cam thảo",
+      "Bạch truật",
+      "Đương quy"
+    ],
+    "correct": 0,
+    "explanation": "Vị Quân thuốc là Đại hoàng, Mang tiêu. Quân - Công hạ tích trệ, thông tiện",
+    "bloom_level": 2,
+    "formula_id": "on-ty-thang",
+    "formula_name": "Ôn Tỳ Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Bệnh nhân có các triệu chứng: Chứng tỳ dương hư,  hàn tích nội kết. Nên dùng bài thuốc nào?",
+    "options": [
+      "Ôn Tỳ Thang",
+      "Bát Trân Thang",
+      "Tứ Quân Tử Thang",
+      "Thập Toàn Đại Bổ Thang"
+    ],
+    "correct": 0,
+    "explanation": "Với các triệu chứng trên, đây là Chứng tỳ dương hư, phù hợp với chỉ định của bài Ôn Tỳ Thang. Công hạ trừ hàn, ôn bổ tỳ dương.",
+    "bloom_level": 3,
+    "formula_id": "on-ty-thang",
+    "formula_name": "Ôn Tỳ Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Khi sử dụng bài Ôn Tỳ Thang, trường hợp nào sau đây là chống chỉ định?",
+    "options": [
+      "Chứng thực nhiệt",
+      "Người thể hư có ngoại cảm",
+      "Người tỳ vị hư hàn",
+      "Người sau ốm dậy"
+    ],
+    "correct": 0,
+    "explanation": "Bài Ôn Tỳ Thang chống chỉ định trong trường hợp: Chứng thực nhiệt. Cần phân biệt rõ chứng thực - hư, hàn - nhiệt trước khi dùng thuốc.",
+    "bloom_level": 3,
+    "formula_id": "on-ty-thang",
+    "formula_name": "Ôn Tỳ Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Nếu bệnh nhân dùng bài Ôn Tỳ Thang nhưng có thêm triệu chứng khác, cần gia giảm như thế nào?",
+    "options": [
+      "hàn trọng, tăng Phụ tử, Can khương.",
+      "Thêm Nhân sâm, Hoàng kỳ để bổ khí",
+      "Thêm Thạch cao, Tri mẫu để thanh nhiệt",
+      "Thêm Đương quy, Bạch thược để dưỡng huyết"
+    ],
+    "correct": 0,
+    "explanation": "Theo nguyên tắc gia giảm: Nếu hàn trọng, tăng Phụ tử, Can khương. Đây là cách biến thông bài thuốc để phù hợp với biến chứng lâm sàng.",
+    "bloom_level": 3,
+    "formula_id": "on-ty-thang",
+    "formula_name": "Ôn Tỳ Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Trong bài Ôn Tỳ Thang, Đương quy và Nhân sâm phối hợp với nhau có tác dụng gì?",
+    "options": [
+      "Tăng cường công hạ trừ hàn",
+      "Bổ khí dưỡng huyết",
+      "Hóa đờm chỉ khái",
+      "Nhuận tràng thông tiện"
+    ],
+    "correct": 0,
+    "explanation": "Hai vị thuốc này phối hợp tăng cường công hạ trừ hàn, đây là phối ngẫu quan trọng trong bài Ôn Tỳ Thang.",
+    "bloom_level": 3,
+    "formula_id": "on-ty-thang",
+    "formula_name": "Ôn Tỳ Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Phân tích cơ chế bệnh sinh của Chứng tỳ dương hư mà bài Ôn Tỳ Thang điều trị?",
+    "options": [
+      "Chứng này do tỳ dương hư suy, hàn tích nội uất, trung tiêu không ôn.",
+      "Do khí hư huyết nhược, tạng phủ thất điều",
+      "Do can khí uất kết, tỳ vị bất hòa",
+      "Do âm hư hỏa vượng, hư hỏa nhiễu động"
+    ],
+    "correct": 0,
+    "explanation": "Cơ chế bệnh sinh: Chứng này do tỳ dương hư suy, hàn tích nội uất, trung tiêu không ôn. Hiểu rõ cơ chế này giúp vận dụng bài thuốc chính xác.",
+    "bloom_level": 4,
+    "formula_id": "on-ty-thang",
+    "formula_name": "Ôn Tỳ Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Phân tích vai trò Quân-Thần-Tá-Sứ trong bài Ôn Tỳ Thang để hiểu cấu trúc bài thuốc?",
+    "options": [
+      "Quân thuốc Đại hoàng, Mang tiêu đóng vai trò chủ đạo, Thần thuốc hỗ trợ, Tá-Sứ điều hòa và tăng cường hiệu quả",
+      "Tất cả các vị thuốc đều có vai trò ngang nhau",
+      "Chỉ có Quân thuốc là quan trọng, các vị khác có thể thay thế",
+      "Vai trò các vị thuốc phụ thuộc vào liều lượng, không có phân chia rõ ràng"
+    ],
+    "correct": 0,
+    "explanation": "Trong bài Ôn Tỳ Thang: Quân (Đại hoàng, Mang tiêu) giải quyết bệnh chính; Thần (Phụ tử, Can khương) trợ Quân; Tá-Sứ điều hòa và xử lý triệu chứng phụ.",
+    "bloom_level": 4,
+    "formula_id": "on-ty-thang",
+    "formula_name": "Ôn Tỳ Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Tại sao bài Ôn Tỳ Thang lại có hiệu quả điều trị Chứng tỳ dương hư?",
+    "options": [
+      "Vì cấu trúc bài thuốc phù hợp với cơ chế bệnh: Chứng này do tỳ dương hư suy, hàn tích nội uất, trung tiêu không ôn",
+      "Vì các vị thuốc đều là thuốc quý hiếm",
+      "Vì liều lượng thuốc rất cao",
+      "Vì bài thuốc có nhiều vị thuốc"
+    ],
+    "correct": 0,
+    "explanation": "Hiệu quả của bài Ôn Tỳ Thang đến từ sự phối hợp hợp lý các vị thuốc theo nguyên tắc Quân-Thần-Tá-Sứ, nhắm đúng cơ chế bệnh sinh. Công hạ trừ hàn, ôn bổ tỳ dương là kết quả của sự kết hợp này.",
+    "bloom_level": 4,
+    "formula_id": "on-ty-thang",
+    "formula_name": "Ôn Tỳ Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Công năng chính của bài Đại Hoàng Phụ Tử Thang là gì?",
+    "options": [
+      "Ôn lý hàn tích, thông tiện chỉ thống",
+      "Bổ khí dưỡng huyết, kiện tỳ ích thận",
+      "Hoạt huyết hóa ứ, lý khí chỉ thống",
+      "Nhuận tràng thông tiện, dưỡng âm thanh nhiệt"
+    ],
+    "correct": 0,
+    "explanation": "Bài Đại Hoàng Phụ Tử Thang có công năng chính là: Ôn lý hàn tích, thông tiện chỉ thống. Đây là chức năng đặc trưng để điều trị Chứng hàn tích nội kết.",
+    "bloom_level": 2,
+    "formula_id": "dai-hoang-phu-tu-thang",
+    "formula_name": "Đại Hoàng Phụ Tử Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Bài Đại Hoàng Phụ Tử Thang chủ trị chứng nào sau đây?",
+    "options": [
+      "Chứng hàn tích nội kết",
+      "Chứng lý nhiệt tích trệ",
+      "Chứng thận dương hư suy",
+      "Chứng tỳ thận dương hư"
+    ],
+    "correct": 0,
+    "explanation": "Bài Đại Hoàng Phụ Tử Thang chủ trị Chứng hàn tích nội kết. Chứng này do hàn tà nội uất, tích trệ trung tiêu.",
+    "bloom_level": 2,
+    "formula_id": "dai-hoang-phu-tu-thang",
+    "formula_name": "Đại Hoàng Phụ Tử Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Vị Quân thuốc trong bài Đại Hoàng Phụ Tử Thang là gì?",
+    "options": [
+      "Đại hoàng",
+      "Cam thảo",
+      "Bạch truật",
+      "Đương quy"
+    ],
+    "correct": 0,
+    "explanation": "Vị Quân thuốc là Đại hoàng. Quân - Công hạ tích trệ, thông tiện",
+    "bloom_level": 2,
+    "formula_id": "dai-hoang-phu-tu-thang",
+    "formula_name": "Đại Hoàng Phụ Tử Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Bệnh nhân có các triệu chứng: Chứng hàn tích nội kết,  biểu hiện: bụng lạnh đau. Nên dùng bài thuốc nào?",
+    "options": [
+      "Đại Hoàng Phụ Tử Thang",
+      "Bát Trân Thang",
+      "Tứ Quân Tử Thang",
+      "Thập Toàn Đại Bổ Thang"
+    ],
+    "correct": 0,
+    "explanation": "Với các triệu chứng trên, đây là Chứng hàn tích nội kết, phù hợp với chỉ định của bài Đại Hoàng Phụ Tử Thang. Ôn lý hàn tích, thông tiện chỉ thống.",
+    "bloom_level": 3,
+    "formula_id": "dai-hoang-phu-tu-thang",
+    "formula_name": "Đại Hoàng Phụ Tử Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Khi sử dụng bài Đại Hoàng Phụ Tử Thang, trường hợp nào sau đây là chống chỉ định?",
+    "options": [
+      "Chứng thực nhiệt",
+      "Người thể hư có ngoại cảm",
+      "Người tỳ vị hư hàn",
+      "Người sau ốm dậy"
+    ],
+    "correct": 0,
+    "explanation": "Bài Đại Hoàng Phụ Tử Thang chống chỉ định trong trường hợp: Chứng thực nhiệt. Cần phân biệt rõ chứng thực - hư, hàn - nhiệt trước khi dùng thuốc.",
+    "bloom_level": 3,
+    "formula_id": "dai-hoang-phu-tu-thang",
+    "formula_name": "Đại Hoàng Phụ Tử Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Nếu bệnh nhân dùng bài Đại Hoàng Phụ Tử Thang nhưng có thêm triệu chứng khác, cần gia giảm như thế nào?",
+    "options": [
+      "đau nhiều, tăng Tế tân.",
+      "Thêm Nhân sâm, Hoàng kỳ để bổ khí",
+      "Thêm Phụ tử, Can khương để ôn dương",
+      "Thêm Đương quy, Bạch thược để dưỡng huyết"
+    ],
+    "correct": 0,
+    "explanation": "Theo nguyên tắc gia giảm: Nếu đau nhiều, tăng Tế tân. Đây là cách biến thông bài thuốc để phù hợp với biến chứng lâm sàng.",
+    "bloom_level": 3,
+    "formula_id": "dai-hoang-phu-tu-thang",
+    "formula_name": "Đại Hoàng Phụ Tử Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Phân tích cơ chế bệnh sinh của Chứng hàn tích nội kết mà bài Đại Hoàng Phụ Tử Thang điều trị?",
+    "options": [
+      "Chứng này do hàn tà nội uất, tích trệ trung tiêu.",
+      "Do thận dương hư suy, mệnh môn hỏa suy",
+      "Do can khí uất kết, tỳ vị bất hòa",
+      "Do âm hư hỏa vượng, hư hỏa nhiễu động"
+    ],
+    "correct": 0,
+    "explanation": "Cơ chế bệnh sinh: Chứng này do hàn tà nội uất, tích trệ trung tiêu. Hiểu rõ cơ chế này giúp vận dụng bài thuốc chính xác.",
+    "bloom_level": 4,
+    "formula_id": "dai-hoang-phu-tu-thang",
+    "formula_name": "Đại Hoàng Phụ Tử Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Phân tích vai trò Quân-Thần-Tá-Sứ trong bài Đại Hoàng Phụ Tử Thang để hiểu cấu trúc bài thuốc?",
+    "options": [
+      "Quân thuốc Đại hoàng đóng vai trò chủ đạo, Thần thuốc hỗ trợ, Tá-Sứ điều hòa và tăng cường hiệu quả",
+      "Tất cả các vị thuốc đều có vai trò ngang nhau",
+      "Chỉ có Quân thuốc là quan trọng, các vị khác có thể thay thế",
+      "Vai trò các vị thuốc phụ thuộc vào liều lượng, không có phân chia rõ ràng"
+    ],
+    "correct": 0,
+    "explanation": "Trong bài Đại Hoàng Phụ Tử Thang: Quân (Đại hoàng) giải quyết bệnh chính; Thần (Phụ tử) trợ Quân; Tá-Sứ điều hòa và xử lý triệu chứng phụ.",
+    "bloom_level": 4,
+    "formula_id": "dai-hoang-phu-tu-thang",
+    "formula_name": "Đại Hoàng Phụ Tử Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Tại sao bài Đại Hoàng Phụ Tử Thang lại có hiệu quả điều trị Chứng hàn tích nội kết?",
+    "options": [
+      "Vì cấu trúc bài thuốc phù hợp với cơ chế bệnh: Chứng này do hàn tà nội uất, tích trệ trung tiêu",
+      "Vì các vị thuốc đều là thuốc quý hiếm",
+      "Vì liều lượng thuốc rất cao",
+      "Vì bài thuốc có nhiều vị thuốc"
+    ],
+    "correct": 0,
+    "explanation": "Hiệu quả của bài Đại Hoàng Phụ Tử Thang đến từ sự phối hợp hợp lý các vị thuốc theo nguyên tắc Quân-Thần-Tá-Sứ, nhắm đúng cơ chế bệnh sinh. Ôn lý hàn tích, thông tiện chỉ thống là kết quả của sự kết hợp này.",
+    "bloom_level": 4,
+    "formula_id": "dai-hoang-phu-tu-thang",
+    "formula_name": "Đại Hoàng Phụ Tử Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Công năng chính của bài Ma Tử Nhân Hoàn là gì?",
+    "options": [
+      "Nhuận tràng thông tiện, hành khí",
+      "Bổ khí dưỡng huyết, kiện tỳ ích thận",
+      "Hoạt huyết hóa ứ, lý khí chỉ thống",
+      "Nhuận tràng thông tiện, dưỡng âm thanh nhiệt"
+    ],
+    "correct": 0,
+    "explanation": "Bài Ma Tử Nhân Hoàn có công năng chính là: Nhuận tràng thông tiện, hành khí. Đây là chức năng đặc trưng để điều trị Chứng tỳ ước tân hư.",
+    "bloom_level": 2,
+    "formula_id": "ma-tu-nhan-hoan",
+    "formula_name": "Ma Tử Nhân Hoàn",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Bài Ma Tử Nhân Hoàn chủ trị chứng nào sau đây?",
+    "options": [
+      "Chứng tỳ ước tân hư",
+      "Chứng lý nhiệt tích trệ",
+      "Chứng thận dương hư suy",
+      "Chứng tâm huyết bất túc"
+    ],
+    "correct": 0,
+    "explanation": "Bài Ma Tử Nhân Hoàn chủ trị Chứng tỳ ước tân hư. Chứng này do tỳ ước tân khô, trung khí bất túc.",
+    "bloom_level": 2,
+    "formula_id": "ma-tu-nhan-hoan",
+    "formula_name": "Ma Tử Nhân Hoàn",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Vị Quân thuốc trong bài Ma Tử Nhân Hoàn là gì?",
+    "options": [
+      "Ma tử nhân",
+      "Cam thảo",
+      "Bạch truật",
+      "Đương quy"
+    ],
+    "correct": 0,
+    "explanation": "Vị Quân thuốc là Ma tử nhân. Quân - Nhuận tràng thông tiện, dưỡng âm",
+    "bloom_level": 2,
+    "formula_id": "ma-tu-nhan-hoan",
+    "formula_name": "Ma Tử Nhân Hoàn",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Bệnh nhân có các triệu chứng: Chứng tỳ ước tân hư,  táo bí. Nên dùng bài thuốc nào?",
+    "options": [
+      "Ma Tử Nhân Hoàn",
+      "Bát Trân Thang",
+      "Tứ Quân Tử Thang",
+      "Thập Toàn Đại Bổ Thang"
+    ],
+    "correct": 0,
+    "explanation": "Với các triệu chứng trên, đây là Chứng tỳ ước tân hư, phù hợp với chỉ định của bài Ma Tử Nhân Hoàn. Nhuận tràng thông tiện, hành khí.",
+    "bloom_level": 3,
+    "formula_id": "ma-tu-nhan-hoan",
+    "formula_name": "Ma Tử Nhân Hoàn",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Khi sử dụng bài Ma Tử Nhân Hoàn, trường hợp nào sau đây là chống chỉ định?",
+    "options": [
+      "Chứng thực nhiệt tích trệ",
+      "Người khí huyết lưỡng hư",
+      "Người tỳ vị hư hàn",
+      "Người sau ốm dậy"
+    ],
+    "correct": 0,
+    "explanation": "Bài Ma Tử Nhân Hoàn chống chỉ định trong trường hợp: Chứng thực nhiệt tích trệ. Cần phân biệt rõ chứng thực - hư, hàn - nhiệt trước khi dùng thuốc.",
+    "bloom_level": 3,
+    "formula_id": "ma-tu-nhan-hoan",
+    "formula_name": "Ma Tử Nhân Hoàn",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Nếu bệnh nhân dùng bài Ma Tử Nhân Hoàn nhưng có thêm triệu chứng khác, cần gia giảm như thế nào?",
+    "options": [
+      "tân hư rõ, tăng Ma tử nhân, Hạnh nhân hoặc thêm Đào nhân, Sa sâm.",
+      "Thêm Nhân sâm, Hoàng kỳ để bổ khí",
+      "Thêm Phụ tử, Can khương để ôn dương",
+      "Thêm Đương quy, Bạch thược để dưỡng huyết"
+    ],
+    "correct": 0,
+    "explanation": "Theo nguyên tắc gia giảm: Nếu tân hư rõ, tăng Ma tử nhân, Hạnh nhân hoặc thêm Đào nhân, Sa sâm. Đây là cách biến thông bài thuốc để phù hợp với biến chứng lâm sàng.",
+    "bloom_level": 3,
+    "formula_id": "ma-tu-nhan-hoan",
+    "formula_name": "Ma Tử Nhân Hoàn",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Trong bài Ma Tử Nhân Hoàn, Ma tử nhân và Hậu phác (nướng, bỏ vỏ) phối hợp với nhau có tác dụng gì?",
+    "options": [
+      "Tăng cường nhuận tràng thông tiện",
+      "Bổ khí dưỡng huyết",
+      "Hóa đờm chỉ khái",
+      "Ôn thận tráng dương"
+    ],
+    "correct": 0,
+    "explanation": "Hai vị thuốc này phối hợp tăng cường nhuận tràng thông tiện, đây là phối ngẫu quan trọng trong bài Ma Tử Nhân Hoàn.",
+    "bloom_level": 3,
+    "formula_id": "ma-tu-nhan-hoan",
+    "formula_name": "Ma Tử Nhân Hoàn",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Phân tích cơ chế bệnh sinh của Chứng tỳ ước tân hư mà bài Ma Tử Nhân Hoàn điều trị?",
+    "options": [
+      "Chứng này do tỳ ước tân khô, trung khí bất túc.",
+      "Do thận dương hư suy, mệnh môn hỏa suy",
+      "Do can khí uất kết, tỳ vị bất hòa",
+      "Do âm hư hỏa vượng, hư hỏa nhiễu động"
+    ],
+    "correct": 0,
+    "explanation": "Cơ chế bệnh sinh: Chứng này do tỳ ước tân khô, trung khí bất túc. Hiểu rõ cơ chế này giúp vận dụng bài thuốc chính xác.",
+    "bloom_level": 4,
+    "formula_id": "ma-tu-nhan-hoan",
+    "formula_name": "Ma Tử Nhân Hoàn",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Phân tích vai trò Quân-Thần-Tá-Sứ trong bài Ma Tử Nhân Hoàn để hiểu cấu trúc bài thuốc?",
+    "options": [
+      "Quân thuốc Ma tử nhân đóng vai trò chủ đạo, Thần thuốc hỗ trợ, Tá-Sứ điều hòa và tăng cường hiệu quả",
+      "Tất cả các vị thuốc đều có vai trò ngang nhau",
+      "Chỉ có Quân thuốc là quan trọng, các vị khác có thể thay thế",
+      "Vai trò các vị thuốc phụ thuộc vào liều lượng, không có phân chia rõ ràng"
+    ],
+    "correct": 0,
+    "explanation": "Trong bài Ma Tử Nhân Hoàn: Quân (Ma tử nhân) giải quyết bệnh chính; Thần (Hạnh nhân) trợ Quân; Tá-Sứ điều hòa và xử lý triệu chứng phụ.",
+    "bloom_level": 4,
+    "formula_id": "ma-tu-nhan-hoan",
+    "formula_name": "Ma Tử Nhân Hoàn",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Tại sao bài Ma Tử Nhân Hoàn lại có hiệu quả điều trị Chứng tỳ ước tân hư?",
+    "options": [
+      "Vì cấu trúc bài thuốc phù hợp với cơ chế bệnh: Chứng này do tỳ ước tân khô, trung khí bất túc",
+      "Vì các vị thuốc đều là thuốc quý hiếm",
+      "Vì liều lượng thuốc rất cao",
+      "Vì bài thuốc có nhiều vị thuốc"
+    ],
+    "correct": 0,
+    "explanation": "Hiệu quả của bài Ma Tử Nhân Hoàn đến từ sự phối hợp hợp lý các vị thuốc theo nguyên tắc Quân-Thần-Tá-Sứ, nhắm đúng cơ chế bệnh sinh. Nhuận tràng thông tiện, hành khí là kết quả của sự kết hợp này.",
+    "bloom_level": 4,
+    "formula_id": "ma-tu-nhan-hoan",
+    "formula_name": "Ma Tử Nhân Hoàn",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Công năng chính của bài Tăng Dịch Thừa Khí Thang là gì?",
+    "options": [
+      "Tăng dịch nhuận táo, tả nhiệt thông tiện",
+      "Bổ khí dưỡng huyết, kiện tỳ ích thận",
+      "Hoạt huyết hóa ứ, lý khí chỉ thống",
+      "Nhuận tràng thông tiện, dưỡng âm thanh nhiệt"
+    ],
+    "correct": 0,
+    "explanation": "Bài Tăng Dịch Thừa Khí Thang có công năng chính là: Tăng dịch nhuận táo, tả nhiệt thông tiện. Đây là chức năng đặc trưng để điều trị Chứng dương minh ôn bệnh.",
+    "bloom_level": 2,
+    "formula_id": "tang-dich-thua-khi-thang",
+    "formula_name": "Tăng Dịch Thừa Khí Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Bài Tăng Dịch Thừa Khí Thang chủ trị chứng nào sau đây?",
+    "options": [
+      "Chứng dương minh ôn bệnh",
+      "Chứng lý nhiệt tích trệ",
+      "Chứng thận dương hư suy",
+      "Chứng tâm huyết bất túc"
+    ],
+    "correct": 0,
+    "explanation": "Bài Tăng Dịch Thừa Khí Thang chủ trị Chứng dương minh ôn bệnh. Chứng này do ôn nhiệt vào lý, thương tân hao dịch.",
+    "bloom_level": 2,
+    "formula_id": "tang-dich-thua-khi-thang",
+    "formula_name": "Tăng Dịch Thừa Khí Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Vị Quân thuốc trong bài Tăng Dịch Thừa Khí Thang là gì?",
+    "options": [
+      "Huyền sâm, Mạch môn, Sinh địa",
+      "Cam thảo",
+      "Bạch truật",
+      "Đương quy"
+    ],
+    "correct": 0,
+    "explanation": "Vị Quân thuốc là Huyền sâm, Mạch môn, Sinh địa. Quân - Tăng dịch dưỡng âm, nhuận táo",
+    "bloom_level": 2,
+    "formula_id": "tang-dich-thua-khi-thang",
+    "formula_name": "Tăng Dịch Thừa Khí Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Bệnh nhân có các triệu chứng: Chứng dương minh ôn bệnh,  nhiệt thịnh thương âm. Nên dùng bài thuốc nào?",
+    "options": [
+      "Tăng Dịch Thừa Khí Thang",
+      "Bát Trân Thang",
+      "Tứ Quân Tử Thang",
+      "Thập Toàn Đại Bổ Thang"
+    ],
+    "correct": 0,
+    "explanation": "Với các triệu chứng trên, đây là Chứng dương minh ôn bệnh, phù hợp với chỉ định của bài Tăng Dịch Thừa Khí Thang. Tăng dịch nhuận táo, tả nhiệt thông tiện.",
+    "bloom_level": 3,
+    "formula_id": "tang-dich-thua-khi-thang",
+    "formula_name": "Tăng Dịch Thừa Khí Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Khi sử dụng bài Tăng Dịch Thừa Khí Thang, trường hợp nào sau đây là chống chỉ định?",
+    "options": [
+      "Chứng tỳ vị hư hàn",
+      "Người khí huyết lưỡng hư",
+      "Người tỳ vị hư hàn",
+      "Người sau ốm dậy"
+    ],
+    "correct": 0,
+    "explanation": "Bài Tăng Dịch Thừa Khí Thang chống chỉ định trong trường hợp: Chứng tỳ vị hư hàn. Cần phân biệt rõ chứng thực - hư, hàn - nhiệt trước khi dùng thuốc.",
+    "bloom_level": 3,
+    "formula_id": "tang-dich-thua-khi-thang",
+    "formula_name": "Tăng Dịch Thừa Khí Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Nếu bệnh nhân dùng bài Tăng Dịch Thừa Khí Thang nhưng có thêm triệu chứng khác, cần gia giảm như thế nào?",
+    "options": [
+      "nhiệt trọng, tăng Đại hoàng.",
+      "Thêm Nhân sâm, Hoàng kỳ để bổ khí",
+      "Thêm Phụ tử, Can khương để ôn dương",
+      "Thêm Đương quy, Bạch thược để dưỡng huyết"
+    ],
+    "correct": 0,
+    "explanation": "Theo nguyên tắc gia giảm: Nếu nhiệt trọng, tăng Đại hoàng. Đây là cách biến thông bài thuốc để phù hợp với biến chứng lâm sàng.",
+    "bloom_level": 3,
+    "formula_id": "tang-dich-thua-khi-thang",
+    "formula_name": "Tăng Dịch Thừa Khí Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Trong bài Tăng Dịch Thừa Khí Thang, Huyền sâm và Mạch môn đông (cả lõi) phối hợp với nhau có tác dụng gì?",
+    "options": [
+      "Tăng cường tăng dịch nhuận táo",
+      "Bổ khí dưỡng huyết",
+      "Hóa đờm chỉ khái",
+      "Ôn thận tráng dương"
+    ],
+    "correct": 0,
+    "explanation": "Hai vị thuốc này phối hợp tăng cường tăng dịch nhuận táo, đây là phối ngẫu quan trọng trong bài Tăng Dịch Thừa Khí Thang.",
+    "bloom_level": 3,
+    "formula_id": "tang-dich-thua-khi-thang",
+    "formula_name": "Tăng Dịch Thừa Khí Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Phân tích cơ chế bệnh sinh của Chứng dương minh ôn bệnh mà bài Tăng Dịch Thừa Khí Thang điều trị?",
+    "options": [
+      "Chứng này do ôn nhiệt vào lý, thương tân hao dịch.",
+      "Do khí hư huyết nhược, tạng phủ thất điều",
+      "Do can khí uất kết, tỳ vị bất hòa",
+      "Do thực nhiệt nội uất, tích trệ trung tiêu"
+    ],
+    "correct": 0,
+    "explanation": "Cơ chế bệnh sinh: Chứng này do ôn nhiệt vào lý, thương tân hao dịch. Hiểu rõ cơ chế này giúp vận dụng bài thuốc chính xác.",
+    "bloom_level": 4,
+    "formula_id": "tang-dich-thua-khi-thang",
+    "formula_name": "Tăng Dịch Thừa Khí Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Phân tích vai trò Quân-Thần-Tá-Sứ trong bài Tăng Dịch Thừa Khí Thang để hiểu cấu trúc bài thuốc?",
+    "options": [
+      "Quân thuốc Huyền sâm, Mạch môn, Sinh địa đóng vai trò chủ đạo, Thần thuốc hỗ trợ, Tá-Sứ điều hòa và tăng cường hiệu quả",
+      "Tất cả các vị thuốc đều có vai trò ngang nhau",
+      "Chỉ có Quân thuốc là quan trọng, các vị khác có thể thay thế",
+      "Vai trò các vị thuốc phụ thuộc vào liều lượng, không có phân chia rõ ràng"
+    ],
+    "correct": 0,
+    "explanation": "Trong bài Tăng Dịch Thừa Khí Thang: Quân (Huyền sâm, Mạch môn, Sinh địa) giải quyết bệnh chính; Thần (Đại hoàng) trợ Quân; Tá-Sứ điều hòa và xử lý triệu chứng phụ.",
+    "bloom_level": 4,
+    "formula_id": "tang-dich-thua-khi-thang",
+    "formula_name": "Tăng Dịch Thừa Khí Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Tại sao bài Tăng Dịch Thừa Khí Thang lại có hiệu quả điều trị Chứng dương minh ôn bệnh?",
+    "options": [
+      "Vì cấu trúc bài thuốc phù hợp với cơ chế bệnh: Chứng này do ôn nhiệt vào lý, thương tân hao dịch",
+      "Vì các vị thuốc đều là thuốc quý hiếm",
+      "Vì liều lượng thuốc rất cao",
+      "Vì bài thuốc có nhiều vị thuốc"
+    ],
+    "correct": 0,
+    "explanation": "Hiệu quả của bài Tăng Dịch Thừa Khí Thang đến từ sự phối hợp hợp lý các vị thuốc theo nguyên tắc Quân-Thần-Tá-Sứ, nhắm đúng cơ chế bệnh sinh. Tăng dịch nhuận táo, tả nhiệt thông tiện là kết quả của sự kết hợp này.",
+    "bloom_level": 4,
+    "formula_id": "tang-dich-thua-khi-thang",
+    "formula_name": "Tăng Dịch Thừa Khí Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Công năng chính của bài Hoàng Long Thang là gì?",
+    "options": [
+      "Công hạ nhiệt kết, bổ khí dưỡng huyết",
+      "Thanh nhiệt giải biểu, tuyên Phế chỉ khái",
+      "Hoạt huyết hóa ứ, lý khí chỉ thống",
+      "Nhuận tràng thông tiện, dưỡng âm thanh nhiệt"
+    ],
+    "correct": 0,
+    "explanation": "Bài Hoàng Long Thang có công năng chính là: Công hạ nhiệt kết, bổ khí dưỡng huyết. Đây là chức năng đặc trưng để điều trị Chứng dương minh phủ thực chứng.",
+    "bloom_level": 2,
+    "formula_id": "hoang-long-thang",
+    "formula_name": "Hoàng Long Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Bài Hoàng Long Thang chủ trị chứng nào sau đây?",
+    "options": [
+      "Chứng dương minh phủ thực chứng",
+      "Chứng lý nhiệt tích trệ",
+      "Chứng thận dương hư suy",
+      "Chứng tâm huyết bất túc"
+    ],
+    "correct": 0,
+    "explanation": "Bài Hoàng Long Thang chủ trị Chứng dương minh phủ thực chứng. Chứng này do nhiệt kết dương minh, chính khí đã hư.",
+    "bloom_level": 2,
+    "formula_id": "hoang-long-thang",
+    "formula_name": "Hoàng Long Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Vị Quân thuốc trong bài Hoàng Long Thang là gì?",
+    "options": [
+      "Đại hoàng, Mang tiêu",
+      "Cam thảo",
+      "Bạch truật",
+      "Đương quy"
+    ],
+    "correct": 0,
+    "explanation": "Vị Quân thuốc là Đại hoàng, Mang tiêu. Quân - Công hạ nhiệt kết, thông tiện",
+    "bloom_level": 2,
+    "formula_id": "hoang-long-thang",
+    "formula_name": "Hoàng Long Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Bệnh nhân có các triệu chứng: Chứng dương minh phủ thực chứng,  kiêm chính khí hư. Nên dùng bài thuốc nào?",
+    "options": [
+      "Hoàng Long Thang",
+      "Bát Trân Thang",
+      "Tứ Quân Tử Thang",
+      "Thập Toàn Đại Bổ Thang"
+    ],
+    "correct": 0,
+    "explanation": "Với các triệu chứng trên, đây là Chứng dương minh phủ thực chứng, phù hợp với chỉ định của bài Hoàng Long Thang. Công hạ nhiệt kết, bổ khí dưỡng huyết.",
+    "bloom_level": 3,
+    "formula_id": "hoang-long-thang",
+    "formula_name": "Hoàng Long Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Khi sử dụng bài Hoàng Long Thang, trường hợp nào sau đây là chống chỉ định?",
+    "options": [
+      "Chứng thực nhiệt không có hư",
+      "Người khí huyết lưỡng hư",
+      "Người tỳ vị hư hàn",
+      "Người sau ốm dậy"
+    ],
+    "correct": 0,
+    "explanation": "Bài Hoàng Long Thang chống chỉ định trong trường hợp: Chứng thực nhiệt không có hư. Cần phân biệt rõ chứng thực - hư, hàn - nhiệt trước khi dùng thuốc.",
+    "bloom_level": 3,
+    "formula_id": "hoang-long-thang",
+    "formula_name": "Hoàng Long Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Nếu bệnh nhân dùng bài Hoàng Long Thang nhưng có thêm triệu chứng khác, cần gia giảm như thế nào?",
+    "options": [
+      "khí hư rõ, tăng Nhân sâm hoặc thêm Hoàng kỳ.",
+      "Thêm Sinh địa, Mạch môn để dưỡng âm",
+      "Thêm Phụ tử, Can khương để ôn dương",
+      "Thêm Đương quy, Bạch thược để dưỡng huyết"
+    ],
+    "correct": 0,
+    "explanation": "Theo nguyên tắc gia giảm: Nếu khí hư rõ, tăng Nhân sâm hoặc thêm Hoàng kỳ. Đây là cách biến thông bài thuốc để phù hợp với biến chứng lâm sàng.",
+    "bloom_level": 3,
+    "formula_id": "hoang-long-thang",
+    "formula_name": "Hoàng Long Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Trong bài Hoàng Long Thang, Đại hoàng và Mang tiêu phối hợp với nhau có tác dụng gì?",
+    "options": [
+      "Tăng cường công hạ nhiệt kết",
+      "Thanh nhiệt giải độc",
+      "Hóa đờm chỉ khái",
+      "Nhuận tràng thông tiện"
+    ],
+    "correct": 0,
+    "explanation": "Hai vị thuốc này phối hợp tăng cường công hạ nhiệt kết, đây là phối ngẫu quan trọng trong bài Hoàng Long Thang.",
+    "bloom_level": 3,
+    "formula_id": "hoang-long-thang",
+    "formula_name": "Hoàng Long Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Phân tích cơ chế bệnh sinh của Chứng dương minh phủ thực chứng mà bài Hoàng Long Thang điều trị?",
+    "options": [
+      "Chứng này do nhiệt kết dương minh, chính khí đã hư.",
+      "Do thận dương hư suy, mệnh môn hỏa suy",
+      "Do can khí uất kết, tỳ vị bất hòa",
+      "Do âm hư hỏa vượng, hư hỏa nhiễu động"
+    ],
+    "correct": 0,
+    "explanation": "Cơ chế bệnh sinh: Chứng này do nhiệt kết dương minh, chính khí đã hư. Hiểu rõ cơ chế này giúp vận dụng bài thuốc chính xác.",
+    "bloom_level": 4,
+    "formula_id": "hoang-long-thang",
+    "formula_name": "Hoàng Long Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Phân tích vai trò Quân-Thần-Tá-Sứ trong bài Hoàng Long Thang để hiểu cấu trúc bài thuốc?",
+    "options": [
+      "Quân thuốc Đại hoàng, Mang tiêu đóng vai trò chủ đạo, Thần thuốc hỗ trợ, Tá-Sứ điều hòa và tăng cường hiệu quả",
+      "Tất cả các vị thuốc đều có vai trò ngang nhau",
+      "Chỉ có Quân thuốc là quan trọng, các vị khác có thể thay thế",
+      "Vai trò các vị thuốc phụ thuộc vào liều lượng, không có phân chia rõ ràng"
+    ],
+    "correct": 0,
+    "explanation": "Trong bài Hoàng Long Thang: Quân (Đại hoàng, Mang tiêu) giải quyết bệnh chính; Thần (Chi thực, Hậu phác) trợ Quân; Tá-Sứ điều hòa và xử lý triệu chứng phụ.",
+    "bloom_level": 4,
+    "formula_id": "hoang-long-thang",
+    "formula_name": "Hoàng Long Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Tại sao bài Hoàng Long Thang lại có hiệu quả điều trị Chứng dương minh phủ thực chứng?",
+    "options": [
+      "Vì cấu trúc bài thuốc phù hợp với cơ chế bệnh: Chứng này do nhiệt kết dương minh, chính khí đã hư",
+      "Vì các vị thuốc đều là thuốc quý hiếm",
+      "Vì liều lượng thuốc rất cao",
+      "Vì bài thuốc có nhiều vị thuốc"
+    ],
+    "correct": 0,
+    "explanation": "Hiệu quả của bài Hoàng Long Thang đến từ sự phối hợp hợp lý các vị thuốc theo nguyên tắc Quân-Thần-Tá-Sứ, nhắm đúng cơ chế bệnh sinh. Công hạ nhiệt kết, bổ khí dưỡng huyết là kết quả của sự kết hợp này.",
+    "bloom_level": 4,
+    "formula_id": "hoang-long-thang",
+    "formula_name": "Hoàng Long Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "Công năng chính của bài Tiểu Sài Hồ Thang là gì?",
+    "options": [
+      "Hòa giải thiểu dương, sơ tán trừ nhiệt",
+      "Bổ khí dưỡng huyết, kiện tỳ ích thận",
+      "Hoạt huyết hóa ứ, lý khí chỉ thống",
+      "Hòa giải thiểu dương, sơ tán phong nhiệt"
+    ],
+    "correct": 0,
+    "explanation": "Bài Tiểu Sài Hồ Thang có công năng chính là: Hòa giải thiểu dương, sơ tán trừ nhiệt. Đây là chức năng đặc trưng để điều trị Chứng thương hàn thiểu dương.",
+    "bloom_level": 2,
+    "formula_id": "tieu-sai-ho-thang",
+    "formula_name": "Tiểu Sài Hồ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Bài Tiểu Sài Hồ Thang chủ trị chứng nào sau đây?",
+    "options": [
+      "Chứng thương hàn thiểu dương",
+      "Chứng lý nhiệt tích trệ",
+      "Chứng thận dương hư suy",
+      "Chứng tỳ thận dương hư"
+    ],
+    "correct": 0,
+    "explanation": "Bài Tiểu Sài Hồ Thang chủ trị Chứng thương hàn thiểu dương. Chứng này do tà khí vào kinh thiểu dương, chính tà phân tranh.",
+    "bloom_level": 2,
+    "formula_id": "tieu-sai-ho-thang",
+    "formula_name": "Tiểu Sài Hồ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Vị Quân thuốc trong bài Tiểu Sài Hồ Thang là gì?",
+    "options": [
+      "Sài hồ",
+      "Cam thảo",
+      "Bạch truật",
+      "Đương quy"
+    ],
+    "correct": 0,
+    "explanation": "Vị Quân thuốc là Sài hồ. Quân - Sơ tán thiểu dương, hòa giải",
+    "bloom_level": 2,
+    "formula_id": "tieu-sai-ho-thang",
+    "formula_name": "Tiểu Sài Hồ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Bệnh nhân có các triệu chứng: Chứng thương hàn thiểu dương,  biểu hiện: hàn nhiệt vãng lai. Nên dùng bài thuốc nào?",
+    "options": [
+      "Tiểu Sài Hồ Thang",
+      "Bát Trân Thang",
+      "Tứ Quân Tử Thang",
+      "Thập Toàn Đại Bổ Thang"
+    ],
+    "correct": 0,
+    "explanation": "Với các triệu chứng trên, đây là Chứng thương hàn thiểu dương, phù hợp với chỉ định của bài Tiểu Sài Hồ Thang. Hòa giải thiểu dương, sơ tán trừ nhiệt.",
+    "bloom_level": 3,
+    "formula_id": "tieu-sai-ho-thang",
+    "formula_name": "Tiểu Sài Hồ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Khi sử dụng bài Tiểu Sài Hồ Thang, trường hợp nào sau đây là chống chỉ định?",
+    "options": [
+      "Chứng âm hư",
+      "Người thể hư có ngoại cảm",
+      "Người tỳ vị hư hàn",
+      "Người cao tuổi suy nhược"
+    ],
+    "correct": 0,
+    "explanation": "Bài Tiểu Sài Hồ Thang chống chỉ định trong trường hợp: Chứng âm hư. Cần phân biệt rõ chứng thực - hư, hàn - nhiệt trước khi dùng thuốc.",
+    "bloom_level": 3,
+    "formula_id": "tieu-sai-ho-thang",
+    "formula_name": "Tiểu Sài Hồ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Nếu bệnh nhân dùng bài Tiểu Sài Hồ Thang nhưng có thêm triệu chứng khác, cần gia giảm như thế nào?",
+    "options": [
+      "khẩu khát, tăng Hoa phấn, Tri mẫu.",
+      "Thêm Nhân sâm, Hoàng kỳ để bổ khí",
+      "Thêm Phụ tử, Can khương để ôn dương",
+      "Thêm Đương quy, Bạch thược để dưỡng huyết"
+    ],
+    "correct": 0,
+    "explanation": "Theo nguyên tắc gia giảm: Nếu khẩu khát, tăng Hoa phấn, Tri mẫu. Đây là cách biến thông bài thuốc để phù hợp với biến chứng lâm sàng.",
+    "bloom_level": 3,
+    "formula_id": "tieu-sai-ho-thang",
+    "formula_name": "Tiểu Sài Hồ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Trong bài Tiểu Sài Hồ Thang, Sài hồ và Hoàng cầm phối hợp với nhau có tác dụng gì?",
+    "options": [
+      "Tăng cường hòa giải thiểu dương",
+      "Bổ khí dưỡng huyết",
+      "Hóa đờm chỉ khái",
+      "Nhuận tràng thông tiện"
+    ],
+    "correct": 0,
+    "explanation": "Hai vị thuốc này phối hợp tăng cường hòa giải thiểu dương, đây là phối ngẫu quan trọng trong bài Tiểu Sài Hồ Thang.",
+    "bloom_level": 3,
+    "formula_id": "tieu-sai-ho-thang",
+    "formula_name": "Tiểu Sài Hồ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Phân tích cơ chế bệnh sinh của Chứng thương hàn thiểu dương mà bài Tiểu Sài Hồ Thang điều trị?",
+    "options": [
+      "Chứng này do tà khí vào kinh thiểu dương, chính tà phân tranh.",
+      "Do thận dương hư suy, mệnh môn hỏa suy",
+      "Do can khí uất kết, tỳ vị bất hòa",
+      "Do âm hư hỏa vượng, hư hỏa nhiễu động"
+    ],
+    "correct": 0,
+    "explanation": "Cơ chế bệnh sinh: Chứng này do tà khí vào kinh thiểu dương, chính tà phân tranh. Hiểu rõ cơ chế này giúp vận dụng bài thuốc chính xác.",
+    "bloom_level": 4,
+    "formula_id": "tieu-sai-ho-thang",
+    "formula_name": "Tiểu Sài Hồ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Phân tích vai trò Quân-Thần-Tá-Sứ trong bài Tiểu Sài Hồ Thang để hiểu cấu trúc bài thuốc?",
+    "options": [
+      "Quân thuốc Sài hồ đóng vai trò chủ đạo, Thần thuốc hỗ trợ, Tá-Sứ điều hòa và tăng cường hiệu quả",
+      "Tất cả các vị thuốc đều có vai trò ngang nhau",
+      "Chỉ có Quân thuốc là quan trọng, các vị khác có thể thay thế",
+      "Vai trò các vị thuốc phụ thuộc vào liều lượng, không có phân chia rõ ràng"
+    ],
+    "correct": 0,
+    "explanation": "Trong bài Tiểu Sài Hồ Thang: Quân (Sài hồ) giải quyết bệnh chính; Thần (Hoàng cầm) trợ Quân; Tá-Sứ điều hòa và xử lý triệu chứng phụ.",
+    "bloom_level": 4,
+    "formula_id": "tieu-sai-ho-thang",
+    "formula_name": "Tiểu Sài Hồ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Tại sao bài Tiểu Sài Hồ Thang lại có hiệu quả điều trị Chứng thương hàn thiểu dương?",
+    "options": [
+      "Vì cấu trúc bài thuốc phù hợp với cơ chế bệnh: Chứng này do tà khí vào kinh thiểu dương, chính tà phân tranh",
+      "Vì các vị thuốc đều là thuốc quý hiếm",
+      "Vì liều lượng thuốc rất cao",
+      "Vì bài thuốc có nhiều vị thuốc"
+    ],
+    "correct": 0,
+    "explanation": "Hiệu quả của bài Tiểu Sài Hồ Thang đến từ sự phối hợp hợp lý các vị thuốc theo nguyên tắc Quân-Thần-Tá-Sứ, nhắm đúng cơ chế bệnh sinh. Hòa giải thiểu dương, sơ tán trừ nhiệt là kết quả của sự kết hợp này.",
+    "bloom_level": 4,
+    "formula_id": "tieu-sai-ho-thang",
+    "formula_name": "Tiểu Sài Hồ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Công năng chính của bài Tiêu Dao Tán là gì?",
+    "options": [
+      "Sơ can giải uất, kiện tỳ dưỡng huyết",
+      "Bổ khí dưỡng huyết, kiện tỳ ích thận",
+      "Hoạt huyết hóa ứ, lý khí chỉ thống",
+      "Nhuận tràng thông tiện, dưỡng âm thanh nhiệt"
+    ],
+    "correct": 0,
+    "explanation": "Bài Tiêu Dao Tán có công năng chính là: Sơ can giải uất, kiện tỳ dưỡng huyết. Đây là chức năng đặc trưng để điều trị Chứng can uất tỳ hư.",
+    "bloom_level": 2,
+    "formula_id": "tieu-dao-tan",
+    "formula_name": "Tiêu Dao Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Bài Tiêu Dao Tán chủ trị chứng nào sau đây?",
+    "options": [
+      "Chứng can uất tỳ hư",
+      "Chứng lý nhiệt tích trệ",
+      "Chứng thận dương hư suy",
+      "Chứng tâm huyết bất túc"
+    ],
+    "correct": 0,
+    "explanation": "Bài Tiêu Dao Tán chủ trị Chứng can uất tỳ hư. Chứng này do can khí uất kết, tỳ vị hư nhược.",
+    "bloom_level": 2,
+    "formula_id": "tieu-dao-tan",
+    "formula_name": "Tiêu Dao Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Vị Quân thuốc trong bài Tiêu Dao Tán là gì?",
+    "options": [
+      "Sài hồ",
+      "Cam thảo",
+      "Bạch truật",
+      "Đương quy"
+    ],
+    "correct": 0,
+    "explanation": "Vị Quân thuốc là Sài hồ. Quân - Sơ can giải uất",
+    "bloom_level": 2,
+    "formula_id": "tieu-dao-tan",
+    "formula_name": "Tiêu Dao Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Bệnh nhân có các triệu chứng: Chứng can uất tỳ hư,  biểu hiện: ngực sườn đầy tức đau. Nên dùng bài thuốc nào?",
+    "options": [
+      "Tiêu Dao Tán",
+      "Bát Trân Thang",
+      "Tứ Quân Tử Thang",
+      "Thập Toàn Đại Bổ Thang"
+    ],
+    "correct": 0,
+    "explanation": "Với các triệu chứng trên, đây là Chứng can uất tỳ hư, phù hợp với chỉ định của bài Tiêu Dao Tán. Sơ can giải uất, kiện tỳ dưỡng huyết.",
+    "bloom_level": 3,
+    "formula_id": "tieu-dao-tan",
+    "formula_name": "Tiêu Dao Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Khi sử dụng bài Tiêu Dao Tán, trường hợp nào sau đây là chống chỉ định?",
+    "options": [
+      "Chứng âm hư hỏa vượng",
+      "Người thể hư có ngoại cảm",
+      "Người tỳ vị hư hàn",
+      "Người cao tuổi suy nhược"
+    ],
+    "correct": 0,
+    "explanation": "Bài Tiêu Dao Tán chống chỉ định trong trường hợp: Chứng âm hư hỏa vượng. Cần phân biệt rõ chứng thực - hư, hàn - nhiệt trước khi dùng thuốc.",
+    "bloom_level": 3,
+    "formula_id": "tieu-dao-tan",
+    "formula_name": "Tiêu Dao Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Nếu bệnh nhân dùng bài Tiêu Dao Tán nhưng có thêm triệu chứng khác, cần gia giảm như thế nào?",
+    "options": [
+      "nhiệt trọng, thêm Mẫu đơn bì, Trành tử để thanh nhiệt.",
+      "Thêm Nhân sâm, Hoàng kỳ để bổ khí",
+      "Thêm Phụ tử, Can khương để ôn dương",
+      "Thêm Đương quy, Bạch thược để dưỡng huyết"
+    ],
+    "correct": 0,
+    "explanation": "Theo nguyên tắc gia giảm: Nếu nhiệt trọng, thêm Mẫu đơn bì, Trành tử để thanh nhiệt. Đây là cách biến thông bài thuốc để phù hợp với biến chứng lâm sàng.",
+    "bloom_level": 3,
+    "formula_id": "tieu-dao-tan",
+    "formula_name": "Tiêu Dao Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Trong bài Tiêu Dao Tán, Sài hồ (bỏ rễ con) và Đương quy (bỏ rễ con, cắt lát, sao vừa) phối hợp với nhau có tác dụng gì?",
+    "options": [
+      "Tăng cường sơ can giải uất",
+      "Thanh nhiệt giải độc",
+      "Hóa đờm chỉ khái",
+      "Nhuận tràng thông tiện"
+    ],
+    "correct": 0,
+    "explanation": "Hai vị thuốc này phối hợp tăng cường sơ can giải uất, đây là phối ngẫu quan trọng trong bài Tiêu Dao Tán.",
+    "bloom_level": 3,
+    "formula_id": "tieu-dao-tan",
+    "formula_name": "Tiêu Dao Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Phân tích cơ chế bệnh sinh của Chứng can uất tỳ hư mà bài Tiêu Dao Tán điều trị?",
+    "options": [
+      "Chứng này do can khí uất kết, tỳ vị hư nhược.",
+      "Do thận dương hư suy, mệnh môn hỏa suy",
+      "Do tâm thần bất an, thần chí hôn loạn",
+      "Do âm hư hỏa vượng, hư hỏa nhiễu động"
+    ],
+    "correct": 0,
+    "explanation": "Cơ chế bệnh sinh: Chứng này do can khí uất kết, tỳ vị hư nhược. Hiểu rõ cơ chế này giúp vận dụng bài thuốc chính xác.",
+    "bloom_level": 4,
+    "formula_id": "tieu-dao-tan",
+    "formula_name": "Tiêu Dao Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Phân tích vai trò Quân-Thần-Tá-Sứ trong bài Tiêu Dao Tán để hiểu cấu trúc bài thuốc?",
+    "options": [
+      "Quân thuốc Sài hồ đóng vai trò chủ đạo, Thần thuốc hỗ trợ, Tá-Sứ điều hòa và tăng cường hiệu quả",
+      "Tất cả các vị thuốc đều có vai trò ngang nhau",
+      "Chỉ có Quân thuốc là quan trọng, các vị khác có thể thay thế",
+      "Vai trò các vị thuốc phụ thuộc vào liều lượng, không có phân chia rõ ràng"
+    ],
+    "correct": 0,
+    "explanation": "Trong bài Tiêu Dao Tán: Quân (Sài hồ) giải quyết bệnh chính; Thần (Đương quy, Bạch thược) trợ Quân; Tá-Sứ điều hòa và xử lý triệu chứng phụ.",
+    "bloom_level": 4,
+    "formula_id": "tieu-dao-tan",
+    "formula_name": "Tiêu Dao Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Tại sao bài Tiêu Dao Tán lại có hiệu quả điều trị Chứng can uất tỳ hư?",
+    "options": [
+      "Vì cấu trúc bài thuốc phù hợp với cơ chế bệnh: Chứng này do can khí uất kết, tỳ vị hư nhược",
+      "Vì các vị thuốc đều là thuốc quý hiếm",
+      "Vì liều lượng thuốc rất cao",
+      "Vì bài thuốc có nhiều vị thuốc"
+    ],
+    "correct": 0,
+    "explanation": "Hiệu quả của bài Tiêu Dao Tán đến từ sự phối hợp hợp lý các vị thuốc theo nguyên tắc Quân-Thần-Tá-Sứ, nhắm đúng cơ chế bệnh sinh. Sơ can giải uất, kiện tỳ dưỡng huyết là kết quả của sự kết hợp này.",
+    "bloom_level": 4,
+    "formula_id": "tieu-dao-tan",
+    "formula_name": "Tiêu Dao Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Công năng chính của bài Tứ Nghịch Tán là gì?",
+    "options": [
+      "Thấu đạt can khí, hành khí giải uất",
+      "Bổ khí dưỡng huyết, kiện tỳ ích thận",
+      "Hoạt huyết hóa ứ, lý khí chỉ thống",
+      "Nhuận tràng thông tiện, dưỡng âm thanh nhiệt"
+    ],
+    "correct": 0,
+    "explanation": "Bài Tứ Nghịch Tán có công năng chính là: Thấu đạt can khí, hành khí giải uất. Đây là chức năng đặc trưng để điều trị Chứng dương khí uất trệ.",
+    "bloom_level": 2,
+    "formula_id": "tu-nghich-tan",
+    "formula_name": "Tứ Nghịch Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Bài Tứ Nghịch Tán chủ trị chứng nào sau đây?",
+    "options": [
+      "Chứng dương khí uất trệ",
+      "Chứng lý nhiệt tích trệ",
+      "Chứng thận dương hư suy",
+      "Chứng tâm huyết bất túc"
+    ],
+    "correct": 0,
+    "explanation": "Bài Tứ Nghịch Tán chủ trị Chứng dương khí uất trệ. Chứng này do can khí uất kết, dương khí bị uất.",
+    "bloom_level": 2,
+    "formula_id": "tu-nghich-tan",
+    "formula_name": "Tứ Nghịch Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Vị Quân thuốc trong bài Tứ Nghịch Tán là gì?",
+    "options": [
+      "Sài hồ",
+      "Cam thảo",
+      "Bạch truật",
+      "Đương quy"
+    ],
+    "correct": 0,
+    "explanation": "Vị Quân thuốc là Sài hồ. Quân - Sơ can giải uất, thấu đạt can khí",
+    "bloom_level": 2,
+    "formula_id": "tu-nghich-tan",
+    "formula_name": "Tứ Nghịch Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Bệnh nhân có các triệu chứng: Chứng dương khí uất trệ,  biểu hiện: tay chân lạnh. Nên dùng bài thuốc nào?",
+    "options": [
+      "Tứ Nghịch Tán",
+      "Bát Trân Thang",
+      "Tứ Quân Tử Thang",
+      "Thập Toàn Đại Bổ Thang"
+    ],
+    "correct": 0,
+    "explanation": "Với các triệu chứng trên, đây là Chứng dương khí uất trệ, phù hợp với chỉ định của bài Tứ Nghịch Tán. Thấu đạt can khí, hành khí giải uất.",
+    "bloom_level": 3,
+    "formula_id": "tu-nghich-tan",
+    "formula_name": "Tứ Nghịch Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Khi sử dụng bài Tứ Nghịch Tán, trường hợp nào sau đây là chống chỉ định?",
+    "options": [
+      "Chứng chân hàn tứ nghịch do dương khí suy vong.",
+      "Người khí huyết lưỡng hư",
+      "Người tỳ vị hư hàn",
+      "Người cao tuổi suy nhược"
+    ],
+    "correct": 0,
+    "explanation": "Bài Tứ Nghịch Tán chống chỉ định trong trường hợp: Chứng chân hàn tứ nghịch do dương khí suy vong.. Cần phân biệt rõ chứng thực - hư, hàn - nhiệt trước khi dùng thuốc.",
+    "bloom_level": 3,
+    "formula_id": "tu-nghich-tan",
+    "formula_name": "Tứ Nghịch Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Nếu bệnh nhân dùng bài Tứ Nghịch Tán nhưng có thêm triệu chứng khác, cần gia giảm như thế nào?",
+    "options": [
+      "khí uất nặng, thêm Hương phụ, Uất kim.",
+      "Thêm Sinh địa, Mạch môn để dưỡng âm",
+      "Thêm Phụ tử, Can khương để ôn dương",
+      "Thêm Đương quy, Bạch thược để dưỡng huyết"
+    ],
+    "correct": 0,
+    "explanation": "Theo nguyên tắc gia giảm: Nếu khí uất nặng, thêm Hương phụ, Uất kim. Đây là cách biến thông bài thuốc để phù hợp với biến chứng lâm sàng.",
+    "bloom_level": 3,
+    "formula_id": "tu-nghich-tan",
+    "formula_name": "Tứ Nghịch Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Trong bài Tứ Nghịch Tán, Sài hồ và Chi thực (xát nhỏ, tẩm rượu, nướng khô) phối hợp với nhau có tác dụng gì?",
+    "options": [
+      "Tăng cường thấu đạt can khí",
+      "Bổ khí dưỡng huyết",
+      "Hóa đờm chỉ khái",
+      "Nhuận tràng thông tiện"
+    ],
+    "correct": 0,
+    "explanation": "Hai vị thuốc này phối hợp tăng cường thấu đạt can khí, đây là phối ngẫu quan trọng trong bài Tứ Nghịch Tán.",
+    "bloom_level": 3,
+    "formula_id": "tu-nghich-tan",
+    "formula_name": "Tứ Nghịch Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Phân tích cơ chế bệnh sinh của Chứng dương khí uất trệ mà bài Tứ Nghịch Tán điều trị?",
+    "options": [
+      "Chứng này do can khí uất kết, dương khí bị uất.",
+      "Do thận dương hư suy, mệnh môn hỏa suy",
+      "Do tâm thần bất an, thần chí hôn loạn",
+      "Do âm hư hỏa vượng, hư hỏa nhiễu động"
+    ],
+    "correct": 0,
+    "explanation": "Cơ chế bệnh sinh: Chứng này do can khí uất kết, dương khí bị uất. Hiểu rõ cơ chế này giúp vận dụng bài thuốc chính xác.",
+    "bloom_level": 4,
+    "formula_id": "tu-nghich-tan",
+    "formula_name": "Tứ Nghịch Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Phân tích vai trò Quân-Thần-Tá-Sứ trong bài Tứ Nghịch Tán để hiểu cấu trúc bài thuốc?",
+    "options": [
+      "Quân thuốc Sài hồ đóng vai trò chủ đạo, Thần thuốc hỗ trợ, Tá-Sứ điều hòa và tăng cường hiệu quả",
+      "Tất cả các vị thuốc đều có vai trò ngang nhau",
+      "Chỉ có Quân thuốc là quan trọng, các vị khác có thể thay thế",
+      "Vai trò các vị thuốc phụ thuộc vào liều lượng, không có phân chia rõ ràng"
+    ],
+    "correct": 0,
+    "explanation": "Trong bài Tứ Nghịch Tán: Quân (Sài hồ) giải quyết bệnh chính; Thần (Chi thực) trợ Quân; Tá-Sứ điều hòa và xử lý triệu chứng phụ.",
+    "bloom_level": 4,
+    "formula_id": "tu-nghich-tan",
+    "formula_name": "Tứ Nghịch Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Tại sao bài Tứ Nghịch Tán lại có hiệu quả điều trị Chứng dương khí uất trệ?",
+    "options": [
+      "Vì cấu trúc bài thuốc phù hợp với cơ chế bệnh: Chứng này do can khí uất kết, dương khí bị uất",
+      "Vì các vị thuốc đều là thuốc quý hiếm",
+      "Vì liều lượng thuốc rất cao",
+      "Vì bài thuốc có nhiều vị thuốc"
+    ],
+    "correct": 0,
+    "explanation": "Hiệu quả của bài Tứ Nghịch Tán đến từ sự phối hợp hợp lý các vị thuốc theo nguyên tắc Quân-Thần-Tá-Sứ, nhắm đúng cơ chế bệnh sinh. Thấu đạt can khí, hành khí giải uất là kết quả của sự kết hợp này.",
+    "bloom_level": 4,
+    "formula_id": "tu-nghich-tan",
+    "formula_name": "Tứ Nghịch Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Công năng chính của bài Bạch Hổ Thang là gì?",
+    "options": [
+      "Thanh nhiệt sinh tân, trừ phiền chỉ khát",
+      "Bổ khí dưỡng huyết, kiện tỳ ích thận",
+      "Hoạt huyết hóa ứ, lý khí chỉ thống",
+      "Nhuận tràng thông tiện, dưỡng âm thanh nhiệt"
+    ],
+    "correct": 0,
+    "explanation": "Bài Bạch Hổ Thang có công năng chính là: Thanh nhiệt sinh tân, trừ phiền chỉ khát. Đây là chức năng đặc trưng để điều trị Chứng khí phân nhiệt thịnh.",
+    "bloom_level": 2,
+    "formula_id": "bach-ho-thang",
+    "formula_name": "Bạch Hổ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Bài Bạch Hổ Thang chủ trị chứng nào sau đây?",
+    "options": [
+      "Chứng khí phân nhiệt thịnh",
+      "Chứng lý nhiệt tích trệ",
+      "Chứng thận dương hư suy",
+      "Chứng tâm huyết bất túc"
+    ],
+    "correct": 0,
+    "explanation": "Bài Bạch Hổ Thang chủ trị Chứng khí phân nhiệt thịnh. Chứng này do nhiệt tà thịnh ở khí phân, thương tân hao khí.",
+    "bloom_level": 2,
+    "formula_id": "bach-ho-thang",
+    "formula_name": "Bạch Hổ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Vị Quân thuốc trong bài Bạch Hổ Thang là gì?",
+    "options": [
+      "Thạch cao",
+      "Cam thảo",
+      "Bạch truật",
+      "Đương quy"
+    ],
+    "correct": 0,
+    "explanation": "Vị Quân thuốc là Thạch cao. Quân - Thanh nhiệt tả hỏa, trừ phiền chỉ khát",
+    "bloom_level": 2,
+    "formula_id": "bach-ho-thang",
+    "formula_name": "Bạch Hổ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Bệnh nhân có các triệu chứng: Chứng khí phân nhiệt thịnh,  biểu hiện: sốt cao. Nên dùng bài thuốc nào?",
+    "options": [
+      "Bạch Hổ Thang",
+      "Bát Trân Thang",
+      "Tứ Quân Tử Thang",
+      "Thập Toàn Đại Bổ Thang"
+    ],
+    "correct": 0,
+    "explanation": "Với các triệu chứng trên, đây là Chứng khí phân nhiệt thịnh, phù hợp với chỉ định của bài Bạch Hổ Thang. Thanh nhiệt sinh tân, trừ phiền chỉ khát.",
+    "bloom_level": 3,
+    "formula_id": "bach-ho-thang",
+    "formula_name": "Bạch Hổ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Khi sử dụng bài Bạch Hổ Thang, trường hợp nào sau đây là chống chỉ định?",
+    "options": [
+      "Chứng biểu chứng chưa giải",
+      "Người thể hư có ngoại cảm",
+      "Người tỳ vị hư hàn",
+      "Người cao tuổi suy nhược"
+    ],
+    "correct": 0,
+    "explanation": "Bài Bạch Hổ Thang chống chỉ định trong trường hợp: Chứng biểu chứng chưa giải. Cần phân biệt rõ chứng thực - hư, hàn - nhiệt trước khi dùng thuốc.",
+    "bloom_level": 3,
+    "formula_id": "bach-ho-thang",
+    "formula_name": "Bạch Hổ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Nếu bệnh nhân dùng bài Bạch Hổ Thang nhưng có thêm triệu chứng khác, cần gia giảm như thế nào?",
+    "options": [
+      "kèm phiền táo rõ, thêm Trúc diệp, Mạch môn để thanh tâm trừ phiền.",
+      "Thêm Nhân sâm, Hoàng kỳ để bổ khí",
+      "Thêm Phụ tử, Can khương để ôn dương",
+      "Thêm Đương quy, Bạch thược để dưỡng huyết"
+    ],
+    "correct": 0,
+    "explanation": "Theo nguyên tắc gia giảm: Nếu kèm phiền táo rõ, thêm Trúc diệp, Mạch môn để thanh tâm trừ phiền. Đây là cách biến thông bài thuốc để phù hợp với biến chứng lâm sàng.",
+    "bloom_level": 3,
+    "formula_id": "bach-ho-thang",
+    "formula_name": "Bạch Hổ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Trong bài Bạch Hổ Thang, Thạch cao (đập vụn) và Tri mẫu phối hợp với nhau có tác dụng gì?",
+    "options": [
+      "Tăng cường thanh nhiệt sinh tân",
+      "Bổ khí dưỡng huyết",
+      "Hóa đờm chỉ khái",
+      "Nhuận tràng thông tiện"
+    ],
+    "correct": 0,
+    "explanation": "Hai vị thuốc này phối hợp tăng cường thanh nhiệt sinh tân, đây là phối ngẫu quan trọng trong bài Bạch Hổ Thang.",
+    "bloom_level": 3,
+    "formula_id": "bach-ho-thang",
+    "formula_name": "Bạch Hổ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Phân tích cơ chế bệnh sinh của Chứng khí phân nhiệt thịnh mà bài Bạch Hổ Thang điều trị?",
+    "options": [
+      "Chứng này do nhiệt tà thịnh ở khí phân, thương tân hao khí.",
+      "Do thận dương hư suy, mệnh môn hỏa suy",
+      "Do can khí uất kết, tỳ vị bất hòa",
+      "Do thực nhiệt nội uất, tích trệ trung tiêu"
+    ],
+    "correct": 0,
+    "explanation": "Cơ chế bệnh sinh: Chứng này do nhiệt tà thịnh ở khí phân, thương tân hao khí. Hiểu rõ cơ chế này giúp vận dụng bài thuốc chính xác.",
+    "bloom_level": 4,
+    "formula_id": "bach-ho-thang",
+    "formula_name": "Bạch Hổ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Phân tích vai trò Quân-Thần-Tá-Sứ trong bài Bạch Hổ Thang để hiểu cấu trúc bài thuốc?",
+    "options": [
+      "Quân thuốc Thạch cao đóng vai trò chủ đạo, Thần thuốc hỗ trợ, Tá-Sứ điều hòa và tăng cường hiệu quả",
+      "Tất cả các vị thuốc đều có vai trò ngang nhau",
+      "Chỉ có Quân thuốc là quan trọng, các vị khác có thể thay thế",
+      "Vai trò các vị thuốc phụ thuộc vào liều lượng, không có phân chia rõ ràng"
+    ],
+    "correct": 0,
+    "explanation": "Trong bài Bạch Hổ Thang: Quân (Thạch cao) giải quyết bệnh chính; Thần (Tri mẫu) trợ Quân; Tá-Sứ điều hòa và xử lý triệu chứng phụ.",
+    "bloom_level": 4,
+    "formula_id": "bach-ho-thang",
+    "formula_name": "Bạch Hổ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Tại sao bài Bạch Hổ Thang lại có hiệu quả điều trị Chứng khí phân nhiệt thịnh?",
+    "options": [
+      "Vì cấu trúc bài thuốc phù hợp với cơ chế bệnh: Chứng này do nhiệt tà thịnh ở khí phân, thương tân hao khí",
+      "Vì các vị thuốc đều là thuốc quý hiếm",
+      "Vì liều lượng thuốc rất cao",
+      "Vì bài thuốc có nhiều vị thuốc"
+    ],
+    "correct": 0,
+    "explanation": "Hiệu quả của bài Bạch Hổ Thang đến từ sự phối hợp hợp lý các vị thuốc theo nguyên tắc Quân-Thần-Tá-Sứ, nhắm đúng cơ chế bệnh sinh. Thanh nhiệt sinh tân, trừ phiền chỉ khát là kết quả của sự kết hợp này.",
+    "bloom_level": 4,
+    "formula_id": "bach-ho-thang",
+    "formula_name": "Bạch Hổ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Công năng chính của bài Thanh Doanh Thang là gì?",
+    "options": [
+      "Thanh doanh giải nhiệt, nhuận táo lương huyết",
+      "Bổ khí dưỡng huyết, kiện tỳ ích thận",
+      "Hoạt huyết hóa ứ, lý khí chỉ thống",
+      "Nhuận tràng thông tiện, dưỡng âm thanh nhiệt"
+    ],
+    "correct": 0,
+    "explanation": "Bài Thanh Doanh Thang có công năng chính là: Thanh doanh giải nhiệt, nhuận táo lương huyết. Đây là chức năng đặc trưng để điều trị Chứng nhiệt nhập doanh huyết.",
+    "bloom_level": 2,
+    "formula_id": "thanh-dinh-thang",
+    "formula_name": "Thanh Doanh Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Bài Thanh Doanh Thang chủ trị chứng nào sau đây?",
+    "options": [
+      "Chứng nhiệt nhập doanh huyết",
+      "Chứng lý nhiệt tích trệ",
+      "Chứng thận dương hư suy",
+      "Chứng tâm huyết bất túc"
+    ],
+    "correct": 0,
+    "explanation": "Bài Thanh Doanh Thang chủ trị Chứng nhiệt nhập doanh huyết. Chứng này do nhiệt tà thâm nhập doanh huyết, nhiễu loạn tâm thần.",
+    "bloom_level": 2,
+    "formula_id": "thanh-dinh-thang",
+    "formula_name": "Thanh Doanh Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Vị Quân thuốc trong bài Thanh Doanh Thang là gì?",
+    "options": [
+      "Tê giác (Sừng trâu)",
+      "Cam thảo",
+      "Bạch truật",
+      "Đương quy"
+    ],
+    "correct": 0,
+    "explanation": "Vị Quân thuốc là Tê giác (Sừng trâu). Quân - Thanh nhiệt lương huyết, giải độc định kinh",
+    "bloom_level": 2,
+    "formula_id": "thanh-dinh-thang",
+    "formula_name": "Thanh Doanh Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Bệnh nhân có các triệu chứng: Chứng nhiệt nhập doanh huyết,  biểu hiện: sốt cao về đêm nặng hơn. Nên dùng bài thuốc nào?",
+    "options": [
+      "Thanh Doanh Thang",
+      "Bát Trân Thang",
+      "Tứ Quân Tử Thang",
+      "Thập Toàn Đại Bổ Thang"
+    ],
+    "correct": 0,
+    "explanation": "Với các triệu chứng trên, đây là Chứng nhiệt nhập doanh huyết, phù hợp với chỉ định của bài Thanh Doanh Thang. Thanh doanh giải nhiệt, nhuận táo lương huyết.",
+    "bloom_level": 3,
+    "formula_id": "thanh-dinh-thang",
+    "formula_name": "Thanh Doanh Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Khi sử dụng bài Thanh Doanh Thang, trường hợp nào sau đây là chống chỉ định?",
+    "options": [
+      "Chứng khí hư",
+      "Người khí huyết lưỡng hư",
+      "Người tỳ vị hư hàn",
+      "Người cao tuổi suy nhược"
+    ],
+    "correct": 0,
+    "explanation": "Bài Thanh Doanh Thang chống chỉ định trong trường hợp: Chứng khí hư. Cần phân biệt rõ chứng thực - hư, hàn - nhiệt trước khi dùng thuốc.",
+    "bloom_level": 3,
+    "formula_id": "thanh-dinh-thang",
+    "formula_name": "Thanh Doanh Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Nếu bệnh nhân dùng bài Thanh Doanh Thang nhưng có thêm triệu chứng khác, cần gia giảm như thế nào?",
+    "options": [
+      "hôn mê nặng, thêm Xạ hương, Thạch xương bồ để khai khiếu tỉnh thần.",
+      "Thêm Nhân sâm, Hoàng kỳ để bổ khí",
+      "Thêm Phụ tử, Can khương để ôn dương",
+      "Thêm Đương quy, Bạch thược để dưỡng huyết"
+    ],
+    "correct": 0,
+    "explanation": "Theo nguyên tắc gia giảm: Nếu hôn mê nặng, thêm Xạ hương, Thạch xương bồ để khai khiếu tỉnh thần. Đây là cách biến thông bài thuốc để phù hợp với biến chứng lâm sàng.",
+    "bloom_level": 3,
+    "formula_id": "thanh-dinh-thang",
+    "formula_name": "Thanh Doanh Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Trong bài Thanh Doanh Thang, Tê giác và Sinh địa phối hợp với nhau có tác dụng gì?",
+    "options": [
+      "Tăng cường thanh doanh giải nhiệt",
+      "Thanh nhiệt giải độc",
+      "Hóa đờm chỉ khái",
+      "Nhuận tràng thông tiện"
+    ],
+    "correct": 0,
+    "explanation": "Hai vị thuốc này phối hợp tăng cường thanh doanh giải nhiệt, đây là phối ngẫu quan trọng trong bài Thanh Doanh Thang.",
+    "bloom_level": 3,
+    "formula_id": "thanh-dinh-thang",
+    "formula_name": "Thanh Doanh Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Phân tích cơ chế bệnh sinh của Chứng nhiệt nhập doanh huyết mà bài Thanh Doanh Thang điều trị?",
+    "options": [
+      "Chứng này do nhiệt tà thâm nhập doanh huyết, nhiễu loạn tâm thần.",
+      "Do khí hư huyết nhược, tạng phủ thất điều",
+      "Do can khí uất kết, tỳ vị bất hòa",
+      "Do thực nhiệt nội uất, tích trệ trung tiêu"
+    ],
+    "correct": 0,
+    "explanation": "Cơ chế bệnh sinh: Chứng này do nhiệt tà thâm nhập doanh huyết, nhiễu loạn tâm thần. Hiểu rõ cơ chế này giúp vận dụng bài thuốc chính xác.",
+    "bloom_level": 4,
+    "formula_id": "thanh-dinh-thang",
+    "formula_name": "Thanh Doanh Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Phân tích vai trò Quân-Thần-Tá-Sứ trong bài Thanh Doanh Thang để hiểu cấu trúc bài thuốc?",
+    "options": [
+      "Quân thuốc Tê giác (Sừng trâu) đóng vai trò chủ đạo, Thần thuốc hỗ trợ, Tá-Sứ điều hòa và tăng cường hiệu quả",
+      "Tất cả các vị thuốc đều có vai trò ngang nhau",
+      "Chỉ có Quân thuốc là quan trọng, các vị khác có thể thay thế",
+      "Vai trò các vị thuốc phụ thuộc vào liều lượng, không có phân chia rõ ràng"
+    ],
+    "correct": 0,
+    "explanation": "Trong bài Thanh Doanh Thang: Quân (Tê giác (Sừng trâu)) giải quyết bệnh chính; Thần (Sinh địa, Huyền sâm, Mạch môn) trợ Quân; Tá-Sứ điều hòa và xử lý triệu chứng phụ.",
+    "bloom_level": 4,
+    "formula_id": "thanh-dinh-thang",
+    "formula_name": "Thanh Doanh Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "Tại sao bài Thanh Doanh Thang lại có hiệu quả điều trị Chứng nhiệt nhập doanh huyết?",
+    "options": [
+      "Vì cấu trúc bài thuốc phù hợp với cơ chế bệnh: Chứng này do nhiệt tà thâm nhập doanh huyết, nhiễu loạn tâm thần",
+      "Vì các vị thuốc đều là thuốc quý hiếm",
+      "Vì liều lượng thuốc rất cao",
+      "Vì bài thuốc có nhiều vị thuốc"
+    ],
+    "correct": 0,
+    "explanation": "Hiệu quả của bài Thanh Doanh Thang đến từ sự phối hợp hợp lý các vị thuốc theo nguyên tắc Quân-Thần-Tá-Sứ, nhắm đúng cơ chế bệnh sinh. Thanh doanh giải nhiệt, nhuận táo lương huyết là kết quả của sự kết hợp này.",
+    "bloom_level": 4,
+    "formula_id": "thanh-dinh-thang",
+    "formula_name": "Thanh Doanh Thang",
+    "group": "Hòa Giải"
+  }
+]

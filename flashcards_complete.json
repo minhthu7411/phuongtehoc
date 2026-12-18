@@ -1,0 +1,2095 @@
+[
+  {
+    "question": "**Ma Hoàng Thang** - Vị Quân thuốc là gì và liều lượng?",
+    "answer": "**Vị Quân:** Quân - Cay ấm, khai tấu lý để giải biểu tán hàn, tuyên thông Phế khí để bình suyễn",
+    "formula_id": "ma-hoang-thang",
+    "formula_name": "Ma Hoàng Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hoàng Thang** - Liệt kê các vị thuốc chính trong bài?",
+    "answer": "- Ma hoàng (bỏ đét): 09g\\n- Quế chi (bỏ vỏ): 06g\\n- Hạnh nhân (bỏ đầu nhọn): 09g\\n- Cam thảo chích: 03g",
+    "formula_id": "ma-hoang-thang",
+    "formula_name": "Ma Hoàng Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hoàng Thang** - Có bao nhiêu vị thuốc và tổng liều lượng mỗi ngày?",
+    "answer": "Có **4 vị thuốc**. Tổng liều tham khảo theo bài thuốc gốc.",
+    "formula_id": "ma-hoang-thang",
+    "formula_name": "Ma Hoàng Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hoàng Thang** - Công năng chính là gì?",
+    "answer": "Phát hàn giải biểu, tuyên Phế bình suyễn",
+    "formula_id": "ma-hoang-thang",
+    "formula_name": "Ma Hoàng Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hoàng Thang** - Nguồn gốc bài thuốc từ sách nào?",
+    "answer": "Thương Hàn Luận",
+    "formula_id": "ma-hoang-thang",
+    "formula_name": "Ma Hoàng Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hoàng Thang** - Chứng chính chủ trị là gì?",
+    "answer": "Chứng ngoại cảm phong hàn biểu thực, biểu hiện: sợ lạnh",
+    "formula_id": "ma-hoang-thang",
+    "formula_name": "Ma Hoàng Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hoàng Thang** - Các biểu hiện lâm sàng chính?",
+    "answer": "Chứng ngoại cảm phong hàn biểu thực, biểu hiện: sợ lạnh, phát sốt, đau đầu, đau nhức mình, không ra mồ hôi, suyễn, lưỡi trắng mỏng, mạch phù khẩn.",
+    "formula_id": "ma-hoang-thang",
+    "formula_name": "Ma Hoàng Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hoàng Thang** - Cách dùng bài thuốc?",
+    "answer": "Ma hoàng sắc trước với 1 lít nước, khi nước sôi bỏ bọt, cho các vị thuốc khác vào sắc còn lại khoảng 1/3. Chia ra ngày uống 2 lần. Uống nóng để mồ hôi ra đầm đẫm là được.",
+    "formula_id": "ma-hoang-thang",
+    "formula_name": "Ma Hoàng Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hoàng Thang** - Bệnh cơ chủ yếu là gì?",
+    "answer": "Chứng này do phong hàn phạm biểu, Phế khí thất tuyên mà hình thành.",
+    "formula_id": "ma-hoang-thang",
+    "formula_name": "Ma Hoàng Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hoàng Thang** - Cơ chế tác động của bài thuốc?",
+    "answer": "Chứng này do phong hàn phạm biểu, Phế khí thất tuyên mà hình thành. Phong hàn phạm cơ biểu, vệ khí kháng tà, chính tà đấu tranh, nên sợ lạnh, phát sốt; đĩnh vệ không thông, tấu lý đóng, kinh mạch tắc trệ, nên đau đầu, đau nhức mình, không ra mồ hôi; tạng Phế chủ bì mao, hàn tà phạm biểu, Phế khí thất tuyên lên trên nên suyễn; lưỡi trắng mỏng, mạch phù khẩn đều là biểu hiện của phong hàn phạm biểu.",
+    "formula_id": "ma-hoang-thang",
+    "formula_name": "Ma Hoàng Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hoàng Thang** - Vị Quân thuốc và vai trò?",
+    "answer": "Quân - Cay ấm, khai tấu lý để giải biểu tán hàn, tuyên thông Phế khí để bình suyễn",
+    "formula_id": "ma-hoang-thang",
+    "formula_name": "Ma Hoàng Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hoàng Thang** - Vị Thần thuốc và vai trò?",
+    "answer": "Thần - Cay ngọt ấm, phát hàn, lợi thủy, trợ Ma hoàng phát tán phong hàn",
+    "formula_id": "ma-hoang-thang",
+    "formula_name": "Ma Hoàng Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hoàng Thang** - Vị Sứ thuốc và vai trò?",
+    "answer": "Sứ - Điều hòa các vị thuốc, giảm sự mạnh liệt của Ma hoàng",
+    "formula_id": "ma-hoang-thang",
+    "formula_name": "Ma Hoàng Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hoàng Thang** - Các trường hợp chống chỉ định?",
+    "answer": "Chứng biểu hư ra mồ hôi nhiều; ngoại cảm phong nhiệt; phụ nữ mới sinh; người mất máu nhiều.",
+    "formula_id": "ma-hoang-thang",
+    "formula_name": "Ma Hoàng Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hoàng Thang** - Nguyên tắc gia giảm bài thuốc?",
+    "answer": "Nếu ngoại cảm phong hàn, nghẹt mũi, ho hen, khó thở, nhiều đờm có thể bỏ Quế chi gọi là bài Tam độ thang. Nếu ngoại cảm phong hàn thấp, sợ lạnh, không ra mồ hôi, nhức mỏi cơ xương, thêm Bạch truật để trị thấp gọi là bài Ma hoàng gia truật thang.",
+    "formula_id": "ma-hoang-thang",
+    "formula_name": "Ma Hoàng Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Quế Chi Thang** - Vị Quân thuốc là gì và liều lượng?",
+    "answer": "**Vị Quân:** Quân - Phát tán phong hàn, giải biểu",
+    "formula_id": "que-chi-thang",
+    "formula_name": "Quế Chi Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Quế Chi Thang** - Liệt kê các vị thuốc chính trong bài?",
+    "answer": "- Quế chi (bỏ vỏ): 09g\\n- Sinh khương (cắt lát): 09g\\n- Bạch thược: 09g\\n- Đại táo (bỏ hạt): 06g",
+    "formula_id": "que-chi-thang",
+    "formula_name": "Quế Chi Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Quế Chi Thang** - Có bao nhiêu vị thuốc và tổng liều lượng mỗi ngày?",
+    "answer": "Có **5 vị thuốc**. Tổng liều tham khảo theo bài thuốc gốc.",
+    "formula_id": "que-chi-thang",
+    "formula_name": "Quế Chi Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Quế Chi Thang** - Công năng chính là gì?",
+    "answer": "Giải cơ phát biểu, điều hòa dĩnh vệ",
+    "formula_id": "que-chi-thang",
+    "formula_name": "Quế Chi Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Quế Chi Thang** - Nguồn gốc bài thuốc từ sách nào?",
+    "answer": "Thương Hàn Luận",
+    "formula_id": "que-chi-thang",
+    "formula_name": "Quế Chi Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Quế Chi Thang** - Chứng chính chủ trị là gì?",
+    "answer": "Chứng ngoại cảm phong hàn biểu hư, biểu hiện: sợ gió",
+    "formula_id": "que-chi-thang",
+    "formula_name": "Quế Chi Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Quế Chi Thang** - Các biểu hiện lâm sàng chính?",
+    "answer": "Chứng ngoại cảm phong hàn biểu hư, biểu hiện: sợ gió, phát sốt, đau đầu, ra mồ hôi, ngạt mũi, nôn khan, lưỡi trắng, không khát, mạch phù hoãn hoặc phù nhược.",
+    "formula_id": "que-chi-thang",
+    "formula_name": "Quế Chi Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Quế Chi Thang** - Cách dùng bài thuốc?",
+    "answer": "Sắc uống nóng.",
+    "formula_id": "que-chi-thang",
+    "formula_name": "Quế Chi Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Quế Chi Thang** - Bệnh cơ chủ yếu là gì?",
+    "answer": "Chứng này do phong hàn phạm biểu, dĩnh vệ không hòa, biểu khí hư yếu.",
+    "formula_id": "que-chi-thang",
+    "formula_name": "Quế Chi Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Quế Chi Thang** - Cơ chế tác động của bài thuốc?",
+    "answer": "Chứng này do phong hàn phạm biểu, dĩnh vệ không hòa, biểu khí hư yếu. Phong tà phạm biểu, vệ dương không cố, nên sợ gió; vệ khí kháng tà nên phát sốt; dĩnh vệ bất hòa, tấu lý không mật, nên ra mồ hôi tự nhiên; phong tà thượng công, thanh khiếu bất lợi, nên đầu đau ngạt mũi; vị khí bất hòa, nên nôn khan; lưỡi trắng mỏng, mạch phù hoãn hoặc phù nhược là biểu hiện của biểu hư có hàn.",
+    "formula_id": "que-chi-thang",
+    "formula_name": "Quế Chi Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Quế Chi Thang** - Vị Quân thuốc và vai trò?",
+    "answer": "Quân - Phát tán phong hàn, giải biểu",
+    "formula_id": "que-chi-thang",
+    "formula_name": "Quế Chi Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Quế Chi Thang** - Vị Thần thuốc và vai trò?",
+    "answer": "Thần - Dưỡng âm huyết, điều hòa dĩnh vệ",
+    "formula_id": "que-chi-thang",
+    "formula_name": "Quế Chi Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Quế Chi Thang** - Vị Sứ thuốc và vai trò?",
+    "answer": "Sứ - Điều hòa các vị thuốc, bổ trung ích khí",
+    "formula_id": "que-chi-thang",
+    "formula_name": "Quế Chi Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Quế Chi Thang** - Các trường hợp chống chỉ định?",
+    "answer": "Chứng biểu thực không ra mồ hôi; chứng ngoại cảm phong nhiệt; chứng ôn bệnh; người âm hư hỏa vượng.",
+    "formula_id": "que-chi-thang",
+    "formula_name": "Quế Chi Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Quế Chi Thang** - Nguyên tắc gia giảm bài thuốc?",
+    "answer": "Nếu hàn trọng, sợ lạnh rõ, có thể tăng Sinh khương hoặc thêm Phụ tử. Nếu phong trọng, đau đầu nhiều, có thể tăng Quế chi hoặc thêm Phòng phong, Mạn kinh tử. Nếu ra mồ hôi nhiều, có thể giảm Quế chi, Sinh khương hoặc thêm Mẫu lệ, Long cốt để liễm hãn cố biểu.",
+    "formula_id": "que-chi-thang",
+    "formula_name": "Quế Chi Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Hương Tô Ẩm** - Vị Quân thuốc là gì và liều lượng?",
+    "answer": "**Vị Quân:** Quân - Phát tán phong hàn, hành khí bình vị",
+    "formula_id": "huong-to-am",
+    "formula_name": "Hương Tô Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Hương Tô Ẩm** - Liệt kê các vị thuốc chính trong bài?",
+    "answer": "- Hương phu (sao thơm): 12g\\n- Tô diệp: 12g\\n- Trần bì (không bỏ lớp trắng): 06g\\n- Cam thảo chích: 03g",
+    "formula_id": "huong-to-am",
+    "formula_name": "Hương Tô Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Hương Tô Ẩm** - Có bao nhiêu vị thuốc và tổng liều lượng mỗi ngày?",
+    "answer": "Có **4 vị thuốc**. Tổng liều tham khảo theo bài thuốc gốc.",
+    "formula_id": "huong-to-am",
+    "formula_name": "Hương Tô Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Hương Tô Ẩm** - Công năng chính là gì?",
+    "answer": "Phát tán phong hàn, lý khí hòa trung",
+    "formula_id": "huong-to-am",
+    "formula_name": "Hương Tô Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Hương Tô Ẩm** - Nguồn gốc bài thuốc từ sách nào?",
+    "answer": "Thái Bình Huệ Dân Hòa Tễ Cục Phương",
+    "formula_id": "huong-to-am",
+    "formula_name": "Hương Tô Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Hương Tô Ẩm** - Chứng chính chủ trị là gì?",
+    "answer": "Chứng ngoại cảm phong hàn kèm khí trệ, biểu hiện: sợ lạnh",
+    "formula_id": "huong-to-am",
+    "formula_name": "Hương Tô Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Hương Tô Ẩm** - Các biểu hiện lâm sàng chính?",
+    "answer": "Chứng ngoại cảm phong hàn kèm khí trệ, biểu hiện: sợ lạnh, phát sốt, đau đầu, không ra mồ hôi, ngực bụng đầy tức, nôn ói, ăn không ngon, lưỡi trắng mỏng, mạch phù.",
+    "formula_id": "huong-to-am",
+    "formula_name": "Hương Tô Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Hương Tô Ẩm** - Cách dùng bài thuốc?",
+    "answer": "Sắc uống nóng.",
+    "formula_id": "huong-to-am",
+    "formula_name": "Hương Tô Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Hương Tô Ẩm** - Bệnh cơ chủ yếu là gì?",
+    "answer": "Chứng này do phong hàn phạm biểu, khí trệ trung tiêu.",
+    "formula_id": "huong-to-am",
+    "formula_name": "Hương Tô Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Hương Tô Ẩm** - Cơ chế tác động của bài thuốc?",
+    "answer": "Chứng này do phong hàn phạm biểu, khí trệ trung tiêu. Phong hàn ở biểu nên sợ lạnh, phát sốt, đau đầu, không mồ hôi; khí trệ trung tiêu nên ngực bụng đầy, nôn ói, ăn kém; lưỡi trắng mỏng, mạch phù là biểu hiện của phong hàn ở biểu.",
+    "formula_id": "huong-to-am",
+    "formula_name": "Hương Tô Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Hương Tô Ẩm** - Vị Quân thuốc và vai trò?",
+    "answer": "Quân - Phát tán phong hàn, hành khí bình vị",
+    "formula_id": "huong-to-am",
+    "formula_name": "Hương Tô Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Hương Tô Ẩm** - Vị Thần thuốc và vai trò?",
+    "answer": "Thần - Hành khí giải uất, điều kinh chỉ thống",
+    "formula_id": "huong-to-am",
+    "formula_name": "Hương Tô Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Hương Tô Ẩm** - Vị Sứ thuốc và vai trò?",
+    "answer": "Sứ - Điều hòa các vị, bổ khí hòa trung",
+    "formula_id": "huong-to-am",
+    "formula_name": "Hương Tô Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Hương Tô Ẩm** - Các trường hợp chống chỉ định?",
+    "answer": "Chứng khí hư, âm hư; chứng ngoại cảm phong nhiệt.",
+    "formula_id": "huong-to-am",
+    "formula_name": "Hương Tô Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Hương Tô Ẩm** - Nguyên tắc gia giảm bài thuốc?",
+    "answer": "Nếu kèm đầy bụng, có thể thêm Hậu phác, Chi thực để hành khí tiêu trướng. Nếu kèm nôn nhiều, có thể thêm Bán hạ, Sinh khương để giáng nghịch chỉ ẩu.",
+    "formula_id": "huong-to-am",
+    "formula_name": "Hương Tô Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tiểu Thanh Long Thang** - Vị Quân thuốc là gì và liều lượng?",
+    "answer": "**Vị Quân:** Quân - Phát tán phong hàn, giải biểu",
+    "formula_id": "tieu-thanh-long-thang",
+    "formula_name": "Tiểu Thanh Long Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tiểu Thanh Long Thang** - Liệt kê các vị thuốc chính trong bài?",
+    "answer": "- Ma hoàng (bỏ đét): 09g\\n- Quế chi (bỏ vỏ): 09g\\n- Tế tân: 03g\\n- Bạch thược: 09g",
+    "formula_id": "tieu-thanh-long-thang",
+    "formula_name": "Tiểu Thanh Long Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tiểu Thanh Long Thang** - Có bao nhiêu vị thuốc và tổng liều lượng mỗi ngày?",
+    "answer": "Có **8 vị thuốc**. Tổng liều tham khảo theo bài thuốc gốc.",
+    "formula_id": "tieu-thanh-long-thang",
+    "formula_name": "Tiểu Thanh Long Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tiểu Thanh Long Thang** - Công năng chính là gì?",
+    "answer": "Phát tán phong hàn, ôn Phế hóa âm",
+    "formula_id": "tieu-thanh-long-thang",
+    "formula_name": "Tiểu Thanh Long Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tiểu Thanh Long Thang** - Nguồn gốc bài thuốc từ sách nào?",
+    "answer": "Thương Hàn Luận",
+    "formula_id": "tieu-thanh-long-thang",
+    "formula_name": "Tiểu Thanh Long Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tiểu Thanh Long Thang** - Chứng chính chủ trị là gì?",
+    "answer": "Chứng ngoại cảm phong hàn, Phế hàn âm uất",
+    "formula_id": "tieu-thanh-long-thang",
+    "formula_name": "Tiểu Thanh Long Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tiểu Thanh Long Thang** - Các biểu hiện lâm sàng chính?",
+    "answer": "Chứng ngoại cảm phong hàn, Phế hàn âm uất, biểu hiện: sợ lạnh, phát sốt, không ra mồ hôi, ho, ngực tức khó thở, đờm loãng nhiều, lưỡi trắng nhẵn, mạch phù khẩn.",
+    "formula_id": "tieu-thanh-long-thang",
+    "formula_name": "Tiểu Thanh Long Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tiểu Thanh Long Thang** - Cách dùng bài thuốc?",
+    "answer": "Sắc uống nóng.",
+    "formula_id": "tieu-thanh-long-thang",
+    "formula_name": "Tiểu Thanh Long Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tiểu Thanh Long Thang** - Bệnh cơ chủ yếu là gì?",
+    "answer": "Chứng này do phong hàn thúc biểu, Phế hàn âm uất.",
+    "formula_id": "tieu-thanh-long-thang",
+    "formula_name": "Tiểu Thanh Long Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tiểu Thanh Long Thang** - Cơ chế tác động của bài thuốc?",
+    "answer": "Chứng này do phong hàn thúc biểu, Phế hàn âm uất. Phong hàn ở biểu nên sợ lạnh, phát sốt, không mồ hôi; Phế hàn âm uất, Phế khí thất tuyên nên ho, ngực tức, khó thở; hàn thủy tương kết nên đờm loãng màu trắng; lưỡi trắng nhẵn, mạch phù khẩn là biểu hiện phong hàn thúc biểu, hàn âm nội uất.",
+    "formula_id": "tieu-thanh-long-thang",
+    "formula_name": "Tiểu Thanh Long Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tiểu Thanh Long Thang** - Vị Quân thuốc và vai trò?",
+    "answer": "Quân - Phát tán phong hàn, giải biểu",
+    "formula_id": "tieu-thanh-long-thang",
+    "formula_name": "Tiểu Thanh Long Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tiểu Thanh Long Thang** - Vị Thần thuốc và vai trò?",
+    "answer": "Thần - Ôn Phế tán hàn, hóa đờm chỉ khái",
+    "formula_id": "tieu-thanh-long-thang",
+    "formula_name": "Tiểu Thanh Long Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tiểu Thanh Long Thang** - Vị Sứ thuốc và vai trò?",
+    "answer": "Sứ - Hòa dĩnh, điều trung",
+    "formula_id": "tieu-thanh-long-thang",
+    "formula_name": "Tiểu Thanh Long Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tiểu Thanh Long Thang** - Các trường hợp chống chỉ định?",
+    "answer": "Chứng ngoại cảm phong nhiệt; chứng Phế nhiệt; chứng khô ho không đờm; chứng âm hư khô khát.",
+    "formula_id": "tieu-thanh-long-thang",
+    "formula_name": "Tiểu Thanh Long Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tiểu Thanh Long Thang** - Nguyên tắc gia giảm bài thuốc?",
+    "answer": "Nếu kèm khát muốn uống nước, bỏ Bán hạ thêm Quả lâu căn để sinh tân chỉ khát. Nếu kèm tiểu tiện bất lợi, có thể thêm Phục linh, Trạch tả để lợi thủy tiêu âm.",
+    "formula_id": "tieu-thanh-long-thang",
+    "formula_name": "Tiểu Thanh Long Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Chỉ Thấu Tán** - Vị Quân thuốc là gì và liều lượng?",
+    "answer": "**Vị Quân:** Quân - Phát tán phong hàn, giải biểu",
+    "formula_id": "chi-thau-tan",
+    "formula_name": "Chỉ Thấu Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Chỉ Thấu Tán** - Liệt kê các vị thuốc chính trong bài?",
+    "answer": "- Cát cánh (sao): 12g\\n- Kinh giới: 12g\\n- Tử uyển (chưng): 12g\\n- Bạch bộ (chưng): 12g",
+    "formula_id": "chi-thau-tan",
+    "formula_name": "Chỉ Thấu Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Chỉ Thấu Tán** - Có bao nhiêu vị thuốc và tổng liều lượng mỗi ngày?",
+    "answer": "Có **7 vị thuốc**. Tổng liều tham khảo theo bài thuốc gốc.",
+    "formula_id": "chi-thau-tan",
+    "formula_name": "Chỉ Thấu Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Chỉ Thấu Tán** - Công năng chính là gì?",
+    "answer": "Phát tán phong hàn, tuyên Phế chỉ khái",
+    "formula_id": "chi-thau-tan",
+    "formula_name": "Chỉ Thấu Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Chỉ Thấu Tán** - Nguồn gốc bài thuốc từ sách nào?",
+    "answer": "Y Học Tâm Ngộ",
+    "formula_id": "chi-thau-tan",
+    "formula_name": "Chỉ Thấu Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Chỉ Thấu Tán** - Chứng chính chủ trị là gì?",
+    "answer": "Chứng phong hàn thúc Phế, biểu hiện: sợ lạnh",
+    "formula_id": "chi-thau-tan",
+    "formula_name": "Chỉ Thấu Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Chỉ Thấu Tán** - Các biểu hiện lâm sàng chính?",
+    "answer": "Chứng phong hàn thúc Phế, biểu hiện: sợ lạnh, phát sốt, không ra mồ hôi, ho, ngực tức, đờm trắng, lưỡi trắng mỏng, mạch phù.",
+    "formula_id": "chi-thau-tan",
+    "formula_name": "Chỉ Thấu Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Chỉ Thấu Tán** - Cách dùng bài thuốc?",
+    "answer": "Tán bột mịn, mỗi lần dùng 10-12g, sắc với Gừng và Bạc hà, uống nóng.",
+    "formula_id": "chi-thau-tan",
+    "formula_name": "Chỉ Thấu Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Chỉ Thấu Tán** - Bệnh cơ chủ yếu là gì?",
+    "answer": "Chứng này do phong hàn phạm biểu, thúc Phế khí thất tuyên.",
+    "formula_id": "chi-thau-tan",
+    "formula_name": "Chỉ Thấu Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Chỉ Thấu Tán** - Cơ chế tác động của bài thuốc?",
+    "answer": "Chứng này do phong hàn phạm biểu, thúc Phế khí thất tuyên. Phong hàn ở biểu nên sợ lạnh, phát sốt, không mồ hôi; Phế khí thất tuyên nên ho; hàn đờm uất Phế nên ngực tức, đờm trắng; lưỡi trắng mỏng, mạch phù là biểu hiện phong hàn thúc biểu.",
+    "formula_id": "chi-thau-tan",
+    "formula_name": "Chỉ Thấu Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Chỉ Thấu Tán** - Vị Quân thuốc và vai trò?",
+    "answer": "Quân - Phát tán phong hàn, giải biểu",
+    "formula_id": "chi-thau-tan",
+    "formula_name": "Chỉ Thấu Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Chỉ Thấu Tán** - Vị Thần thuốc và vai trò?",
+    "answer": "Thần - Tuyên Phế, chỉ khái, hóa đờm",
+    "formula_id": "chi-thau-tan",
+    "formula_name": "Chỉ Thấu Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Chỉ Thấu Tán** - Vị Sứ thuốc và vai trò?",
+    "answer": "Sứ - Điều hòa các vị, nhuận Phế hóa đờm",
+    "formula_id": "chi-thau-tan",
+    "formula_name": "Chỉ Thấu Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Chỉ Thấu Tán** - Các trường hợp chống chỉ định?",
+    "answer": "Chứng Phế nhiệt; chứng ho khan không đờm; chứng âm hư khô khát.",
+    "formula_id": "chi-thau-tan",
+    "formula_name": "Chỉ Thấu Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Chỉ Thấu Tán** - Nguyên tắc gia giảm bài thuốc?",
+    "answer": "Nếu kèm đờm vàng, có thể thêm Tri mẫu, Bối mẫu để thanh nhiệt hóa đờm. Nếu kèm khí hư, có thể thêm Nhân sâm, Hoàng kỳ để bổ khí tuyên Phế.",
+    "formula_id": "chi-thau-tan",
+    "formula_name": "Chỉ Thấu Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ngân Kiều Tán** - Vị Quân thuốc là gì và liều lượng?",
+    "answer": "**Vị Quân:** Quân - Thanh nhiệt giải độc, tán phong",
+    "formula_id": "ngan-kieu-tan",
+    "formula_name": "Ngân Kiều Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ngân Kiều Tán** - Liệt kê các vị thuốc chính trong bài?",
+    "answer": "- Kim ngân hoa: 30g\\n- Liên kiều: 30g\\n- Cát cánh: 18g\\n- Ngưu bàng tử: 18g",
+    "formula_id": "ngan-kieu-tan",
+    "formula_name": "Ngân Kiều Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ngân Kiều Tán** - Có bao nhiêu vị thuốc và tổng liều lượng mỗi ngày?",
+    "answer": "Có **10 vị thuốc**. Tổng liều tham khảo theo bài thuốc gốc.",
+    "formula_id": "ngan-kieu-tan",
+    "formula_name": "Ngân Kiều Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ngân Kiều Tán** - Công năng chính là gì?",
+    "answer": "Tán phong thanh nhiệt, tuyên Phế giải độc",
+    "formula_id": "ngan-kieu-tan",
+    "formula_name": "Ngân Kiều Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ngân Kiều Tán** - Nguồn gốc bài thuốc từ sách nào?",
+    "answer": "Ôn Bệnh Điều Biện",
+    "formula_id": "ngan-kieu-tan",
+    "formula_name": "Ngân Kiều Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ngân Kiều Tán** - Chứng chính chủ trị là gì?",
+    "answer": "Chứng ôn bệnh sơ khởi, biểu hiện: phát sốt",
+    "formula_id": "ngan-kieu-tan",
+    "formula_name": "Ngân Kiều Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ngân Kiều Tán** - Các biểu hiện lâm sàng chính?",
+    "answer": "Chứng ôn bệnh sơ khởi, biểu hiện: phát sốt, nhẹ sợ lạnh, khát muốn uống nước, ho, đau họng, lưỡi đỏ, mạch phù số.",
+    "formula_id": "ngan-kieu-tan",
+    "formula_name": "Ngân Kiều Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ngân Kiều Tán** - Cách dùng bài thuốc?",
+    "answer": "Tán bột mịn, mỗi lần 15-18g, sắc uống ấm. Hoặc sắc thang thuốc.",
+    "formula_id": "ngan-kieu-tan",
+    "formula_name": "Ngân Kiều Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ngân Kiều Tán** - Bệnh cơ chủ yếu là gì?",
+    "answer": "Chứng này do phong nhiệt tà khí phạm biểu, Phế vệ thất tuyên.",
+    "formula_id": "ngan-kieu-tan",
+    "formula_name": "Ngân Kiều Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ngân Kiều Tán** - Cơ chế tác động của bài thuốc?",
+    "answer": "Chứng này do phong nhiệt tà khí phạm biểu, Phế vệ thất tuyên. Phong nhiệt ở biểu, vệ khí kháng tà nên phát sốt nhẹ sợ lạnh; nhiệt thương tân dịch nên khát muốn uống nước; Phế khí thất tuyên nên ho; phong nhiệt thượng công nên đau họng; lưỡi đỏ, mạch phù số là biểu hiện của phong nhiệt tại biểu.",
+    "formula_id": "ngan-kieu-tan",
+    "formula_name": "Ngân Kiều Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ngân Kiều Tán** - Vị Quân thuốc và vai trò?",
+    "answer": "Quân - Thanh nhiệt giải độc, tán phong",
+    "formula_id": "ngan-kieu-tan",
+    "formula_name": "Ngân Kiều Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ngân Kiều Tán** - Vị Thần thuốc và vai trò?",
+    "answer": "Thần - Sơ tán phong nhiệt, lợi thanh lợi họng",
+    "formula_id": "ngan-kieu-tan",
+    "formula_name": "Ngân Kiều Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ngân Kiều Tán** - Vị Sứ thuốc và vai trò?",
+    "answer": "Sứ - Điều hòa các vị, giải độc lợi họng",
+    "formula_id": "ngan-kieu-tan",
+    "formula_name": "Ngân Kiều Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ngân Kiều Tán** - Các trường hợp chống chỉ định?",
+    "answer": "Chứng phong hàn; chứng khí hư, tỳ vị hư hàn.",
+    "formula_id": "ngan-kieu-tan",
+    "formula_name": "Ngân Kiều Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ngân Kiều Tán** - Nguyên tắc gia giảm bài thuốc?",
+    "answer": "Nếu nhiệt trọng, sốt cao, có thể thêm Thạch cao, Tri mẫu để tăng lực thanh nhiệt. Nếu ho nhiều, có thể thêm Hạnh nhân, Bối mẫu để nhuận Phế chỉ khái. Nếu đau họng nặng, có thể thêm Huyền sâm, Mã bột để thanh nhiệt lợi họng.",
+    "formula_id": "ngan-kieu-tan",
+    "formula_name": "Ngân Kiều Tán",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tang Cúc Ẩm** - Vị Quân thuốc là gì và liều lượng?",
+    "answer": "**Vị Quân:** Quân - Tán phong thanh nhiệt, thanh Phế nhuận táo",
+    "formula_id": "tang-cuc-am",
+    "formula_name": "Tang Cúc Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tang Cúc Ẩm** - Liệt kê các vị thuốc chính trong bài?",
+    "answer": "- Tang diệp: 7.5g\\n- Cúc hoa: 3g\\n- Bạc hà: 2.5g\\n- Hạnh nhân: 6g",
+    "formula_id": "tang-cuc-am",
+    "formula_name": "Tang Cúc Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tang Cúc Ẩm** - Có bao nhiêu vị thuốc và tổng liều lượng mỗi ngày?",
+    "answer": "Có **8 vị thuốc**. Tổng liều tham khảo theo bài thuốc gốc.",
+    "formula_id": "tang-cuc-am",
+    "formula_name": "Tang Cúc Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tang Cúc Ẩm** - Công năng chính là gì?",
+    "answer": "Tán phong thanh nhiệt, tuyên Phế chỉ khái",
+    "formula_id": "tang-cuc-am",
+    "formula_name": "Tang Cúc Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tang Cúc Ẩm** - Nguồn gốc bài thuốc từ sách nào?",
+    "answer": "Ôn Bệnh Điều Biện",
+    "formula_id": "tang-cuc-am",
+    "formula_name": "Tang Cúc Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tang Cúc Ẩm** - Chứng chính chủ trị là gì?",
+    "answer": "Chứng phong ôn sơ khởi, biểu hiện: phát sốt",
+    "formula_id": "tang-cuc-am",
+    "formula_name": "Tang Cúc Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tang Cúc Ẩm** - Các biểu hiện lâm sàng chính?",
+    "answer": "Chứng phong ôn sơ khởi, biểu hiện: phát sốt, nhẹ sợ lạnh, không ra mồ hôi hoặc ra ít mồ hôi, ho, đau đầu, lưỡi đỏ, mạch phù số.",
+    "formula_id": "tang-cuc-am",
+    "formula_name": "Tang Cúc Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tang Cúc Ẩm** - Cách dùng bài thuốc?",
+    "answer": "Sắc uống ngày 1 thang, chia 2 lần.",
+    "formula_id": "tang-cuc-am",
+    "formula_name": "Tang Cúc Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tang Cúc Ẩm** - Bệnh cơ chủ yếu là gì?",
+    "answer": "Chứng này do phong nhiệt phạm Phế, Phế khí thất tuyên.",
+    "formula_id": "tang-cuc-am",
+    "formula_name": "Tang Cúc Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tang Cúc Ẩm** - Cơ chế tác động của bài thuốc?",
+    "answer": "Chứng này do phong nhiệt phạm Phế, Phế khí thất tuyên. Phong nhiệt ở biểu nên phát sốt nhẹ sợ lạnh; Phế khí thất tuyên nên ho; phông nhiệt thượng công nên đau đầu; lưỡi đỏ, mạch phù số là biểu hiện phong nhiệt tại biểu.",
+    "formula_id": "tang-cuc-am",
+    "formula_name": "Tang Cúc Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tang Cúc Ẩm** - Vị Quân thuốc và vai trò?",
+    "answer": "Quân - Tán phong thanh nhiệt, thanh Phế nhuận táo",
+    "formula_id": "tang-cuc-am",
+    "formula_name": "Tang Cúc Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tang Cúc Ẩm** - Vị Thần thuốc và vai trò?",
+    "answer": "Thần - Sơ tán phong nhiệt, tuyên Phế",
+    "formula_id": "tang-cuc-am",
+    "formula_name": "Tang Cúc Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tang Cúc Ẩm** - Vị Sứ thuốc và vai trò?",
+    "answer": "Sứ - Điều hòa các vị, nhuận Phế",
+    "formula_id": "tang-cuc-am",
+    "formula_name": "Tang Cúc Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tang Cúc Ẩm** - Các trường hợp chống chỉ định?",
+    "answer": "Chứng phong hàn; chứng Phế hàn; chứng tỳ vị hư hàn.",
+    "formula_id": "tang-cuc-am",
+    "formula_name": "Tang Cúc Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Tang Cúc Ẩm** - Nguyên tắc gia giảm bài thuốc?",
+    "answer": "Nếu nhiệt trọng, có thể thêm Thạch cao, Tri mẫu. Nếu ho khan, có thể thêm Bối mẫu, Sa sâm để nhuận Phế.",
+    "formula_id": "tang-cuc-am",
+    "formula_name": "Tang Cúc Ẩm",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Sài Cát Giải Cơ Thang** - Vị Quân thuốc là gì và liều lượng?",
+    "answer": "**Vị Quân:** Quân - Giải cơ giải biểu, thoái nhiệt",
+    "formula_id": "sai-cat-giai-co-thang",
+    "formula_name": "Sài Cát Giải Cơ Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Sài Cát Giải Cơ Thang** - Liệt kê các vị thuốc chính trong bài?",
+    "answer": "- Sài hồ: 6g\\n- Cát căn: 3g\\n- Bạch chi: 3g\\n- Khương hoạt: 3g",
+    "formula_id": "sai-cat-giai-co-thang",
+    "formula_name": "Sài Cát Giải Cơ Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Sài Cát Giải Cơ Thang** - Có bao nhiêu vị thuốc và tổng liều lượng mỗi ngày?",
+    "answer": "Có **9 vị thuốc**. Tổng liều tham khảo theo bài thuốc gốc.",
+    "formula_id": "sai-cat-giai-co-thang",
+    "formula_name": "Sài Cát Giải Cơ Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Sài Cát Giải Cơ Thang** - Công năng chính là gì?",
+    "answer": "Giải cơ giải biểu, thanh nhiệt",
+    "formula_id": "sai-cat-giai-co-thang",
+    "formula_name": "Sài Cát Giải Cơ Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Sài Cát Giải Cơ Thang** - Nguồn gốc bài thuốc từ sách nào?",
+    "answer": "Thương Hàn Lục Thư",
+    "formula_id": "sai-cat-giai-co-thang",
+    "formula_name": "Sài Cát Giải Cơ Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Sài Cát Giải Cơ Thang** - Chứng chính chủ trị là gì?",
+    "answer": "Chứng thương hàn ban biểu ban lý, biểu hiện: hàn nhiệt vãng lai",
+    "formula_id": "sai-cat-giai-co-thang",
+    "formula_name": "Sài Cát Giải Cơ Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Sài Cát Giải Cơ Thang** - Các biểu hiện lâm sàng chính?",
+    "answer": "Chứng thương hàn ban biểu ban lý, biểu hiện: hàn nhiệt vãng lai, nhức đầu, đau mắt, đau ngực, lưỡi trắng hoặc vàng, mạch phù.",
+    "formula_id": "sai-cat-giai-co-thang",
+    "formula_name": "Sài Cát Giải Cơ Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Sài Cát Giải Cơ Thang** - Cách dùng bài thuốc?",
+    "answer": "Sắc uống ấm.",
+    "formula_id": "sai-cat-giai-co-thang",
+    "formula_name": "Sài Cát Giải Cơ Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Sài Cát Giải Cơ Thang** - Bệnh cơ chủ yếu là gì?",
+    "answer": "Chứng này do ngoại cảm phong hàn, bắt đầu hóa nhiệt, tà khí ở ban biểu ban lý.",
+    "formula_id": "sai-cat-giai-co-thang",
+    "formula_name": "Sài Cát Giải Cơ Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Sài Cát Giải Cơ Thang** - Cơ chế tác động của bài thuốc?",
+    "answer": "Chứng này do ngoại cảm phong hàn, bắt đầu hóa nhiệt, tà khí ở ban biểu ban lý. Tà ở biểu và lý nên hàn nhiệt vãng lai; phong hàn thượng công nên đau đầu, đau mắt; khí trệ nên đau ngực; lưỡi trắng hoặc vàng, mạch phù là biểu hiện tà khí ở ban biểu ban lý.",
+    "formula_id": "sai-cat-giai-co-thang",
+    "formula_name": "Sài Cát Giải Cơ Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Sài Cát Giải Cơ Thang** - Vị Quân thuốc và vai trò?",
+    "answer": "Quân - Giải cơ giải biểu, thoái nhiệt",
+    "formula_id": "sai-cat-giai-co-thang",
+    "formula_name": "Sài Cát Giải Cơ Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Sài Cát Giải Cơ Thang** - Vị Thần thuốc và vai trò?",
+    "answer": "Thần - Khứ phong tán hàn, chỉ thống",
+    "formula_id": "sai-cat-giai-co-thang",
+    "formula_name": "Sài Cát Giải Cơ Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Sài Cát Giải Cơ Thang** - Vị Sứ thuốc và vai trò?",
+    "answer": "Sứ - Điều hòa các vị",
+    "formula_id": "sai-cat-giai-co-thang",
+    "formula_name": "Sài Cát Giải Cơ Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Sài Cát Giải Cơ Thang** - Các trường hợp chống chỉ định?",
+    "answer": "Chứng âm hư; chứng khí hư; chứng thực nhiệt tại lý.",
+    "formula_id": "sai-cat-giai-co-thang",
+    "formula_name": "Sài Cát Giải Cơ Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Sài Cát Giải Cơ Thang** - Nguyên tắc gia giảm bài thuốc?",
+    "answer": "Nếu nhiệt trọng, tăng Thạch cao, Hoàng cầm. Nếu hàn trọng, thêm Sinh khương, Phòng phong.",
+    "formula_id": "sai-cat-giai-co-thang",
+    "formula_name": "Sài Cát Giải Cơ Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Thăng Ma Cát Căn Thang** - Vị Quân thuốc là gì và liều lượng?",
+    "answer": "**Vị Quân:** Quân - Giải cơ giải biểu, thấu chẩn",
+    "formula_id": "thuong-ma-cat-can-thang",
+    "formula_name": "Thăng Ma Cát Căn Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Thăng Ma Cát Căn Thang** - Liệt kê các vị thuốc chính trong bài?",
+    "answer": "- Thăng ma: 6g\\n- Cát căn: 9g\\n- Bạch thược: 6g\\n- Cam thảo chích: 6g",
+    "formula_id": "thuong-ma-cat-can-thang",
+    "formula_name": "Thăng Ma Cát Căn Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Thăng Ma Cát Căn Thang** - Có bao nhiêu vị thuốc và tổng liều lượng mỗi ngày?",
+    "answer": "Có **4 vị thuốc**. Tổng liều tham khảo theo bài thuốc gốc.",
+    "formula_id": "thuong-ma-cat-can-thang",
+    "formula_name": "Thăng Ma Cát Căn Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Thăng Ma Cát Căn Thang** - Công năng chính là gì?",
+    "answer": "Giải cơ giải biểu, thấu chẩn phát ban",
+    "formula_id": "thuong-ma-cat-can-thang",
+    "formula_name": "Thăng Ma Cát Căn Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Thăng Ma Cát Căn Thang** - Nguồn gốc bài thuốc từ sách nào?",
+    "answer": "Thái Bình Huệ Dân Hòa Tễ Cục Phương",
+    "formula_id": "thuong-ma-cat-can-thang",
+    "formula_name": "Thăng Ma Cát Căn Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Thăng Ma Cát Căn Thang** - Chứng chính chủ trị là gì?",
+    "answer": "Chứng mà chẩn sơ khởi, biểu hiện: phát sốt",
+    "formula_id": "thuong-ma-cat-can-thang",
+    "formula_name": "Thăng Ma Cát Căn Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Thăng Ma Cát Căn Thang** - Các biểu hiện lâm sàng chính?",
+    "answer": "Chứng mà chẩn sơ khởi, biểu hiện: phát sốt, sợ lạnh, không ra mồ hôi, nhức đầu, đau mắt, lưỡi đỏ, mạch phù.",
+    "formula_id": "thuong-ma-cat-can-thang",
+    "formula_name": "Thăng Ma Cát Căn Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Thăng Ma Cát Căn Thang** - Cách dùng bài thuốc?",
+    "answer": "Nếu dùng dạng tán bột thì mỗi lần dùng 9g, hòa với nước uống. Hoặc sắc uống.",
+    "formula_id": "thuong-ma-cat-can-thang",
+    "formula_name": "Thăng Ma Cát Căn Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Thăng Ma Cát Căn Thang** - Bệnh cơ chủ yếu là gì?",
+    "answer": "Chứng này do phong nhiệt tà khí ở biểu, chẩn độc nội uất.",
+    "formula_id": "thuong-ma-cat-can-thang",
+    "formula_name": "Thăng Ma Cát Căn Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Thăng Ma Cát Căn Thang** - Cơ chế tác động của bài thuốc?",
+    "answer": "Chứng này do phong nhiệt tà khí ở biểu, chẩn độc nội uất. Tà ở biểu nên sợ lạnh, phát sốt, không mồ hôi; phong nhiệt thượng công nên đau đầu, đau mắt; lưỡi đỏ, mạch phù là biểu hiện phong nhiệt tại biểu.",
+    "formula_id": "thuong-ma-cat-can-thang",
+    "formula_name": "Thăng Ma Cát Căn Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Thăng Ma Cát Căn Thang** - Vị Quân thuốc và vai trò?",
+    "answer": "Quân - Giải cơ giải biểu, thấu chẩn",
+    "formula_id": "thuong-ma-cat-can-thang",
+    "formula_name": "Thăng Ma Cát Căn Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Thăng Ma Cát Căn Thang** - Vị Thần thuốc và vai trò?",
+    "answer": "Thần - Giải biểu thấu chẩn, thanh nhiệt giải độc",
+    "formula_id": "thuong-ma-cat-can-thang",
+    "formula_name": "Thăng Ma Cát Căn Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Thăng Ma Cát Căn Thang** - Vị Sứ thuốc và vai trò?",
+    "answer": "Sứ - Điều hòa các vị, giải độc",
+    "formula_id": "thuong-ma-cat-can-thang",
+    "formula_name": "Thăng Ma Cát Căn Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Thăng Ma Cát Căn Thang** - Các trường hợp chống chỉ định?",
+    "answer": "Chứng chẩn đã thấu; chứng khí hư, âm hư.",
+    "formula_id": "thuong-ma-cat-can-thang",
+    "formula_name": "Thăng Ma Cát Căn Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Thăng Ma Cát Căn Thang** - Nguyên tắc gia giảm bài thuốc?",
+    "answer": "Nếu chẩn chưa thấu, có thể thêm Thiền thốt, Ngưu bàng tử để tăng lực thấu chẩn. Nếu nhiệt trọng, có thể thêm Kim ngân hoa, Liên kiều để tăng lực thanh nhiệt giải độc.",
+    "formula_id": "thuong-ma-cat-can-thang",
+    "formula_name": "Thăng Ma Cát Căn Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hạnh Thạch Cam Thang** - Vị Quân thuốc là gì và liều lượng?",
+    "answer": "**Vị Quân:** Quân - Phát tán phong hàn, tuyên Phế",
+    "formula_id": "ma-hanh-thach-cam-thang",
+    "formula_name": "Ma Hạnh Thạch Cam Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hạnh Thạch Cam Thang** - Liệt kê các vị thuốc chính trong bài?",
+    "answer": "- Ma hoàng (bỏ đét): 9g\\n- Hạnh nhân (bỏ đầu nhọn): 9g\\n- Thạch cao (đập vụn, bọc vải): 18g\\n- Cam thảo chích: 6g",
+    "formula_id": "ma-hanh-thach-cam-thang",
+    "formula_name": "Ma Hạnh Thạch Cam Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hạnh Thạch Cam Thang** - Có bao nhiêu vị thuốc và tổng liều lượng mỗi ngày?",
+    "answer": "Có **4 vị thuốc**. Tổng liều tham khảo theo bài thuốc gốc.",
+    "formula_id": "ma-hanh-thach-cam-thang",
+    "formula_name": "Ma Hạnh Thạch Cam Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hạnh Thạch Cam Thang** - Công năng chính là gì?",
+    "answer": "Tán lương giải biểu, thanh Phế bình suyễn",
+    "formula_id": "ma-hanh-thach-cam-thang",
+    "formula_name": "Ma Hạnh Thạch Cam Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hạnh Thạch Cam Thang** - Nguồn gốc bài thuốc từ sách nào?",
+    "answer": "Thương Hàn Luận",
+    "formula_id": "ma-hanh-thach-cam-thang",
+    "formula_name": "Ma Hạnh Thạch Cam Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hạnh Thạch Cam Thang** - Chứng chính chủ trị là gì?",
+    "answer": "Chứng phong hàn hóa nhiệt, biểu hiện: phát sốt",
+    "formula_id": "ma-hanh-thach-cam-thang",
+    "formula_name": "Ma Hạnh Thạch Cam Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hạnh Thạch Cam Thang** - Các biểu hiện lâm sàng chính?",
+    "answer": "Chứng phong hàn hóa nhiệt, biểu hiện: phát sốt, không ra mồ hôi hoặc ra ít mồ hôi, sợ lạnh nhẹ, ho, khó thở, khát muốn uống nước, lưỡi đỏ, mạch phù số.",
+    "formula_id": "ma-hanh-thach-cam-thang",
+    "formula_name": "Ma Hạnh Thạch Cam Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hạnh Thạch Cam Thang** - Cách dùng bài thuốc?",
+    "answer": "Sắc uống.",
+    "formula_id": "ma-hanh-thach-cam-thang",
+    "formula_name": "Ma Hạnh Thạch Cam Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hạnh Thạch Cam Thang** - Bệnh cơ chủ yếu là gì?",
+    "answer": "Chứng này do ngoại cảm phong hàn, hóa nhiệt nhập Phế.",
+    "formula_id": "ma-hanh-thach-cam-thang",
+    "formula_name": "Ma Hạnh Thạch Cam Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hạnh Thạch Cam Thang** - Cơ chế tác động của bài thuốc?",
+    "answer": "Chứng này do ngoại cảm phong hàn, hóa nhiệt nhập Phế. Hàn chưa hết ở biểu nên sợ lạnh nhẹ, không mồ hôi; hàn đã hóa nhiệt nên phát sốt, khát nước; nhiệt uất Phế nên ho, khó thở; lưỡi đỏ, mạch phù số là biểu hiện phong hàn hóa nhiệt.",
+    "formula_id": "ma-hanh-thach-cam-thang",
+    "formula_name": "Ma Hạnh Thạch Cam Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hạnh Thạch Cam Thang** - Vị Quân thuốc và vai trò?",
+    "answer": "Quân - Phát tán phong hàn, tuyên Phế",
+    "formula_id": "ma-hanh-thach-cam-thang",
+    "formula_name": "Ma Hạnh Thạch Cam Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hạnh Thạch Cam Thang** - Vị Thần thuốc và vai trò?",
+    "answer": "Quân - Thanh nhiệt tả hỏa, trừ phiền chỉ khát",
+    "formula_id": "ma-hanh-thach-cam-thang",
+    "formula_name": "Ma Hạnh Thạch Cam Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hạnh Thạch Cam Thang** - Vị Sứ thuốc và vai trò?",
+    "answer": "Sứ - Điều hòa các vị, nhuận Phế hòa trung",
+    "formula_id": "ma-hanh-thach-cam-thang",
+    "formula_name": "Ma Hạnh Thạch Cam Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hạnh Thạch Cam Thang** - Các trường hợp chống chỉ định?",
+    "answer": "Chứng phong hàn thuần túy; chứng Phế hàn; chứng tỳ vị hư hàn.",
+    "formula_id": "ma-hanh-thach-cam-thang",
+    "formula_name": "Ma Hạnh Thạch Cam Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ma Hạnh Thạch Cam Thang** - Nguyên tắc gia giảm bài thuốc?",
+    "answer": "Nếu nhiệt trọng, tăng Thạch cao. Nếu khái nhiều, thêm Tô tử, Bán hạ. Nếu khát nhiều, thêm Sa sâm, Tri mẫu.",
+    "formula_id": "ma-hanh-thach-cam-thang",
+    "formula_name": "Ma Hạnh Thạch Cam Thang",
+    "group": "Giải Biểu"
+  },
+  {
+    "question": "**Ôn Tỳ Thang** - Vị Quân thuốc là gì và liều lượng?",
+    "answer": "**Vị Quân:** Quân - Công hạ tích trệ, thông tiện",
+    "formula_id": "on-ty-thang",
+    "formula_name": "Ôn Tỳ Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ôn Tỳ Thang** - Liệt kê các vị thuốc chính trong bài?",
+    "answer": "- Đương quy: 9g\\n- Nhân sâm: 6g\\n- Mang tiêu: 6g\\n- Cam thảo: 6g",
+    "formula_id": "on-ty-thang",
+    "formula_name": "Ôn Tỳ Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ôn Tỳ Thang** - Có bao nhiêu vị thuốc và tổng liều lượng mỗi ngày?",
+    "answer": "Có **7 vị thuốc**. Tổng liều tham khảo theo bài thuốc gốc.",
+    "formula_id": "on-ty-thang",
+    "formula_name": "Ôn Tỳ Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ôn Tỳ Thang** - Công năng chính là gì?",
+    "answer": "Công hạ trừ hàn, ôn bổ tỳ dương",
+    "formula_id": "on-ty-thang",
+    "formula_name": "Ôn Tỳ Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ôn Tỳ Thang** - Nguồn gốc bài thuốc từ sách nào?",
+    "answer": "Bị Cấp Thiên Kim Yếu Phương",
+    "formula_id": "on-ty-thang",
+    "formula_name": "Ôn Tỳ Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ôn Tỳ Thang** - Chứng chính chủ trị là gì?",
+    "answer": "Chứng tỳ dương hư, hàn tích nội kết",
+    "formula_id": "on-ty-thang",
+    "formula_name": "Ôn Tỳ Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ôn Tỳ Thang** - Các biểu hiện lâm sàng chính?",
+    "answer": "Chứng tỳ dương hư, hàn tích nội kết, biểu hiện: táo bí nhiều ngày, bụng lạnh đau, tay chân lạnh, miệng nhạt không khát, lưỡi trắng trơn, mạch trầm trì.",
+    "formula_id": "on-ty-thang",
+    "formula_name": "Ôn Tỳ Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ôn Tỳ Thang** - Cách dùng bài thuốc?",
+    "answer": "Sắc uống ấm.",
+    "formula_id": "on-ty-thang",
+    "formula_name": "Ôn Tỳ Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ôn Tỳ Thang** - Bệnh cơ chủ yếu là gì?",
+    "answer": "Chứng này do tỳ dương hư suy, hàn tích nội uất, trung tiêu không ôn.",
+    "formula_id": "on-ty-thang",
+    "formula_name": "Ôn Tỳ Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ôn Tỳ Thang** - Cơ chế tác động của bài thuốc?",
+    "answer": "Chứng này do tỳ dương hư suy, hàn tích nội uất, trung tiêu không ôn. Tỳ dương hư nên bụng lạnh, tay chân lạnh; hàn tích nội kết nên táo bí, bụng đau; lưỡi trắng trơn, mạch trầm trì là biểu hiện tỳ dương hư hàn tích.",
+    "formula_id": "on-ty-thang",
+    "formula_name": "Ôn Tỳ Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ôn Tỳ Thang** - Vị Quân thuốc và vai trò?",
+    "answer": "Quân - Công hạ tích trệ, thông tiện",
+    "formula_id": "on-ty-thang",
+    "formula_name": "Ôn Tỳ Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ôn Tỳ Thang** - Vị Thần thuốc và vai trò?",
+    "answer": "Thần - Ôn trung tán hàn, hỗ trợ dương khí",
+    "formula_id": "on-ty-thang",
+    "formula_name": "Ôn Tỳ Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ôn Tỳ Thang** - Vị Sứ thuốc và vai trò?",
+    "answer": "Sứ - Điều hòa các vị, hòa trung",
+    "formula_id": "on-ty-thang",
+    "formula_name": "Ôn Tỳ Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ôn Tỳ Thang** - Các trường hợp chống chỉ định?",
+    "answer": "Chứng thực nhiệt; chứng âm hư; phụ nữ có thai.",
+    "formula_id": "on-ty-thang",
+    "formula_name": "Ôn Tỳ Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ôn Tỳ Thang** - Nguyên tắc gia giảm bài thuốc?",
+    "answer": "Nếu hàn trọng, tăng Phụ tử, Can khương. Nếu tích trệ nhẹ, giảm Đại hoàng. Nếu khí hư rõ, tăng Nhân sâm hoặc thêm Hoàng kỳ.",
+    "formula_id": "on-ty-thang",
+    "formula_name": "Ôn Tỳ Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Đại Hoàng Phụ Tử Thang** - Vị Quân thuốc là gì và liều lượng?",
+    "answer": "**Vị Quân:** Quân - Công hạ tích trệ, thông tiện",
+    "formula_id": "dai-hoang-phu-tu-thang",
+    "formula_name": "Đại Hoàng Phụ Tử Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Đại Hoàng Phụ Tử Thang** - Có bao nhiêu vị thuốc và tổng liều lượng mỗi ngày?",
+    "answer": "Có **3 vị thuốc**. Tổng liều tham khảo theo bài thuốc gốc.",
+    "formula_id": "dai-hoang-phu-tu-thang",
+    "formula_name": "Đại Hoàng Phụ Tử Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Đại Hoàng Phụ Tử Thang** - Công năng chính là gì?",
+    "answer": "Ôn lý hàn tích, thông tiện chỉ thống",
+    "formula_id": "dai-hoang-phu-tu-thang",
+    "formula_name": "Đại Hoàng Phụ Tử Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Đại Hoàng Phụ Tử Thang** - Nguồn gốc bài thuốc từ sách nào?",
+    "answer": "Kim Quỹ Yếu Lược",
+    "formula_id": "dai-hoang-phu-tu-thang",
+    "formula_name": "Đại Hoàng Phụ Tử Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Đại Hoàng Phụ Tử Thang** - Chứng chính chủ trị là gì?",
+    "answer": "Chứng hàn tích nội kết, biểu hiện: bụng lạnh đau",
+    "formula_id": "dai-hoang-phu-tu-thang",
+    "formula_name": "Đại Hoàng Phụ Tử Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Đại Hoàng Phụ Tử Thang** - Các biểu hiện lâm sàng chính?",
+    "answer": "Chứng hàn tích nội kết, biểu hiện: bụng lạnh đau, táo bí, tay chân lạnh, lưỡi trắng trơn, mạch trầm khẩn hoặc trầm trì.",
+    "formula_id": "dai-hoang-phu-tu-thang",
+    "formula_name": "Đại Hoàng Phụ Tử Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Đại Hoàng Phụ Tử Thang** - Cách dùng bài thuốc?",
+    "answer": "Sắc uống, chia 3 lần trong ngày, uống nóng.",
+    "formula_id": "dai-hoang-phu-tu-thang",
+    "formula_name": "Đại Hoàng Phụ Tử Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Đại Hoàng Phụ Tử Thang** - Bệnh cơ chủ yếu là gì?",
+    "answer": "Chứng này do hàn tà nội uất, tích trệ trung tiêu.",
+    "formula_id": "dai-hoang-phu-tu-thang",
+    "formula_name": "Đại Hoàng Phụ Tử Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Đại Hoàng Phụ Tử Thang** - Cơ chế tác động của bài thuốc?",
+    "answer": "Chứng này do hàn tà nội uất, tích trệ trung tiêu. Hàn uất nội kết nên bụng lạnh đau; tích trệ trung tiêu nên táo bí; dương khí bị uất nên tay chân lạnh; lưỡi trắng trơn, mạch trầm khẩn là biểu hiện hàn tích.",
+    "formula_id": "dai-hoang-phu-tu-thang",
+    "formula_name": "Đại Hoàng Phụ Tử Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Đại Hoàng Phụ Tử Thang** - Vị Quân thuốc và vai trò?",
+    "answer": "Quân - Công hạ tích trệ, thông tiện",
+    "formula_id": "dai-hoang-phu-tu-thang",
+    "formula_name": "Đại Hoàng Phụ Tử Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Đại Hoàng Phụ Tử Thang** - Vị Thần thuốc và vai trò?",
+    "answer": "Thần - Ôn trung tán hàn, hỗ trợ dương khí",
+    "formula_id": "dai-hoang-phu-tu-thang",
+    "formula_name": "Đại Hoàng Phụ Tử Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Đại Hoàng Phụ Tử Thang** - Vị Tá thuốc và vai trò?",
+    "answer": "Tá - Thông dương tán hàn, chỉ thống",
+    "formula_id": "dai-hoang-phu-tu-thang",
+    "formula_name": "Đại Hoàng Phụ Tử Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Đại Hoàng Phụ Tử Thang** - Các trường hợp chống chỉ định?",
+    "answer": "Chứng thực nhiệt; chứng âm hư nội nhiệt; phụ nữ có thai; người suy nhược.",
+    "formula_id": "dai-hoang-phu-tu-thang",
+    "formula_name": "Đại Hoàng Phụ Tử Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Đại Hoàng Phụ Tử Thang** - Nguyên tắc gia giảm bài thuốc?",
+    "answer": "Nếu đau nhiều, tăng Tế tân. Nếu táo bí nặng, tăng Đại hoàng. Nếu khí hư, thêm Nhân sâm, Bạch truật.",
+    "formula_id": "dai-hoang-phu-tu-thang",
+    "formula_name": "Đại Hoàng Phụ Tử Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ma Tử Nhân Hoàn** - Vị Quân thuốc là gì và liều lượng?",
+    "answer": "**Vị Quân:** Quân - Nhuận tràng thông tiện, dưỡng âm",
+    "formula_id": "ma-tu-nhan-hoan",
+    "formula_name": "Ma Tử Nhân Hoàn",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ma Tử Nhân Hoàn** - Liệt kê các vị thuốc chính trong bài?",
+    "answer": "- Ma tử nhân: 20g\\n- Hậu phác (nướng, bỏ vỏ): 9g\\n- Chi thực (nướng): 9g\\n- Bạch thược: 9g",
+    "formula_id": "ma-tu-nhan-hoan",
+    "formula_name": "Ma Tử Nhân Hoàn",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ma Tử Nhân Hoàn** - Có bao nhiêu vị thuốc và tổng liều lượng mỗi ngày?",
+    "answer": "Có **6 vị thuốc**. Tổng liều tham khảo theo bài thuốc gốc.",
+    "formula_id": "ma-tu-nhan-hoan",
+    "formula_name": "Ma Tử Nhân Hoàn",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ma Tử Nhân Hoàn** - Công năng chính là gì?",
+    "answer": "Nhuận tràng thông tiện, hành khí",
+    "formula_id": "ma-tu-nhan-hoan",
+    "formula_name": "Ma Tử Nhân Hoàn",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ma Tử Nhân Hoàn** - Nguồn gốc bài thuốc từ sách nào?",
+    "answer": "Thương Hàn Luận",
+    "formula_id": "ma-tu-nhan-hoan",
+    "formula_name": "Ma Tử Nhân Hoàn",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ma Tử Nhân Hoàn** - Chứng chính chủ trị là gì?",
+    "answer": "Chứng tỳ ước tân hư, táo bí",
+    "formula_id": "ma-tu-nhan-hoan",
+    "formula_name": "Ma Tử Nhân Hoàn",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ma Tử Nhân Hoàn** - Các biểu hiện lâm sàng chính?",
+    "answer": "Chứng tỳ ước tân hư, táo bí, biểu hiện: đại tiện khan, bụng đầy không đau, lưỡi khan, mạch sáp hoặc trầm trì.",
+    "formula_id": "ma-tu-nhan-hoan",
+    "formula_name": "Ma Tử Nhân Hoàn",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ma Tử Nhân Hoàn** - Cách dùng bài thuốc?",
+    "answer": "Tán thành bột mịn, làm hoàn với mật ong. Mỗi lần uống 1 hoàn với nước ấm, ngày uống 3 lần sáng, trưa, tối. Có thể sắc uống.",
+    "formula_id": "ma-tu-nhan-hoan",
+    "formula_name": "Ma Tử Nhân Hoàn",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ma Tử Nhân Hoàn** - Bệnh cơ chủ yếu là gì?",
+    "answer": "Chứng này do tỳ ước tân khô, trung khí bất túc.",
+    "formula_id": "ma-tu-nhan-hoan",
+    "formula_name": "Ma Tử Nhân Hoàn",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ma Tử Nhân Hoàn** - Cơ chế tác động của bài thuốc?",
+    "answer": "Chứng này do tỳ ước tân khô, trung khí bất túc. Tân dịch khô nên táo bí; khí trệ nên bụng đầy; không có thực nhiệt nên không đau; lưỡi khan, mạch sáp là biểu hiện tân hư, khí trệ.",
+    "formula_id": "ma-tu-nhan-hoan",
+    "formula_name": "Ma Tử Nhân Hoàn",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ma Tử Nhân Hoàn** - Vị Quân thuốc và vai trò?",
+    "answer": "Quân - Nhuận tràng thông tiện, dưỡng âm",
+    "formula_id": "ma-tu-nhan-hoan",
+    "formula_name": "Ma Tử Nhân Hoàn",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ma Tử Nhân Hoàn** - Vị Thần thuốc và vai trò?",
+    "answer": "Thần - Nhuận Phế, nhuận tràng",
+    "formula_id": "ma-tu-nhan-hoan",
+    "formula_name": "Ma Tử Nhân Hoàn",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ma Tử Nhân Hoàn** - Vị Sứ thuốc và vai trò?",
+    "answer": "Tá - Hạ khí thông tiện, hành khí tiêu trướng",
+    "formula_id": "ma-tu-nhan-hoan",
+    "formula_name": "Ma Tử Nhân Hoàn",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ma Tử Nhân Hoàn** - Các trường hợp chống chỉ định?",
+    "answer": "Chứng thực nhiệt tích trệ; phụ nữ có thai; người tỳ hư tiêu chảy.",
+    "formula_id": "ma-tu-nhan-hoan",
+    "formula_name": "Ma Tử Nhân Hoàn",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Ma Tử Nhân Hoàn** - Nguyên tắc gia giảm bài thuốc?",
+    "answer": "Nếu tân hư rõ, tăng Ma tử nhân, Hạnh nhân hoặc thêm Đào nhân, Sa sâm. Nếu khí trệ rõ, tăng Chi thực, Hậu phác.",
+    "formula_id": "ma-tu-nhan-hoan",
+    "formula_name": "Ma Tử Nhân Hoàn",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Tăng Dịch Thừa Khí Thang** - Vị Quân thuốc là gì và liều lượng?",
+    "answer": "**Vị Quân:** Quân - Tăng dịch dưỡng âm, nhuận táo",
+    "formula_id": "tang-dich-thua-khi-thang",
+    "formula_name": "Tăng Dịch Thừa Khí Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Tăng Dịch Thừa Khí Thang** - Liệt kê các vị thuốc chính trong bài?",
+    "answer": "- Huyền sâm: 30g\\n- Mạch môn đông (cả lõi): 24g\\n- Sinh địa: 24g\\n- Đại hoàng: 9g",
+    "formula_id": "tang-dich-thua-khi-thang",
+    "formula_name": "Tăng Dịch Thừa Khí Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Tăng Dịch Thừa Khí Thang** - Có bao nhiêu vị thuốc và tổng liều lượng mỗi ngày?",
+    "answer": "Có **5 vị thuốc**. Tổng liều tham khảo theo bài thuốc gốc.",
+    "formula_id": "tang-dich-thua-khi-thang",
+    "formula_name": "Tăng Dịch Thừa Khí Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Tăng Dịch Thừa Khí Thang** - Công năng chính là gì?",
+    "answer": "Tăng dịch nhuận táo, tả nhiệt thông tiện",
+    "formula_id": "tang-dich-thua-khi-thang",
+    "formula_name": "Tăng Dịch Thừa Khí Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Tăng Dịch Thừa Khí Thang** - Nguồn gốc bài thuốc từ sách nào?",
+    "answer": "Ôn Bệnh Điều Biện",
+    "formula_id": "tang-dich-thua-khi-thang",
+    "formula_name": "Tăng Dịch Thừa Khí Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Tăng Dịch Thừa Khí Thang** - Chứng chính chủ trị là gì?",
+    "answer": "Chứng dương minh ôn bệnh, nhiệt thịnh thương âm",
+    "formula_id": "tang-dich-thua-khi-thang",
+    "formula_name": "Tăng Dịch Thừa Khí Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Tăng Dịch Thừa Khí Thang** - Các biểu hiện lâm sàng chính?",
+    "answer": "Chứng dương minh ôn bệnh, nhiệt thịnh thương âm, biểu hiện: đại tiện khan, không ra nhiều ngày, bụng đầy không đau, miệng khô, lưỡi đỏ ít tẻ, mạch tế số hoặc trầm nhi.",
+    "formula_id": "tang-dich-thua-khi-thang",
+    "formula_name": "Tăng Dịch Thừa Khí Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Tăng Dịch Thừa Khí Thang** - Cách dùng bài thuốc?",
+    "answer": "Nước 8 chén, đun cạn lấy 3 chén, trước hết uống 1 chén, bệnh chưa giảm uống thêm.",
+    "formula_id": "tang-dich-thua-khi-thang",
+    "formula_name": "Tăng Dịch Thừa Khí Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Tăng Dịch Thừa Khí Thang** - Bệnh cơ chủ yếu là gì?",
+    "answer": "Chứng này do ôn nhiệt vào lý, thương tân hao dịch.",
+    "formula_id": "tang-dich-thua-khi-thang",
+    "formula_name": "Tăng Dịch Thừa Khí Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Tăng Dịch Thừa Khí Thang** - Cơ chế tác động của bài thuốc?",
+    "answer": "Chứng này do ôn nhiệt vào lý, thương tân hao dịch. Nhiệt thịnh thương âm, tân dịch bất túc nên đại tiện khan; thực nhiệt uất kết nên bụng đầy; lưỡi đỏ ít tẻ, mạch tế số là biểu hiện nhiệt thịnh thương âm.",
+    "formula_id": "tang-dich-thua-khi-thang",
+    "formula_name": "Tăng Dịch Thừa Khí Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Tăng Dịch Thừa Khí Thang** - Vị Quân thuốc và vai trò?",
+    "answer": "Quân - Tăng dịch dưỡng âm, nhuận táo",
+    "formula_id": "tang-dich-thua-khi-thang",
+    "formula_name": "Tăng Dịch Thừa Khí Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Tăng Dịch Thừa Khí Thang** - Vị Thần thuốc và vai trò?",
+    "answer": "Thần - Tả nhiệt thông tiện, thanh nhiệt",
+    "formula_id": "tang-dich-thua-khi-thang",
+    "formula_name": "Tăng Dịch Thừa Khí Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Tăng Dịch Thừa Khí Thang** - Vị Tá thuốc và vai trò?",
+    "answer": "Tá - Nhuận táo nhu hạ, thanh nhiệt",
+    "formula_id": "tang-dich-thua-khi-thang",
+    "formula_name": "Tăng Dịch Thừa Khí Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Tăng Dịch Thừa Khí Thang** - Các trường hợp chống chỉ định?",
+    "answer": "Chứng tỳ vị hư hàn; chứng khí hư; phụ nữ có thai.",
+    "formula_id": "tang-dich-thua-khi-thang",
+    "formula_name": "Tăng Dịch Thừa Khí Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Tăng Dịch Thừa Khí Thang** - Nguyên tắc gia giảm bài thuốc?",
+    "answer": "Nếu nhiệt trọng, tăng Đại hoàng. Nếu tân hư rõ, tăng Huyền sâm, Mạch môn, Sinh địa hoặc thêm Ngọc trúc, Sa sâm.",
+    "formula_id": "tang-dich-thua-khi-thang",
+    "formula_name": "Tăng Dịch Thừa Khí Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Hoàng Long Thang** - Vị Quân thuốc là gì và liều lượng?",
+    "answer": "**Vị Quân:** Quân - Công hạ nhiệt kết, thông tiện",
+    "formula_id": "hoang-long-thang",
+    "formula_name": "Hoàng Long Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Hoàng Long Thang** - Liệt kê các vị thuốc chính trong bài?",
+    "answer": "- Đại hoàng: 9g\\n- Mang tiêu: 6g\\n- Chi thực: 12g\\n- Hậu phác: 12g",
+    "formula_id": "hoang-long-thang",
+    "formula_name": "Hoàng Long Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Hoàng Long Thang** - Có bao nhiêu vị thuốc và tổng liều lượng mỗi ngày?",
+    "answer": "Có **9 vị thuốc**. Tổng liều tham khảo theo bài thuốc gốc.",
+    "formula_id": "hoang-long-thang",
+    "formula_name": "Hoàng Long Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Hoàng Long Thang** - Công năng chính là gì?",
+    "answer": "Công hạ nhiệt kết, bổ khí dưỡng huyết",
+    "formula_id": "hoang-long-thang",
+    "formula_name": "Hoàng Long Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Hoàng Long Thang** - Nguồn gốc bài thuốc từ sách nào?",
+    "answer": "Thương Hàn Lục Thư",
+    "formula_id": "hoang-long-thang",
+    "formula_name": "Hoàng Long Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Hoàng Long Thang** - Chứng chính chủ trị là gì?",
+    "answer": "Chứng dương minh phủ thực chứng, kiêm chính khí hư",
+    "formula_id": "hoang-long-thang",
+    "formula_name": "Hoàng Long Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Hoàng Long Thang** - Các biểu hiện lâm sàng chính?",
+    "answer": "Chứng dương minh phủ thực chứng, kiêm chính khí hư, biểu hiện: bụng đầy đau, táo bí, không ăn được, mệt mỏi, lưỡi đỏ tẻ vàng khô, mạch trầm thực hữu lực hoặc hư số vô lực.",
+    "formula_id": "hoang-long-thang",
+    "formula_name": "Hoàng Long Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Hoàng Long Thang** - Cách dùng bài thuốc?",
+    "answer": "Sắc uống ấm.",
+    "formula_id": "hoang-long-thang",
+    "formula_name": "Hoàng Long Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Hoàng Long Thang** - Bệnh cơ chủ yếu là gì?",
+    "answer": "Chứng này do nhiệt kết dương minh, chính khí đã hư.",
+    "formula_id": "hoang-long-thang",
+    "formula_name": "Hoàng Long Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Hoàng Long Thang** - Cơ chế tác động của bài thuốc?",
+    "answer": "Chứng này do nhiệt kết dương minh, chính khí đã hư. Nhiệt kết tại trung nên bụng đầy đau; táo bí; chính khí hư nên mệt mỏi, không ăn được; lưỡi đỏ tẻ vàng khô, mạch trầm thực là biểu hiện thực nhiệt nội kết kiêm chính khí hư.",
+    "formula_id": "hoang-long-thang",
+    "formula_name": "Hoàng Long Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Hoàng Long Thang** - Vị Quân thuốc và vai trò?",
+    "answer": "Quân - Công hạ nhiệt kết, thông tiện",
+    "formula_id": "hoang-long-thang",
+    "formula_name": "Hoàng Long Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Hoàng Long Thang** - Vị Thần thuốc và vai trò?",
+    "answer": "Thần - Hành khí tiêu trướng, trừ mãn",
+    "formula_id": "hoang-long-thang",
+    "formula_name": "Hoàng Long Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Hoàng Long Thang** - Vị Sứ thuốc và vai trò?",
+    "answer": "Tá - Dưỡng huyết nhuận táo",
+    "formula_id": "hoang-long-thang",
+    "formula_name": "Hoàng Long Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Hoàng Long Thang** - Các trường hợp chống chỉ định?",
+    "answer": "Chứng thực nhiệt không có hư; phụ nữ có thai; người già yếu rất hư.",
+    "formula_id": "hoang-long-thang",
+    "formula_name": "Hoàng Long Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Hoàng Long Thang** - Nguyên tắc gia giảm bài thuốc?",
+    "answer": "Nếu khí hư rõ, tăng Nhân sâm hoặc thêm Hoàng kỳ. Nếu huyết hư, tăng Đương quy hoặc thêm Bạch thược. Nếu nhiệt trọng, tăng Đại hoàng.",
+    "formula_id": "hoang-long-thang",
+    "formula_name": "Hoàng Long Thang",
+    "group": "Thống Hạ"
+  },
+  {
+    "question": "**Tiểu Sài Hồ Thang** - Vị Quân thuốc là gì và liều lượng?",
+    "answer": "**Vị Quân:** Quân - Sơ tán thiểu dương, hòa giải",
+    "formula_id": "tieu-sai-ho-thang",
+    "formula_name": "Tiểu Sài Hồ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiểu Sài Hồ Thang** - Liệt kê các vị thuốc chính trong bài?",
+    "answer": "- Sài hồ: 24g\\n- Hoàng cầm: 9g\\n- Nhân sâm: 9g\\n- Bán hạ chế (rửa sạch): 9g",
+    "formula_id": "tieu-sai-ho-thang",
+    "formula_name": "Tiểu Sài Hồ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiểu Sài Hồ Thang** - Có bao nhiêu vị thuốc và tổng liều lượng mỗi ngày?",
+    "answer": "Có **7 vị thuốc**. Tổng liều tham khảo theo bài thuốc gốc.",
+    "formula_id": "tieu-sai-ho-thang",
+    "formula_name": "Tiểu Sài Hồ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiểu Sài Hồ Thang** - Công năng chính là gì?",
+    "answer": "Hòa giải thiểu dương, sơ tán trừ nhiệt",
+    "formula_id": "tieu-sai-ho-thang",
+    "formula_name": "Tiểu Sài Hồ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiểu Sài Hồ Thang** - Nguồn gốc bài thuốc từ sách nào?",
+    "answer": "Thương Hàn Luận",
+    "formula_id": "tieu-sai-ho-thang",
+    "formula_name": "Tiểu Sài Hồ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiểu Sài Hồ Thang** - Chứng chính chủ trị là gì?",
+    "answer": "Chứng thương hàn thiểu dương, biểu hiện: hàn nhiệt vãng lai",
+    "formula_id": "tieu-sai-ho-thang",
+    "formula_name": "Tiểu Sài Hồ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiểu Sài Hồ Thang** - Các biểu hiện lâm sàng chính?",
+    "answer": "Chứng thương hàn thiểu dương, biểu hiện: hàn nhiệt vãng lai, ngực sườn đầy tức, buồn nôn muốn nôn, không thích ăn uống, miệng đắng họng khô, hoa mắt, lưỡi trắng hoặc vàng, mạch huyền.",
+    "formula_id": "tieu-sai-ho-thang",
+    "formula_name": "Tiểu Sài Hồ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiểu Sài Hồ Thang** - Cách dùng bài thuốc?",
+    "answer": "Sắc uống ấm.",
+    "formula_id": "tieu-sai-ho-thang",
+    "formula_name": "Tiểu Sài Hồ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiểu Sài Hồ Thang** - Bệnh cơ chủ yếu là gì?",
+    "answer": "Chứng này do tà khí vào kinh thiểu dương, chính tà phân tranh.",
+    "formula_id": "tieu-sai-ho-thang",
+    "formula_name": "Tiểu Sài Hồ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiểu Sài Hồ Thang** - Cơ chế tác động của bài thuốc?",
+    "answer": "Chứng này do tà khí vào kinh thiểu dương, chính tà phân tranh. Tà khí ở ban biểu ban lý, chính tà tranh đấu nên hàn nhiệt vãng lai; Đảm khí uất kết nên ngực sườn đầy tức; Đảm vị bất hòa nên buồn nôn, không thích ăn; Đảm khí thượng nghịch nên miệng đắng họng khô; lưỡi trắng hoặc vàng, mạch huyền là biểu hiện thiểu dương bệnh.",
+    "formula_id": "tieu-sai-ho-thang",
+    "formula_name": "Tiểu Sài Hồ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiểu Sài Hồ Thang** - Vị Quân thuốc và vai trò?",
+    "answer": "Quân - Sơ tán thiểu dương, hòa giải",
+    "formula_id": "tieu-sai-ho-thang",
+    "formula_name": "Tiểu Sài Hồ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiểu Sài Hồ Thang** - Vị Thần thuốc và vai trò?",
+    "answer": "Thần - Thanh nhiệt táo thấp, trừ trung tiêu nhiệt",
+    "formula_id": "tieu-sai-ho-thang",
+    "formula_name": "Tiểu Sài Hồ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiểu Sài Hồ Thang** - Vị Sứ thuốc và vai trò?",
+    "answer": "Sứ - Hòa vị, trợ Sài hồ giải biểu",
+    "formula_id": "tieu-sai-ho-thang",
+    "formula_name": "Tiểu Sài Hồ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiểu Sài Hồ Thang** - Các trường hợp chống chỉ định?",
+    "answer": "Chứng âm hư; chứng can dương thượng kháng; chứng khí hư hạ hãm.",
+    "formula_id": "tieu-sai-ho-thang",
+    "formula_name": "Tiểu Sài Hồ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiểu Sài Hồ Thang** - Nguyên tắc gia giảm bài thuốc?",
+    "answer": "Nếu khẩu khát, tăng Hoa phấn, Tri mẫu. Nếu ngực sườn đau, thêm Hương phụ, Uất kim. Nếu ho, thêm Ngũ vị tử, Can khương. Nếu không buồn nôn, bỏ Sinh khương. Nếu không hàn nhiệt vãng lai, bỏ Nhân sâm, Đại táo.",
+    "formula_id": "tieu-sai-ho-thang",
+    "formula_name": "Tiểu Sài Hồ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiêu Dao Tán** - Vị Quân thuốc là gì và liều lượng?",
+    "answer": "**Vị Quân:** Quân - Sơ can giải uất",
+    "formula_id": "tieu-dao-tan",
+    "formula_name": "Tiêu Dao Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiêu Dao Tán** - Liệt kê các vị thuốc chính trong bài?",
+    "answer": "- Sài hồ (bỏ rễ con): 9g\\n- Đương quy (bỏ rễ con, cắt lát, sao vừa): 9g\\n- Bạch thược: 9g\\n- Bạch truật: 9g",
+    "formula_id": "tieu-dao-tan",
+    "formula_name": "Tiêu Dao Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiêu Dao Tán** - Có bao nhiêu vị thuốc và tổng liều lượng mỗi ngày?",
+    "answer": "Có **6 vị thuốc**. Tổng liều tham khảo theo bài thuốc gốc.",
+    "formula_id": "tieu-dao-tan",
+    "formula_name": "Tiêu Dao Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiêu Dao Tán** - Công năng chính là gì?",
+    "answer": "Sơ can giải uất, kiện tỳ dưỡng huyết",
+    "formula_id": "tieu-dao-tan",
+    "formula_name": "Tiêu Dao Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiêu Dao Tán** - Nguồn gốc bài thuốc từ sách nào?",
+    "answer": "Thái Bình Huệ Dân Hòa Tễ Cục Phương",
+    "formula_id": "tieu-dao-tan",
+    "formula_name": "Tiêu Dao Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiêu Dao Tán** - Chứng chính chủ trị là gì?",
+    "answer": "Chứng can uất tỳ hư, biểu hiện: ngực sườn đầy tức đau",
+    "formula_id": "tieu-dao-tan",
+    "formula_name": "Tiêu Dao Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiêu Dao Tán** - Các biểu hiện lâm sàng chính?",
+    "answer": "Chứng can uất tỳ hư, biểu hiện: ngực sườn đầy tức đau, đau đầu chóng mặt, miệng đắng họng khô, buồn nôn, ăn kém, mệt mỏi, kinh nguyệt không đều, lưỡi hồng hoặc đỏ, mạch huyền.",
+    "formula_id": "tieu-dao-tan",
+    "formula_name": "Tiêu Dao Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiêu Dao Tán** - Cách dùng bài thuốc?",
+    "answer": "Tán bột trộn đều, mỗi lần dùng 10-12g, ngày 2-3 lần. Hoặc sắc thuốc chung với Gừng và Bạc hà, uống nóng.",
+    "formula_id": "tieu-dao-tan",
+    "formula_name": "Tiêu Dao Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiêu Dao Tán** - Bệnh cơ chủ yếu là gì?",
+    "answer": "Chứng này do can khí uất kết, tỳ vị hư nhược.",
+    "formula_id": "tieu-dao-tan",
+    "formula_name": "Tiêu Dao Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiêu Dao Tán** - Cơ chế tác động của bài thuốc?",
+    "answer": "Chứng này do can khí uất kết, tỳ vị hư nhược. Can khí uất nên ngực sườn đầy đau; can dương thượng kháng nên đau đầu, chóng mặt; can Đảm hỏa thịnh nên miệng đắng họng khô; can phạm tỳ vị nên buồn nôn, ăn kém; tỳ hư nên mệt mỏi; huyết hư nên kinh nguyệt không đều; lưỡi hồng hoặc đỏ, mạch huyền là biểu hiện can uất.",
+    "formula_id": "tieu-dao-tan",
+    "formula_name": "Tiêu Dao Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiêu Dao Tán** - Vị Quân thuốc và vai trò?",
+    "answer": "Quân - Sơ can giải uất",
+    "formula_id": "tieu-dao-tan",
+    "formula_name": "Tiêu Dao Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiêu Dao Tán** - Vị Thần thuốc và vai trò?",
+    "answer": "Thần - Dưỡng huyết liễm âm, nhu can",
+    "formula_id": "tieu-dao-tan",
+    "formula_name": "Tiêu Dao Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiêu Dao Tán** - Vị Sứ thuốc và vai trò?",
+    "answer": "Sứ - Điều hòa các vị, bổ trung ích khí",
+    "formula_id": "tieu-dao-tan",
+    "formula_name": "Tiêu Dao Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiêu Dao Tán** - Các trường hợp chống chỉ định?",
+    "answer": "Chứng âm hư hỏa vượng; chứng khí hư hạ hãm.",
+    "formula_id": "tieu-dao-tan",
+    "formula_name": "Tiêu Dao Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tiêu Dao Tán** - Nguyên tắc gia giảm bài thuốc?",
+    "answer": "Nếu nhiệt trọng, thêm Mẫu đơn bì, Trành tử để thanh nhiệt. Nếu huyết hư rõ, thêm Thục địa, Hà thủ ô. Nếu khí uất nặng, thêm Hương phụ, Thanh bì.",
+    "formula_id": "tieu-dao-tan",
+    "formula_name": "Tiêu Dao Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tứ Nghịch Tán** - Vị Quân thuốc là gì và liều lượng?",
+    "answer": "**Vị Quân:** Quân - Sơ can giải uất, thấu đạt can khí",
+    "formula_id": "tu-nghich-tan",
+    "formula_name": "Tứ Nghịch Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tứ Nghịch Tán** - Liệt kê các vị thuốc chính trong bài?",
+    "answer": "- Sài hồ: 6g\\n- Chi thực (xát nhỏ, tẩm rượu, nướng khô): 6g\\n- Bạch thược: 6g\\n- Cam thảo chích: 6g",
+    "formula_id": "tu-nghich-tan",
+    "formula_name": "Tứ Nghịch Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tứ Nghịch Tán** - Có bao nhiêu vị thuốc và tổng liều lượng mỗi ngày?",
+    "answer": "Có **4 vị thuốc**. Tổng liều tham khảo theo bài thuốc gốc.",
+    "formula_id": "tu-nghich-tan",
+    "formula_name": "Tứ Nghịch Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tứ Nghịch Tán** - Công năng chính là gì?",
+    "answer": "Thấu đạt can khí, hành khí giải uất",
+    "formula_id": "tu-nghich-tan",
+    "formula_name": "Tứ Nghịch Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tứ Nghịch Tán** - Nguồn gốc bài thuốc từ sách nào?",
+    "answer": "Thương Hàn Luận",
+    "formula_id": "tu-nghich-tan",
+    "formula_name": "Tứ Nghịch Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tứ Nghịch Tán** - Chứng chính chủ trị là gì?",
+    "answer": "Chứng dương khí uất trệ, biểu hiện: tay chân lạnh",
+    "formula_id": "tu-nghich-tan",
+    "formula_name": "Tứ Nghịch Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tứ Nghịch Tán** - Các biểu hiện lâm sàng chính?",
+    "answer": "Chứng dương khí uất trệ, biểu hiện: tay chân lạnh, hoặc bụng đau tiêu chảy, hoặc ho, hoặc huyễn hốc, hoặc phụ nữ kinh nguyệt không đều, lưỡi nhạt, mạch huyền.",
+    "formula_id": "tu-nghich-tan",
+    "formula_name": "Tứ Nghịch Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tứ Nghịch Tán** - Cách dùng bài thuốc?",
+    "answer": "Tán bột, mỗi ngày uống 2 lần, mỗi lần 10g hoặc sắc thuốc thang, ngày uống 1 thang, chia làm 2 lần.",
+    "formula_id": "tu-nghich-tan",
+    "formula_name": "Tứ Nghịch Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tứ Nghịch Tán** - Bệnh cơ chủ yếu là gì?",
+    "answer": "Chứng này do can khí uất kết, dương khí bị uất.",
+    "formula_id": "tu-nghich-tan",
+    "formula_name": "Tứ Nghịch Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tứ Nghịch Tán** - Cơ chế tác động của bài thuốc?",
+    "answer": "Chứng này do can khí uất kết, dương khí bị uất. Can khí uất nên dương khí không đạt tứ chi nên tay chân lạnh; can phạm tỳ nên bụng đau tiêu chảy; can khí uất nên ho, huyễn hốc; can uất khí trệ nên kinh nguyệt không đều; lưỡi nhạt, mạch huyền là biểu hiện can uất khí trệ.",
+    "formula_id": "tu-nghich-tan",
+    "formula_name": "Tứ Nghịch Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tứ Nghịch Tán** - Vị Quân thuốc và vai trò?",
+    "answer": "Quân - Sơ can giải uất, thấu đạt can khí",
+    "formula_id": "tu-nghich-tan",
+    "formula_name": "Tứ Nghịch Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tứ Nghịch Tán** - Vị Thần thuốc và vai trò?",
+    "answer": "Thần - Hành khí phá kết, tiêu trướng",
+    "formula_id": "tu-nghich-tan",
+    "formula_name": "Tứ Nghịch Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tứ Nghịch Tán** - Vị Sứ thuốc và vai trò?",
+    "answer": "Sứ - Điều hòa các vị, hòa trung",
+    "formula_id": "tu-nghich-tan",
+    "formula_name": "Tứ Nghịch Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tứ Nghịch Tán** - Các trường hợp chống chỉ định?",
+    "answer": "Chứng chân hàn tứ nghịch do dương khí suy vong.",
+    "formula_id": "tu-nghich-tan",
+    "formula_name": "Tứ Nghịch Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Tứ Nghịch Tán** - Nguyên tắc gia giảm bài thuốc?",
+    "answer": "Nếu khí uất nặng, thêm Hương phụ, Uất kim. Nếu khí hư, thêm Nhân sâm, Hoàng kỳ. Nếu huyết hư, thêm Đương quy, Thục địa.",
+    "formula_id": "tu-nghich-tan",
+    "formula_name": "Tứ Nghịch Tán",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Bạch Hổ Thang** - Vị Quân thuốc là gì và liều lượng?",
+    "answer": "**Vị Quân:** Quân - Thanh nhiệt tả hỏa, trừ phiền chỉ khát",
+    "formula_id": "bach-ho-thang",
+    "formula_name": "Bạch Hổ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Bạch Hổ Thang** - Liệt kê các vị thuốc chính trong bài?",
+    "answer": "- Thạch cao (đập vụn): 50g\\n- Tri mẫu: 18g\\n- Nganh mễ: 9g\\n- Cam thảo chích: 6g",
+    "formula_id": "bach-ho-thang",
+    "formula_name": "Bạch Hổ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Bạch Hổ Thang** - Có bao nhiêu vị thuốc và tổng liều lượng mỗi ngày?",
+    "answer": "Có **4 vị thuốc**. Tổng liều tham khảo theo bài thuốc gốc.",
+    "formula_id": "bach-ho-thang",
+    "formula_name": "Bạch Hổ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Bạch Hổ Thang** - Công năng chính là gì?",
+    "answer": "Thanh nhiệt sinh tân, trừ phiền chỉ khát",
+    "formula_id": "bach-ho-thang",
+    "formula_name": "Bạch Hổ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Bạch Hổ Thang** - Nguồn gốc bài thuốc từ sách nào?",
+    "answer": "Thương Hàn Luận",
+    "formula_id": "bach-ho-thang",
+    "formula_name": "Bạch Hổ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Bạch Hổ Thang** - Chứng chính chủ trị là gì?",
+    "answer": "Chứng khí phân nhiệt thịnh, biểu hiện: sốt cao",
+    "formula_id": "bach-ho-thang",
+    "formula_name": "Bạch Hổ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Bạch Hổ Thang** - Các biểu hiện lâm sàng chính?",
+    "answer": "Chứng khí phân nhiệt thịnh, biểu hiện: sốt cao, không sợ lạnh, ra nhiều mồ hôi, miệng khô khát muốn uống nước lạnh, phiền táo bồn chồn, lưỡi đỏ tẻ vàng khô, mạch hồng đại hữu lực hoặc trượng số.",
+    "formula_id": "bach-ho-thang",
+    "formula_name": "Bạch Hổ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Bạch Hổ Thang** - Cách dùng bài thuốc?",
+    "answer": "Sắc uống ấm.",
+    "formula_id": "bach-ho-thang",
+    "formula_name": "Bạch Hổ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Bạch Hổ Thang** - Bệnh cơ chủ yếu là gì?",
+    "answer": "Chứng này do nhiệt tà thịnh ở khí phân, thương tân hao khí.",
+    "formula_id": "bach-ho-thang",
+    "formula_name": "Bạch Hổ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Bạch Hổ Thang** - Cơ chế tác động của bài thuốc?",
+    "answer": "Chứng này do nhiệt tà thịnh ở khí phân, thương tân hao khí. Nhiệt thịnh nên sốt cao; nhiệt bức tấu lý nên ra nhiều mồ hôi; nhiệt thương tân dịch nên khát muốn uống nước lạnh; nhiệt nhiễu tâm thần nên phiền táo; lưỡi đỏ tẻ vàng, mạch hồng đại là biểu hiện khí phân nhiệt thịnh.",
+    "formula_id": "bach-ho-thang",
+    "formula_name": "Bạch Hổ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Bạch Hổ Thang** - Vị Quân thuốc và vai trò?",
+    "answer": "Quân - Thanh nhiệt tả hỏa, trừ phiền chỉ khát",
+    "formula_id": "bach-ho-thang",
+    "formula_name": "Bạch Hổ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Bạch Hổ Thang** - Vị Thần thuốc và vai trò?",
+    "answer": "Thần - Trợ Thạch cao thanh nhiệt, nhuận táo sinh tân",
+    "formula_id": "bach-ho-thang",
+    "formula_name": "Bạch Hổ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Bạch Hổ Thang** - Vị Sứ thuốc và vai trò?",
+    "answer": "Sứ - Điều hòa các vị, ích khí hòa trung",
+    "formula_id": "bach-ho-thang",
+    "formula_name": "Bạch Hổ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Bạch Hổ Thang** - Các trường hợp chống chỉ định?",
+    "answer": "Chứng biểu chứng chưa giải; chứng âm hư; chứng tỳ vị hư hàn; chứng huyết hư.",
+    "formula_id": "bach-ho-thang",
+    "formula_name": "Bạch Hổ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Bạch Hổ Thang** - Nguyên tắc gia giảm bài thuốc?",
+    "answer": "Nếu kèm phiền táo rõ, thêm Trúc diệp, Mạch môn để thanh tâm trừ phiền. Nếu kèm khát nhiều, thêm Thiên hoa phấn, Sa sâm để sinh tân chỉ khát. Nếu kèm khí hư, thêm Nhân sâm thành bài Bạch hổ gia nhân sâm thang.",
+    "formula_id": "bach-ho-thang",
+    "formula_name": "Bạch Hổ Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Thanh Doanh Thang** - Vị Quân thuốc là gì và liều lượng?",
+    "answer": "**Vị Quân:** Quân - Thanh nhiệt lương huyết, giải độc định kinh",
+    "formula_id": "thanh-dinh-thang",
+    "formula_name": "Thanh Doanh Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Thanh Doanh Thang** - Liệt kê các vị thuốc chính trong bài?",
+    "answer": "- Tê giác: 30g\\n- Sinh địa: 15g\\n- Huyền sâm: 9g\\n- Trúc diệp: 3g",
+    "formula_id": "thanh-dinh-thang",
+    "formula_name": "Thanh Doanh Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Thanh Doanh Thang** - Có bao nhiêu vị thuốc và tổng liều lượng mỗi ngày?",
+    "answer": "Có **9 vị thuốc**. Tổng liều tham khảo theo bài thuốc gốc.",
+    "formula_id": "thanh-dinh-thang",
+    "formula_name": "Thanh Doanh Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Thanh Doanh Thang** - Công năng chính là gì?",
+    "answer": "Thanh doanh giải nhiệt, nhuận táo lương huyết",
+    "formula_id": "thanh-dinh-thang",
+    "formula_name": "Thanh Doanh Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Thanh Doanh Thang** - Nguồn gốc bài thuốc từ sách nào?",
+    "answer": "Ôn Bệnh Điều Biện",
+    "formula_id": "thanh-dinh-thang",
+    "formula_name": "Thanh Doanh Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Thanh Doanh Thang** - Chứng chính chủ trị là gì?",
+    "answer": "Chứng nhiệt nhập doanh huyết, biểu hiện: sốt cao về đêm nặng hơn",
+    "formula_id": "thanh-dinh-thang",
+    "formula_name": "Thanh Doanh Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Thanh Doanh Thang** - Các biểu hiện lâm sàng chính?",
+    "answer": "Chứng nhiệt nhập doanh huyết, biểu hiện: sốt cao về đêm nặng hơn, minh mẫn hoặc hôn mê mê sảng, lưỡi đỏ sẫm khô, mạch tế số.",
+    "formula_id": "thanh-dinh-thang",
+    "formula_name": "Thanh Doanh Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Thanh Doanh Thang** - Cách dùng bài thuốc?",
+    "answer": "Sắc uống ấm.",
+    "formula_id": "thanh-dinh-thang",
+    "formula_name": "Thanh Doanh Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Thanh Doanh Thang** - Bệnh cơ chủ yếu là gì?",
+    "answer": "Chứng này do nhiệt tà thâm nhập doanh huyết, nhiễu loạn tâm thần.",
+    "formula_id": "thanh-dinh-thang",
+    "formula_name": "Thanh Doanh Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Thanh Doanh Thang** - Cơ chế tác động của bài thuốc?",
+    "answer": "Chứng này do nhiệt tà thâm nhập doanh huyết, nhiễu loạn tâm thần. Nhiệt thịnh nên sốt cao; nhiệt vào doannh huyết nên về đêm nặng hơn; nhiệt nhiễu tâm thần nên minh mẫn, hôn mê; huyết nhiệt vọng hành có thể chảy máu; lưỡi đỏ sẫm khô, mạch tế số là biểu hiện nhiệt nhập doanh huyết.",
+    "formula_id": "thanh-dinh-thang",
+    "formula_name": "Thanh Doanh Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Thanh Doanh Thang** - Vị Quân thuốc và vai trò?",
+    "answer": "Quân - Thanh nhiệt lương huyết, giải độc định kinh",
+    "formula_id": "thanh-dinh-thang",
+    "formula_name": "Thanh Doanh Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Thanh Doanh Thang** - Vị Thần thuốc và vai trò?",
+    "answer": "Thần - Thanh nhiệt dưỡng âm, nhuận táo",
+    "formula_id": "thanh-dinh-thang",
+    "formula_name": "Thanh Doanh Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Thanh Doanh Thang** - Vị Sứ thuốc và vai trò?",
+    "answer": "Sứ - Thanh tâm trừ phiền",
+    "formula_id": "thanh-dinh-thang",
+    "formula_name": "Thanh Doanh Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Thanh Doanh Thang** - Các trường hợp chống chỉ định?",
+    "answer": "Chứng khí hư; chứng tỳ vị hư hàn; chứng dương hư.",
+    "formula_id": "thanh-dinh-thang",
+    "formula_name": "Thanh Doanh Thang",
+    "group": "Hòa Giải"
+  },
+  {
+    "question": "**Thanh Doanh Thang** - Nguyên tắc gia giảm bài thuốc?",
+    "answer": "Nếu hôn mê nặng, thêm Xạ hương, Thạch xương bồ để khai khiếu tỉnh thần. Nếu chảy máu, thêm Tiểu kê, Bạch mao căn để lương huyết chỉ huyết. Nếu động kinh, thêm Long cốt, Mẫu lệ để trấn kinh an thần.",
+    "formula_id": "thanh-dinh-thang",
+    "formula_name": "Thanh Doanh Thang",
+    "group": "Hòa Giải"
+  }
+]
