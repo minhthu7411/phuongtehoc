@@ -1,155 +1,293 @@
-# 📚 Phương Tễ Học - Hệ Thống Học Tập Tương Tác
+# 🏥 Hệ Thống Học Tập Y Khoa - ĐHYHN
 
-Hệ thống học tập Y học cổ truyền với 20 bài thuốc kinh điển, 299 flashcards và 199 câu hỏi trắc nghiệm.
+Medical education platform với nội dung tương tác cho sinh viên Y khoa Đại Học Y Hà Nội.
 
-## 🌐 Truy Cập Web App
+## 🌟 Tổng Quan
 
-**Trực tuyến:** https://minhthu7411.github.io/phuongtehoc/
+**Live Demo:** https://minhthu7411.github.io/phuongtehoc/
 
-**File Local:** Mở file `phuong-te-app-complete.html` hoặc `index.html` trong trình duyệt
+Hệ thống học tập Y khoa toàn diện với 2 môn học:
+- **Phương Tễ Học** (Y học cổ truyền) - Hoàn chỉnh
+- **Sản Phụ Khoa** (Y học hiện đại) - Phase 1/5
 
-## 📖 Nội Dung
+## 🎯 Môn Học
 
-### 20 Bài Thuốc Kinh Điển
+### 1. 🌿 Phương Tễ Học - Hoàn Chỉnh
 
-#### 🌬️ Nhóm Giải Biểu (10 bài)
-1. **Ma Hoàng Thang** - Phát hãn giải biểu, tuyên Phế bình suyễn
-2. **Quế Chi Thang** - Giải cơ phát biểu, điều hòa doanh vệ
-3. **Hương Tô Ẩm** - Phát tán phong hàn, lý khí hòa trung
-4. **Tiểu Thanh Long Thang** - Phát tán phong hàn, ôn Phế hóa âm
-5. **Chỉ Thấu Tán** - Phát tán phong hàn, tuyên Phế chỉ khái
-6. **Ngân Kiều Tán** - Tán phong thanh nhiệt, tuyên Phế giải độc
-7. **Tang Cúc Ẩm** - Tán phong thanh nhiệt, tuyên Phế chỉ khái
-8. **Sài Cát Giải Cơ Thang** - Giải cơ giải biểu, thanh nhiệt
-9. **Thăng Ma Cát Căn Thang** - Giải cơ giải biểu, thấu chẩn phát ban
-10. **Ma Hạnh Thạch Cam Thang** - Tán lương giải biểu, thanh Phế bình suyễn
+**Link:** https://minhthu7411.github.io/phuongtehoc/phuong-te-full.html
 
-#### 💊 Nhóm Thống Hạ (5 bài)
-11. **Ôn Tỳ Thang** - Công hạ trừ hàn, ôn bổ tỳ dương
-12. **Đại Hoàng Phụ Tử Thang** - Ôn lý hàn tích, thông tiện chỉ thống
-13. **Ma Tử Nhân Hoàn** - Nhuận tràng thông tiện, hành khí
-14. **Tăng Dịch Thừa Khí Thang** - Tăng dịch nhuận táo, tả nhiệt thông tiện
-15. **Hoàng Long Thang** - Công hạ nhiệt kết, bổ khí dưỡng huyết
+**Nội dung:**
+- ✅ **20 bài thuốc** kinh điển Y học cổ truyền
+- ✅ **299 flashcards** tương tác
+- ✅ **199 câu hỏi MCQ** (Bloom 2-3-4)
 
-#### ⚖️ Nhóm Hòa Giải (5 bài)
-16. **Tiểu Sài Hồ Thang** - Hòa giải thiểu dương, sơ tán trừ nhiệt
-17. **Tiêu Dao Tán** - Sơ can giải uất, kiện tỳ dưỡng huyết
-18. **Tứ Nghịch Tán** - Thấu đạt can khí, hành khí giải uất
-19. **Bạch Hổ Thang** - Thanh nhiệt sinh tân, trừ phiền chỉ khát
-20. **Thanh Doanh Thang** - Thanh doanh giải nhiệt, nhuận táo lương huyết
+**Phân nhóm bài thuốc:**
+- 🌬️ **Giải Biểu** (10 bài): Ma Hoàng Thang, Quế Chi Thang, Hương Tô Ẩm, Tiểu Thanh Long Thang...
+- 💊 **Thống Hạ** (5 bài): Ôn Tỳ Thang, Đại Hoàng Phụ Tử Thang, Ma Tử Nhân Hoàn...
+- ⚖️ **Hòa Giải** (5 bài): Tiểu Sài Hồ Thang, Tiêu Dao Tán, Tứ Nghịch Tán...
 
-### 🎴 299 Flashcards
-- 15 flashcards mỗi bài thuốc
-- Bao gồm: Thành phần, Công năng, Chủ trị, Cơ chế, Quân-Thần-Tá-Sứ, Chống chỉ định, Gia giảm
-- Chế độ học tập tương tác với lật thẻ
+### 2. 👶 Sản Phụ Khoa - Phase 1 Complete
 
-### 📝 199 Câu Hỏi Trắc Nghiệm
-- 10 câu hỏi mỗi bài thuốc
-- **Bloom Level 2 (Hiểu):** 60 câu - Hiểu công năng, chủ trị, thành phần
-- **Bloom Level 3 (Vận dụng):** 79 câu - Áp dụng vào tình huống lâm sàng
-- **Bloom Level 4 (Phân tích):** 60 câu - Phân tích cơ chế, so sánh bài thuốc
-- Giải thích chi tiết cho mỗi câu hỏi
+**Link:** https://minhthu7411.github.io/phuongtehoc/san-phu-khoa-full.html
+
+**Chương 1: Giải Phẫu và Sinh Lý (Hoàn thành)**
+- ✅ **5 bài học** hoàn chỉnh
+- ✅ **30 tiểu mục** với nội dung chi tiết
+- ✅ **150 câu hỏi MCQ** (Bloom 2-3)
+- ✅ **121 flashcards** tương tác
+- ✅ **50 clinical cases** (10 cases/bài)
+
+**5 Bài Học:**
+1. **Bài 1:** Giải Phẫu Cơ Quan Sinh Dục Nữ (14 tiểu mục)
+2. **Bài 2:** Sự Thụ Tinh, Làm Tổ và Phát Triển (6 tiểu mục)
+3. **Bài 3:** Đặc Điểm và Chăm Sóc Trẻ Sơ Sinh (4 tiểu mục)
+4. **Bài 4:** Hội Chứng Vàng Da Trẻ Sơ Sinh (4 tiểu mục)
+5. **Bài 5:** Thay Đổi Giải Phẫu Sinh Lý Khi Có Thai (2 tiểu mục)
 
 ## ✨ Tính Năng
 
-### 🎯 3 Chế Độ Học Tập
+### 🎴 Flashcards Tương Tác
+- Học thuộc nhanh với thẻ ghi nhớ có hiệu ứng lật 3D
+- Format chuẩn với `**bold**` và xuống dòng
+- Đánh dấu "đã thuộc" để theo dõi tiến độ
 
-#### 1. 📚 Thư Viện Bài Thuốc
-- Xem chi tiết 20 bài thuốc
-- Thông tin đầy đủ: Thành phần, liều lượng, công năng, chủ trị, cơ chế, Quân-Thần-Tá-Sứ
-- Chống chỉ định và cách gia giảm bài thuốc
-- Phân nhóm theo Giải Biểu, Thống Hạ, Hòa Giải
-
-#### 2. 🎴 Flashcards
-- 299 thẻ ghi nhớ tương tác
-- Lật thẻ để xem câu hỏi và đáp án
-- Lọc theo nhóm bài thuốc
-- Đánh dấu "Đã thuộc" để theo dõi tiến độ
-- Thanh tiến độ học tập
-
-#### 3. 📝 Trắc Nghiệm
-- 199 câu hỏi với 3 mức độ Bloom
-- Lọc theo nhóm bài thuốc
+### 📝 Trắc Nghiệm MCQ
+- Câu hỏi trắc nghiệm với 4 lựa chọn
 - Giải thích chi tiết sau mỗi câu
-- Theo dõi điểm số và tỷ lệ đúng
-- Thanh tiến độ hoàn thành
+- Phân loại theo Bloom Level 2-3-4
+- Hiển thị màu xanh (đúng) / đỏ (sai) ngay lập tức
 
-### 🎨 Giao Diện
-- Thiết kế hiện đại với React + TailwindCSS
-- Responsive, hoạt động tốt trên mọi thiết bị
-- Màu sắc nhẹ nhàng phù hợp Y học cổ truyền
-- Animation mượt mà, trải nghiệm người dùng tốt
+### 🏥 Clinical Cases
+- Bài tập tình huống lâm sàng thực tế
+- Kịch bản - Câu hỏi - Đáp án chi tiết
+- Bloom Level 2-3 phù hợp với sinh viên
+- 10 cases cho mỗi bài học
+
+### 📊 Theo Dõi Tiến Độ
+- Thanh tiến độ tròn hiển thị % hoàn thành
+- Tính điểm theo % câu trả lời đúng
+- Thống kê số câu đã làm / tổng số câu
+
+### 📱 Responsive Design
+- Hoạt động mượt mà trên Desktop, Tablet, Mobile
+- UI hiện đại với Tailwind CSS
+- Animation mượt mà, trải nghiệm tốt
+
+## 📊 Tiến Độ Dự Án
+
+### Sản Phụ Khoa - 5 Phases
+
+| Phase | Chapter | Status | Lessons | Sections | MCQ | Flashcards | Cases |
+|-------|---------|--------|---------|----------|-----|------------|-------|
+| **Phase 0** | Demo | ✅ Done | 1 (partial) | 3 | 15 | 13 | 3 |
+| **Phase 1** | 1: Giải phẫu và Sinh lý | ✅ Done | 5 | 30 | 150 | 121 | 50 |
+| **Phase 2** | 3: Chu kỳ kinh nguyệt | 🔜 Next | ~9 | ~54 | ~270 | ~220 | 90 |
+| **Phase 3** | 4 | ⏳ Planned | ~9 | ~54 | ~270 | ~220 | 90 |
+| **Phase 4** | 2 & 5 (selected) | ⏳ Planned | ~8 | ~40 | ~200 | ~160 | 80 |
+| **Phase 5** | Merge & Deploy | ⏳ Planned | - | - | - | - | - |
+| **TOTAL** | - | **20%** | **~32** | **~181** | **~905** | **~734** | **313** |
+
+### Nội Dung Loại Trừ
+
+**10 chủ đề bị loại:**
+1. Phương pháp thăm dò trong sản khoa
+2. Chẩn đoán trước sinh
+3. Thuốc và vaccine
+4. Siêu âm trong sản khoa
+5. Gây tê ngoài màng cứng
+6. Bệnh tim/tim mạch trong thai kỳ
+7. Bệnh thận - tiết niệu
+8. Lupus (SLE)
+9. Thalassemia
+10. **TOÀN BỘ Chương VI - Hậu sản**
 
 ## 🛠️ Công Nghệ
 
-- **Frontend:** React 18 (UMD)
-- **Styling:** TailwindCSS
-- **Build:** Single HTML file - không cần build tools
-- **Deployment:** GitHub Pages
+### Tech Stack
+- **Frontend:** React 18 (via CDN)
+- **Styling:** Tailwind CSS 3 (via CDN)
+- **Data:** Static JSON files
+- **Hosting:** GitHub Pages
+- **Deployment:** Automatic via git push
 
-## 📦 Dữ Liệu
+### Architecture
+- Single-page applications (SPAs)
+- Dynamic JSON loading via Fetch API
+- No build tools required (CDN-based)
+- Static site generation
 
-### Nguồn
-- Giáo trình Phương Tễ Học - Y học cổ truyền Việt Nam
-- OCR từ file PDF 306 trang
-- Trích xuất và phân tích thủ công 20 bài thuốc kinh điển
+## 📁 Cấu Trúc Project
 
-### File Dữ Liệu
-- `formulas_complete.json` - 20 bài thuốc đầy đủ
-- `flashcards_complete.json` - 299 flashcards
-- `mcq_complete.json` - 199 câu hỏi MCQ
+```
+phuongtehoc/
+├── index.html                      # Homepage (2 subjects)
+├── phuong-te-full.html            # Phương Tễ Học app
+├── san-phu-khoa-full.html         # Sản Phụ Khoa app (Phase 1)
+├── san-phu-khoa.html              # Sản Phụ Khoa demo (old)
+│
+├── chapter_1_complete.json        # Phase 1 data (183KB)
+├── formulas_complete.json         # Phương Tễ data
+├── flashcards_complete.json       # Phương Tễ flashcards
+├── mcq_complete.json              # Phương Tễ MCQ
+│
+├── generate_phase1_auto.py        # Phase 1 auto-generator
+├── verify_json.py                 # JSON validator
+│
+├── SPK_PHASES_PLAN.md            # 5-phase breakdown
+├── PHASE1_COMPLETE_SUMMARY.md    # Phase 1 summary
+└── README.md                      # This file
+```
 
 ## 🚀 Hướng Dẫn Sử Dụng
 
-### Trực Tuyến
+### 1. Trực Tuyến (Recommended)
 Truy cập: https://minhthu7411.github.io/phuongtehoc/
 
-### Chạy Local
-1. Clone repository:
+### 2. Chạy Local
 ```bash
+# Clone repository
 git clone https://github.com/minhthu7411/phuongtehoc.git
 cd phuongtehoc
-```
 
-2. Mở file HTML trong trình duyệt:
-```bash
-# Windows
+# Mở file HTML trong trình duyệt
+# Windows:
 start index.html
 
-# macOS
+# macOS:
 open index.html
 
-# Linux
+# Linux:
 xdg-open index.html
 ```
 
-## 📊 Thống Kê
+## 🔧 Development
 
-| Nội dung | Số lượng |
-|----------|----------|
-| **Bài thuốc** | 20 |
-| - Giải Biểu | 10 |
-| - Thống Hạ | 5 |
-| - Hòa Giải | 5 |
-| **Flashcards** | 299 |
-| **Câu hỏi MCQ** | 199 |
-| - Bloom Level 2 | 60 |
-| - Bloom Level 3 | 79 |
-| - Bloom Level 4 | 60 |
+### Generate Phase Content
+
+```bash
+# Generate Phase 1 (Chapter 1)
+python generate_phase1_auto.py
+# Output: chapter_1_complete.json
+```
+
+### Verify JSON Structure
+
+```bash
+# Validate JSON structure and content
+python verify_json.py
+# Output: Statistics + validation results
+```
+
+### Deploy to GitHub Pages
+
+```bash
+# Add changes
+git add .
+
+# Commit with message
+git commit -m "Update content"
+
+# Push to main branch
+git push origin main
+
+# GitHub Pages auto-deploys in 1-2 minutes
+```
+
+## 🎯 Quy Tắc Nội Dung
+
+Mọi nội dung được tạo theo tiêu chuẩn chặt chẽ:
+
+### Sản Phụ Khoa
+- ✅ Xử lý TỪNG tiểu mục riêng lẻ
+- ✅ **5 MCQ** cho MỖI tiểu mục (không thiếu, không thừa)
+- ✅ **3-5 flashcards** cho MỖI tiểu mục
+- ✅ **10 clinical cases** cho MỖI bài học
+- ✅ **Bloom Level 2-3** cho TẤT CẢ câu hỏi
+- ✅ Giải thích chi tiết cho mọi MCQ
+- ✅ Format chuẩn: `\n` xuống dòng, `**text**` in đậm
+
+### Phương Tễ Học
+- ✅ **15 flashcards** mỗi bài thuốc
+- ✅ **10 MCQ** mỗi bài thuốc
+- ✅ **Bloom Level 2-3-4** phân bổ đều
+- ✅ Thành phần đầy đủ: công năng, chủ trị, cơ chế, Quân-Thần-Tá-Sứ
+
+## 📈 Statistics
+
+### Tổng Quan
+
+| Môn Học | Status | Lessons | Sections | MCQ | Flashcards | Cases |
+|---------|--------|---------|----------|-----|------------|-------|
+| **Phương Tễ Học** | ✅ 100% | 20 | - | 199 | 299 | - |
+| **Sản Phụ Khoa** | ⏳ 20% | 5 | 30 | 150 | 121 | 50 |
+| **TOTAL** | - | **25** | **30** | **349** | **420** | **50** |
+
+### Phương Tễ Học (Complete)
+- **Bài thuốc:** 20
+  - Giải Biểu: 10
+  - Thống Hạ: 5
+  - Hòa Giải: 5
+- **Flashcards:** 299 (15/bài)
+- **MCQ:** 199 (10/bài)
+  - Bloom 2: 60 câu
+  - Bloom 3: 79 câu
+  - Bloom 4: 60 câu
+
+### Sản Phụ Khoa (Phase 1 Complete)
+- **Chương hoàn thành:** 1/5 (20%)
+- **Bài học:** 5
+- **Tiểu mục:** 30
+- **MCQ:** 150 (5/tiểu mục)
+- **Flashcards:** 121 (3-5/tiểu mục)
+- **Clinical Cases:** 50 (10/bài)
 
 ## 🤝 Đóng Góp
 
-Mọi đóng góp để cải thiện hệ thống đều được hoan nghênh! Hãy tạo Issue hoặc Pull Request.
+Mọi đóng góp để cải thiện hệ thống đều được hoan nghênh!
+
+### Báo Lỗi
+- Tạo Issue trên GitHub với mô tả chi tiết
+- Include: browser, device, steps to reproduce
+
+### Đề Xuất Tính Năng
+- Tạo Issue với label "enhancement"
+- Mô tả rõ tính năng và use case
+
+### Pull Request
+1. Fork repository
+2. Tạo branch mới: `git checkout -b feature/my-feature`
+3. Commit changes: `git commit -m 'Add new feature'`
+4. Push to branch: `git push origin feature/my-feature`
+5. Tạo Pull Request
 
 ## 📄 License
 
-Dữ liệu từ giáo trình Y học cổ truyền Việt Nam, chỉ phục vụ mục đích học tập.
+Educational project for ĐHYHN medical students.  
+Dữ liệu từ giáo trình Y học, chỉ phục vụ mục đích học tập.
 
-## 👤 Tác Giả
+## 👨‍💻 Author
 
-**minhthu7411**
-- GitHub: [@minhthu7411](https://github.com/minhthu7411)
+**Minh Thu** ([@minhthu7411](https://github.com/minhthu7411))
+
+## 🙏 Acknowledgments
+
+- Đại Học Y Hà Nội
+- Y học cổ truyền Việt Nam
+- Medical education community
+- React & Tailwind CSS teams
+
+## 🔗 Links
+
+- **GitHub:** https://github.com/minhthu7411/phuongtehoc
+- **Live App:** https://minhthu7411.github.io/phuongtehoc/
+- **Issues:** https://github.com/minhthu7411/phuongtehoc/issues
+- **Phương Tễ:** https://minhthu7411.github.io/phuongtehoc/phuong-te-full.html
+- **Sản Phụ Khoa:** https://minhthu7411.github.io/phuongtehoc/san-phu-khoa-full.html
 
 ---
 
-*Phát triển với ❤️ cho cộng đồng học viên Y học cổ truyền*
+**Last Updated:** December 17, 2026  
+**Version:** Phase 1 Complete  
+**Status:** 🟢 Active Development
+
+*Phát triển với ❤️ cho cộng đồng sinh viên Y khoa ĐHYHN*
