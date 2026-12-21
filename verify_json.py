@@ -5,10 +5,10 @@
 import json
 import sys
 
-def verify_json():
+def verify_json(filename='chapter_1_complete.json'):
     """Verify JSON file structure"""
     try:
-        with open('chapter_1_complete.json', 'r', encoding='utf-8') as f:
+        with open(filename, 'r', encoding='utf-8') as f:
             data = json.load(f)
         
         print("✅ JSON file is valid!")
@@ -118,5 +118,7 @@ def verify_json():
         return False
 
 if __name__ == '__main__':
-    success = verify_json()
+    import sys
+    filename = sys.argv[1] if len(sys.argv) > 1 else 'chapter_1_complete.json'
+    success = verify_json(filename)
     sys.exit(0 if success else 1)
