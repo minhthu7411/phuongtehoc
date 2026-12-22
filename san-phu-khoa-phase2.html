@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sản Phụ Khoa - Phase 1+2 - Hệ Thống Học Tập Y Học</title>
+    <title>Sản Phụ Khoa - Phase 1+2+3 - Hệ Thống Học Tập Y Học</title>
     <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
     <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
     <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
@@ -293,15 +293,16 @@
             const [error, setError] = useState(null);
             const [chapters, setChapters] = useState([]);
 
-            // Load data from both JSON files
+            // Load data from all JSON files (Chapters 1, 3, 4)
             useEffect(() => {
                 Promise.all([
                     fetch('chapter_1_complete.json').then(r => r.json()),
-                    fetch('chapter_3_complete.json').then(r => r.json())
+                    fetch('chapter_3_complete.json').then(r => r.json()),
+                    fetch('chapter_4_complete.json').then(r => r.json())
                 ])
-                    .then(([chapter1, chapter3]) => {
-                        ALL_CHAPTERS = [chapter1, chapter3];
-                        setChapters([chapter1, chapter3]);
+                    .then(([chapter1, chapter3, chapter4]) => {
+                        ALL_CHAPTERS = [chapter1, chapter3, chapter4];
+                        setChapters([chapter1, chapter3, chapter4]);
                         setCurrentChapter(chapter1);
                         if (chapter1.lessons && chapter1.lessons.length > 0) {
                             setCurrentLesson(chapter1.lessons[0]);
